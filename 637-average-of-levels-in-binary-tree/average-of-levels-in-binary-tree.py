@@ -7,7 +7,7 @@
 class Solution:
     def averageOfLevels(self, root: Optional[TreeNode]) -> List[float]:
         if root is None:
-            return root
+            return []
         
         q=[]
         res=[]

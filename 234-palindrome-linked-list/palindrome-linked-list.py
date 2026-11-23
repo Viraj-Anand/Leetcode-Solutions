@@ -23,15 +23,27 @@ class Solution:
             prev=curr
             curr=forw
 
+        # Compare the two halves, then reverse the second half back so the
+        # caller's list is left exactly as it was.
+        result=True
         x=prev
         y=head
         while x:
             if x.val!=y.val:
-                return False
+                result=False
+                break
             x=x.next
             y=y.next
 
-        return True
+        back=None
+        curr=prev
+        while curr:
+            forw=curr.next
+            curr.next=back
+            back=curr
+            curr=forw
+
+        return result
 
         
         

@@ -8,6 +8,7 @@ judge time; here they are injected into each module before it executes.
 import importlib.util
 from collections import deque
 from pathlib import Path
+from typing import List, Optional
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -31,8 +32,16 @@ class Node:
         self.neighbors = neighbors if neighbors is not None else []
 
 
-def load_solution(rel_path):
-    """Load ``ROOT/rel_path`` as a module and return a fresh ``Solution()``."""
+def load_solution(rel_path, *init_args, class_name="Solution"):
+    """Load ``ROOT/rel_path`` and return an instance of ``class_name``.
+
+    Positional ``init_args`` are passed to the constructor, e.g.
+    ``load_solution(path, nums, class_name="NumArray")``.
+
+    LeetCode injects ``TreeNode``, ``ListNode``, ``Node`` and the ``typing``
+    names used in annotations (``List``, ``Optional``); all of them are injected
+    here so the solution files need no imports and run unchanged.
+    """
     path = ROOT / rel_path
     name = "solution_" + path.parent.name.replace("-", "_")
     spec = importlib.util.spec_from_file_location(name, path)
@@ -40,8 +49,10 @@ def load_solution(rel_path):
     module.TreeNode = TreeNode
     module.ListNode = ListNode
     module.Node = Node
+    module.List = List
+    module.Optional = Optional
     spec.loader.exec_module(module)
-    return module.Solution()
+    return getattr(module, class_name)(*init_args)
 
 
 # ---------- trees (LeetCode level-order format, None = missing child) ----------

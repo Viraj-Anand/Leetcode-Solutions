@@ -20,7 +20,7 @@ class Solution:
         # read digits until the next non-digit character
         digit=[]
         for i in s:
-            if not i.isdigit():
+            if i not in "0123456789":
                 break
             digit.append(i)
 
