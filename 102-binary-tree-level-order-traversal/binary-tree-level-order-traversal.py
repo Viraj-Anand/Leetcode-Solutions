@@ -1,3 +1,6 @@
+from collections import deque
+from typing import List, Optional
+
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -9,20 +12,17 @@ class Solution:
         if root is None:
             return []
 
-        res=[]
-        q=[root]
+        res = []
+        q = deque([root])
         while q:
-            n=len(q)
-            curr_level=[]
-            for i in range(n):
-                node=q.pop(0)
+            curr_level = []
+            for _ in range(len(q)):
+                node = q.popleft()
                 curr_level.append(node.val)
-                if node.left:
+                if node.left is not None:
                     q.append(node.left)
-                if node.right:
+                if node.right is not None:
                     q.append(node.right)
             res.append(curr_level)
 
         return res
-            
-        

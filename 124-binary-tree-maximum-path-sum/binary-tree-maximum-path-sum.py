@@ -1,26 +1,32 @@
+from typing import Optional
+
+# Definition for a binary tree node.
+# class TreeNode:
+#     def __init__(self, val=0, left=None, right=None):
+#         self.val = val
+#         self.left = left
+#         self.right = right
 class Solution:
-    def __init__(self):
-        self.max_sum = float('-inf')
-
     def maxPathSum(self, root: Optional[TreeNode]) -> int:
-        self.max_gain(root)
-        return self.max_sum
-
-    def max_gain(self, node):
-        if not node:
-            return 0
-
-        # max gain if we go through the left child
-        left_gain = max(self.max_gain(node.left), 0)
-        # max gain if we go through the right child
-        right_gain = max(self.max_gain(node.right), 0)
-
-        # the price to start a new path where `node` is the highest node
-        new_path_price = node.val + left_gain + right_gain
-
-        # update max_sum if it's better to start a new path
-        self.max_sum = max(self.max_sum, new_path_price)
-
-        # for recursion:
-        # return the max gain if continue the same path
-        return node.val + max(left_gain, right_gain)
+        # Iterative post-order traversal (up to 3*10^4 nodes would overflow recursion).
+        # best_down[node] = best downward path sum starting at node (may be negative).
+        best = float('-inf')
+        best_down = {}
+        stack = [(root, False)]
+        while stack:
+            node, expanded = stack.pop()
+            if node is None:
+                continue
+            if not expanded:
+                stack.append((node, True))
+                stack.append((node.right, False))
+                stack.append((node.left, False))
+            else:
+                # A missing child is absent from the dict, so .get() returns 0.
+                left = max(best_down.get(node.left, 0), 0)
+                right = max(best_down.get(node.right, 0), 0)
+                # Best path with `node` as its highest point.
+                best = max(best, node.val + left + right)
+                # Gain that can be extended upward through only one child.
+                best_down[node] = node.val + max(left, right)
+        return best

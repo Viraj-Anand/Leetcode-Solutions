@@ -6,23 +6,23 @@ class Node:
         self.neighbors = neighbors if neighbors is not None else []
 """
 
+from collections import deque
 from typing import Optional
+
+
 class Solution:
     def cloneGraph(self, node: Optional['Node']) -> Optional['Node']:
+        if node is None:
+            return None
 
-        dic={}
-
-        def dfs(node):
-            if node in dic:
-                return dic[node]
-            clone=Node(node.val,[])
-            dic[node]=clone
-
-            for i in node.neighbors:
-                clone.neighbors.append(dfs(i))
-            return clone
-
-        return dfs(node) if node else None
-
-
-        
+        # Original node -> its clone. Each node is cloned exactly once.
+        clones = {node: Node(node.val, [])}
+        q = deque([node])
+        while q:
+            cur = q.popleft()
+            for nb in cur.neighbors:
+                if nb not in clones:
+                    clones[nb] = Node(nb.val, [])
+                    q.append(nb)
+                clones[cur].neighbors.append(clones[nb])
+        return clones[node]

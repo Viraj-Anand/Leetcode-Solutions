@@ -1,3 +1,6 @@
+from collections import deque
+from typing import Optional
+
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
@@ -6,23 +9,18 @@
 #         self.right = right
 class Solution:
     def minDepth(self, root: Optional[TreeNode]) -> int:
-        if not root:
+        if root is None:
             return 0
 
-        q=[]
-        q.append([root,1])
-
+        # BFS: the first leaf reached is the shallowest one.
+        q = deque([(root, 1)])
         while q:
-            node,depth=q.pop(0)
-            while not node.left and not node.right:
+            node, depth = q.popleft()
+            if node.left is None and node.right is None:
                 return depth
-            if node.left:
-                q.append([node.left,depth+1])
-            if node.right:
-                q.append([node.right,depth+1])
+            if node.left is not None:
+                q.append((node.left, depth + 1))
+            if node.right is not None:
+                q.append((node.right, depth + 1))
 
-        return depth
-
-        
-        
-        
+        return 0

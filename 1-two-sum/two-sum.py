@@ -1,11 +1,12 @@
+from typing import List
+
+
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
-        n=len(nums)
-        dic={}
-        for i in range(n):
-            diff=target-nums[i]
-            if nums[i] not in dic:
-                dic[diff]=i
-            else:
-                return i,dic[nums[i]]
-        
+        seen = {}  # value -> index where it was seen
+        for i, num in enumerate(nums):
+            j = seen.get(target - num)
+            if j is not None:
+                return [j, i]
+            seen[num] = i
+        return []

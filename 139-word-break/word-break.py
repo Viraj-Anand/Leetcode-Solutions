@@ -1,21 +1,18 @@
+from typing import List
+
+
 class Solution:
     def wordBreak(self, s: str, wordDict: List[str]) -> bool:
-        def solve(index, s, set):
-            if index == n:
-                return True
-            temp = ''
-            if index in dp:  # check if index is in dp
-                return dp[index]
-            
-            for j in range(index, n):
-                temp += s[j]
-                if temp in set:
-                    dp[index] = solve(j + 1, s, set)
-                    if dp[index]:
-                        return True
-            return False
-
-        dp = {}
+        words = set(wordDict)
         n = len(s)
-        hashset = set(wordDict)
-        return solve(0, s, hashset)
+        max_len = max((len(w) for w in words), default=0)
+
+        # dp[i] is True if s[:i] can be segmented into dictionary words.
+        dp = [False] * (n + 1)
+        dp[0] = True
+        for i in range(1, n + 1):
+            for j in range(max(0, i - max_len), i):
+                if dp[j] and s[j:i] in words:
+                    dp[i] = True
+                    break
+        return dp[n]
