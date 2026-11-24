@@ -1,0 +1,542 @@
+{
+ "1-two-sum": {
+  "difficulty": "Easy",
+  "id": 1,
+  "slug": "two-sum",
+  "title": "Two Sum"
+ },
+ "100-same-tree": {
+  "difficulty": "Easy",
+  "id": 100,
+  "slug": "same-tree",
+  "title": "Same Tree"
+ },
+ "102-binary-tree-level-order-traversal": {
+  "difficulty": "Medium",
+  "id": 102,
+  "slug": "binary-tree-level-order-traversal",
+  "title": "Binary Tree Level Order Traversal"
+ },
+ "1028-interval-list-intersections": {
+  "difficulty": "Medium",
+  "id": 986,
+  "slug": "interval-list-intersections",
+  "title": "Interval List Intersections"
+ },
+ "104-maximum-depth-of-binary-tree": {
+  "difficulty": "Easy",
+  "id": 104,
+  "slug": "maximum-depth-of-binary-tree",
+  "title": "Maximum Depth of Binary Tree"
+ },
+ "105-construct-binary-tree-from-preorder-and-inorder-traversal": {
+  "difficulty": "Medium",
+  "id": 105,
+  "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+  "title": "Construct Binary Tree from Preorder and Inorder Traversal"
+ },
+ "111-minimum-depth-of-binary-tree": {
+  "difficulty": "Easy",
+  "id": 111,
+  "slug": "minimum-depth-of-binary-tree",
+  "title": "Minimum Depth of Binary Tree"
+ },
+ "121-best-time-to-buy-and-sell-stock": {
+  "difficulty": "Easy",
+  "id": 121,
+  "slug": "best-time-to-buy-and-sell-stock",
+  "title": "Best Time to Buy and Sell Stock"
+ },
+ "124-binary-tree-maximum-path-sum": {
+  "difficulty": "Hard",
+  "id": 124,
+  "slug": "binary-tree-maximum-path-sum",
+  "title": "Binary Tree Maximum Path Sum"
+ },
+ "1250-longest-common-subsequence": {
+  "difficulty": "Medium",
+  "id": 1143,
+  "slug": "longest-common-subsequence",
+  "title": "Longest Common Subsequence"
+ },
+ "128-longest-consecutive-sequence": {
+  "difficulty": "Medium",
+  "id": 128,
+  "slug": "longest-consecutive-sequence",
+  "title": "Longest Consecutive Sequence"
+ },
+ "133-clone-graph": {
+  "difficulty": "Medium",
+  "id": 133,
+  "slug": "clone-graph",
+  "title": "Clone Graph"
+ },
+ "136-single-number": {
+  "difficulty": "Easy",
+  "id": 136,
+  "slug": "single-number",
+  "title": "Single Number"
+ },
+ "139-word-break": {
+  "difficulty": "Medium",
+  "id": 139,
+  "slug": "word-break",
+  "title": "Word Break"
+ },
+ "142-linked-list-cycle-ii": {
+  "difficulty": "Medium",
+  "id": 142,
+  "slug": "linked-list-cycle-ii",
+  "title": "Linked List Cycle II"
+ },
+ "143-reorder-list": {
+  "difficulty": "Medium",
+  "id": 143,
+  "slug": "reorder-list",
+  "title": "Reorder List"
+ },
+ "148-sort-list": {
+  "difficulty": "Medium",
+  "id": 148,
+  "slug": "sort-list",
+  "title": "Sort List"
+ },
+ "19-remove-nth-node-from-end-of-list": {
+  "difficulty": "Medium",
+  "id": 19,
+  "slug": "remove-nth-node-from-end-of-list",
+  "title": "Remove Nth Node From End of List"
+ },
+ "2-add-two-numbers": {
+  "difficulty": "Medium",
+  "id": 2,
+  "slug": "add-two-numbers",
+  "title": "Add Two Numbers"
+ },
+ "200-number-of-islands": {
+  "difficulty": "Medium",
+  "id": 200,
+  "slug": "number-of-islands",
+  "title": "Number of Islands"
+ },
+ "203-remove-linked-list-elements": {
+  "difficulty": "Easy",
+  "id": 203,
+  "slug": "remove-linked-list-elements",
+  "title": "Remove Linked List Elements"
+ },
+ "206-reverse-linked-list": {
+  "difficulty": "Easy",
+  "id": 206,
+  "slug": "reverse-linked-list",
+  "title": "Reverse Linked List"
+ },
+ "207-course-schedule": {
+  "difficulty": "Medium",
+  "id": 207,
+  "slug": "course-schedule",
+  "title": "Course Schedule"
+ },
+ "210-course-schedule-ii": {
+  "difficulty": "Medium",
+  "id": 210,
+  "slug": "course-schedule-ii",
+  "title": "Course Schedule II"
+ },
+ "2132-convert-1d-array-into-2d-array": {
+  "difficulty": "Easy",
+  "id": 2022,
+  "slug": "convert-1d-array-into-2d-array",
+  "title": "Convert 1D Array Into 2D Array"
+ },
+ "217-contains-duplicate": {
+  "difficulty": "Easy",
+  "id": 217,
+  "slug": "contains-duplicate",
+  "title": "Contains Duplicate"
+ },
+ "226-invert-binary-tree": {
+  "difficulty": "Easy",
+  "id": 226,
+  "slug": "invert-binary-tree",
+  "title": "Invert Binary Tree"
+ },
+ "230-kth-smallest-element-in-a-bst": {
+  "difficulty": "Medium",
+  "id": 230,
+  "slug": "kth-smallest-element-in-a-bst",
+  "title": "Kth Smallest Element in a BST"
+ },
+ "234-palindrome-linked-list": {
+  "difficulty": "Easy",
+  "id": 234,
+  "slug": "palindrome-linked-list",
+  "title": "Palindrome Linked List"
+ },
+ "235-lowest-common-ancestor-of-a-binary-search-tree": {
+  "difficulty": "Medium",
+  "id": 235,
+  "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+  "title": "Lowest Common Ancestor of a Binary Search Tree"
+ },
+ "24-swap-nodes-in-pairs": {
+  "difficulty": "Medium",
+  "id": 24,
+  "slug": "swap-nodes-in-pairs",
+  "title": "Swap Nodes in Pairs"
+ },
+ "268-missing-number": {
+  "difficulty": "Easy",
+  "id": 268,
+  "slug": "missing-number",
+  "title": "Missing Number"
+ },
+ "283-move-zeroes": {
+  "difficulty": "Easy",
+  "id": 283,
+  "slug": "move-zeroes",
+  "title": "Move Zeroes"
+ },
+ "300-longest-increasing-subsequence": {
+  "difficulty": "Medium",
+  "id": 300,
+  "slug": "longest-increasing-subsequence",
+  "title": "Longest Increasing Subsequence"
+ },
+ "303-range-sum-query-immutable": {
+  "difficulty": "Easy",
+  "id": 303,
+  "slug": "range-sum-query-immutable",
+  "title": "Range Sum Query - Immutable"
+ },
+ "322-coin-change": {
+  "difficulty": "Medium",
+  "id": 322,
+  "slug": "coin-change",
+  "title": "Coin Change"
+ },
+ "328-odd-even-linked-list": {
+  "difficulty": "Medium",
+  "id": 328,
+  "slug": "odd-even-linked-list",
+  "title": "Odd Even Linked List"
+ },
+ "377-combination-sum-iv": {
+  "difficulty": "Medium",
+  "id": 377,
+  "slug": "combination-sum-iv",
+  "title": "Combination Sum IV"
+ },
+ "378-kth-smallest-element-in-a-sorted-matrix": {
+  "difficulty": "Medium",
+  "id": 378,
+  "slug": "kth-smallest-element-in-a-sorted-matrix",
+  "title": "Kth Smallest Element in a Sorted Matrix"
+ },
+ "389-find-the-difference": {
+  "difficulty": "Easy",
+  "id": 389,
+  "slug": "find-the-difference",
+  "title": "Find the Difference"
+ },
+ "417-pacific-atlantic-water-flow": {
+  "difficulty": "Medium",
+  "id": 417,
+  "slug": "pacific-atlantic-water-flow",
+  "title": "Pacific Atlantic Water Flow"
+ },
+ "435-non-overlapping-intervals": {
+  "difficulty": "Medium",
+  "id": 435,
+  "slug": "non-overlapping-intervals",
+  "title": "Non-overlapping Intervals"
+ },
+ "442-find-all-duplicates-in-an-array": {
+  "difficulty": "Medium",
+  "id": 442,
+  "slug": "find-all-duplicates-in-an-array",
+  "title": "Find All Duplicates in an Array"
+ },
+ "448-find-all-numbers-disappeared-in-an-array": {
+  "difficulty": "Easy",
+  "id": 448,
+  "slug": "find-all-numbers-disappeared-in-an-array",
+  "title": "Find All Numbers Disappeared in an Array"
+ },
+ "452-minimum-number-of-arrows-to-burst-balloons": {
+  "difficulty": "Medium",
+  "id": 452,
+  "slug": "minimum-number-of-arrows-to-burst-balloons",
+  "title": "Minimum Number of Arrows to Burst Balloons"
+ },
+ "56-merge-intervals": {
+  "difficulty": "Medium",
+  "id": 56,
+  "slug": "merge-intervals",
+  "title": "Merge Intervals"
+ },
+ "57-insert-interval": {
+  "difficulty": "Medium",
+  "id": 57,
+  "slug": "insert-interval",
+  "title": "Insert Interval"
+ },
+ "572-subtree-of-another-tree": {
+  "difficulty": "Easy",
+  "id": 572,
+  "slug": "subtree-of-another-tree",
+  "title": "Subtree of Another Tree"
+ },
+ "61-rotate-list": {
+  "difficulty": "Medium",
+  "id": 61,
+  "slug": "rotate-list",
+  "title": "Rotate List"
+ },
+ "637-average-of-levels-in-binary-tree": {
+  "difficulty": "Easy",
+  "id": 637,
+  "slug": "average-of-levels-in-binary-tree",
+  "title": "Average of Levels in Binary Tree"
+ },
+ "70-climbing-stairs": {
+  "difficulty": "Easy",
+  "id": 70,
+  "slug": "climbing-stairs",
+  "title": "Climbing Stairs"
+ },
+ "8-string-to-integer-atoi": {
+  "difficulty": "Medium",
+  "id": 8,
+  "slug": "string-to-integer-atoi",
+  "title": "String to Integer (atoi)"
+ },
+ "83-remove-duplicates-from-sorted-list": {
+  "difficulty": "Easy",
+  "id": 83,
+  "slug": "remove-duplicates-from-sorted-list",
+  "title": "Remove Duplicates from Sorted List"
+ },
+ "882-peak-index-in-a-mountain-array": {
+  "difficulty": "Medium",
+  "id": 852,
+  "slug": "peak-index-in-a-mountain-array",
+  "title": "Peak Index in a Mountain Array"
+ },
+ "908-middle-of-the-linked-list": {
+  "difficulty": "Easy",
+  "id": 876,
+  "slug": "middle-of-the-linked-list",
+  "title": "Middle of the Linked List"
+ },
+ "92-reverse-linked-list-ii": {
+  "difficulty": "Medium",
+  "id": 92,
+  "slug": "reverse-linked-list-ii",
+  "title": "Reverse Linked List II"
+ },
+ "98-validate-binary-search-tree": {
+  "difficulty": "Medium",
+  "id": 98,
+  "slug": "validate-binary-search-tree",
+  "title": "Validate Binary Search Tree"
+ },
+ "SQL50-solutions/1135-customers-who-bought-all-products": {
+  "difficulty": "Medium",
+  "id": 1045,
+  "slug": "customers-who-bought-all-products",
+  "title": "Customers Who Bought All Products"
+ },
+ "SQL50-solutions/1155-product-sales-analysis-iii": {
+  "difficulty": "Medium",
+  "id": 1070,
+  "slug": "product-sales-analysis-iii",
+  "title": "Product Sales Analysis III"
+ },
+ "SQL50-solutions/1161-project-employees-i": {
+  "difficulty": "Easy",
+  "id": 1075,
+  "slug": "project-employees-i",
+  "title": "Project Employees I"
+ },
+ "SQL50-solutions/1245-user-activity-for-the-past-30-days-i": {
+  "difficulty": "Easy",
+  "id": 1141,
+  "slug": "user-activity-for-the-past-30-days-i",
+  "title": "User Activity for the Past 30 Days I"
+ },
+ "SQL50-solutions/1278-product-price-at-a-given-date": {
+  "difficulty": "Medium",
+  "id": 1164,
+  "slug": "product-price-at-a-given-date",
+  "title": "Product Price at a Given Date"
+ },
+ "SQL50-solutions/1317-monthly-transactions-i": {
+  "difficulty": "Medium",
+  "id": 1193,
+  "slug": "monthly-transactions-i",
+  "title": "Monthly Transactions I"
+ },
+ "SQL50-solutions/1327-last-person-to-fit-in-the-bus": {
+  "difficulty": "Medium",
+  "id": 1204,
+  "slug": "last-person-to-fit-in-the-bus",
+  "title": "Last Person to Fit in the Bus"
+ },
+ "SQL50-solutions/1338-queries-quality-and-percentage": {
+  "difficulty": "Easy",
+  "id": 1211,
+  "slug": "queries-quality-and-percentage",
+  "title": "Queries Quality and Percentage"
+ },
+ "SQL50-solutions/1390-average-selling-price": {
+  "difficulty": "Easy",
+  "id": 1251,
+  "slug": "average-selling-price",
+  "title": "Average Selling Price"
+ },
+ "SQL50-solutions/1415-students-and-examinations": {
+  "difficulty": "Easy",
+  "id": 1280,
+  "slug": "students-and-examinations",
+  "title": "Students and Examinations"
+ },
+ "SQL50-solutions/1480-movie-rating": {
+  "difficulty": "Medium",
+  "id": 1341,
+  "slug": "movie-rating",
+  "title": "Movie Rating"
+ },
+ "SQL50-solutions/1670-patients-with-a-condition": {
+  "difficulty": "Easy",
+  "id": 1527,
+  "slug": "patients-with-a-condition",
+  "title": "Patients With a Condition"
+ },
+ "SQL50-solutions/176-second-highest-salary": {
+  "difficulty": "Medium",
+  "id": 176,
+  "slug": "second-highest-salary",
+  "title": "Second Highest Salary"
+ },
+ "SQL50-solutions/180-consecutive-numbers": {
+  "difficulty": "Medium",
+  "id": 180,
+  "slug": "consecutive-numbers",
+  "title": "Consecutive Numbers"
+ },
+ "SQL50-solutions/1801-average-time-of-process-per-machine": {
+  "difficulty": "Easy",
+  "id": 1661,
+  "slug": "average-time-of-process-per-machine",
+  "title": "Average Time of Process per Machine"
+ },
+ "SQL50-solutions/1811-fix-names-in-a-table": {
+  "difficulty": "Easy",
+  "id": 1667,
+  "slug": "fix-names-in-a-table",
+  "title": "Fix Names in a Table"
+ },
+ "SQL50-solutions/185-department-top-three-salaries": {
+  "difficulty": "Hard",
+  "id": 185,
+  "slug": "department-top-three-salaries",
+  "title": "Department Top Three Salaries"
+ },
+ "SQL50-solutions/1877-find-followers-count": {
+  "difficulty": "Easy",
+  "id": 1729,
+  "slug": "find-followers-count",
+  "title": "Find Followers Count"
+ },
+ "SQL50-solutions/1882-the-number-of-employees-which-report-to-each-employee": {
+  "difficulty": "Easy",
+  "id": 1731,
+  "slug": "the-number-of-employees-which-report-to-each-employee",
+  "title": "The Number of Employees Which Report to Each Employee"
+ },
+ "SQL50-solutions/1942-primary-department-for-each-employee": {
+  "difficulty": "Easy",
+  "id": 1789,
+  "slug": "primary-department-for-each-employee",
+  "title": "Primary Department for Each Employee"
+ },
+ "SQL50-solutions/196-delete-duplicate-emails": {
+  "difficulty": "Easy",
+  "id": 196,
+  "slug": "delete-duplicate-emails",
+  "title": "Delete Duplicate Emails"
+ },
+ "SQL50-solutions/197-rising-temperature": {
+  "difficulty": "Easy",
+  "id": 197,
+  "slug": "rising-temperature",
+  "title": "Rising Temperature"
+ },
+ "SQL50-solutions/2087-confirmation-rate": {
+  "difficulty": "Medium",
+  "id": 1934,
+  "slug": "confirmation-rate",
+  "title": "Confirmation Rate"
+ },
+ "SQL50-solutions/2495-number-of-unique-subjects-taught-by-each-teacher": {
+  "difficulty": "Easy",
+  "id": 2356,
+  "slug": "number-of-unique-subjects-taught-by-each-teacher",
+  "title": "Number of Unique Subjects Taught by Each Teacher"
+ },
+ "SQL50-solutions/570-managers-with-at-least-5-direct-reports": {
+  "difficulty": "Medium",
+  "id": 570,
+  "slug": "managers-with-at-least-5-direct-reports",
+  "title": "Managers with at Least 5 Direct Reports"
+ },
+ "SQL50-solutions/577-employee-bonus": {
+  "difficulty": "Easy",
+  "id": 577,
+  "slug": "employee-bonus",
+  "title": "Employee Bonus"
+ },
+ "SQL50-solutions/585-investments-in-2016": {
+  "difficulty": "Medium",
+  "id": 585,
+  "slug": "investments-in-2016",
+  "title": "Investments in 2016"
+ },
+ "SQL50-solutions/596-classes-more-than-5-students": {
+  "difficulty": "Easy",
+  "id": 596,
+  "slug": "classes-more-than-5-students",
+  "title": "Classes With at Least 5 Students"
+ },
+ "SQL50-solutions/602-friend-requests-ii-who-has-the-most-friends": {
+  "difficulty": "Medium",
+  "id": 602,
+  "slug": "friend-requests-ii-who-has-the-most-friends",
+  "title": "Friend Requests II: Who Has the Most Friends"
+ },
+ "SQL50-solutions/610-triangle-judgement": {
+  "difficulty": "Easy",
+  "id": 610,
+  "slug": "triangle-judgement",
+  "title": "Triangle Judgement"
+ },
+ "SQL50-solutions/619-biggest-single-number": {
+  "difficulty": "Easy",
+  "id": 619,
+  "slug": "biggest-single-number",
+  "title": "Biggest Single Number"
+ },
+ "SQL50-solutions/620-not-boring-movies": {
+  "difficulty": "Easy",
+  "id": 620,
+  "slug": "not-boring-movies",
+  "title": "Not Boring Movies"
+ },
+ "SQL50-solutions/626-exchange-seats": {
+  "difficulty": "Medium",
+  "id": 626,
+  "slug": "exchange-seats",
+  "title": "Exchange Seats"
+ }
+}
