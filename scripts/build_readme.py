@@ -65,6 +65,8 @@ def build():
     tot = [x + y for x, y in zip(a, s)]
     L = []
     L += ["# Leetcode-Solutions", "",
+          "[![checks](https://github.com/Viraj-Anand/Leetcode-Solutions/actions/workflows/checks.yml/badge.svg)]"
+          "(https://github.com/Viraj-Anand/Leetcode-Solutions/actions/workflows/checks.yml)", "",
           f"**{tot[3]} accepted LeetCode solutions** ({a[3]} algorithm problems in Python, {s[3]} from the SQL 50 study plan), "
           "each in its own folder with the problem statement beside the code.", "",
           "| | 🟢 Easy | 🟡 Medium | 🔴 Hard | Total |", "|---|---:|---:|---:|---:|",
