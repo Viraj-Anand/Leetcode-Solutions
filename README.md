@@ -1,5 +1,7 @@
 # Leetcode-Solutions
 
+[![checks](https://github.com/Viraj-Anand/Leetcode-Solutions/actions/workflows/checks.yml/badge.svg)](https://github.com/Viraj-Anand/Leetcode-Solutions/actions/workflows/checks.yml)
+
 **90 accepted LeetCode solutions** (57 algorithm problems in Python, 33 from the SQL 50 study plan), each in its own folder with the problem statement beside the code.
 
 | | 🟢 Easy | 🟡 Medium | 🔴 Hard | Total |
