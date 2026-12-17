@@ -20,6 +20,8 @@ def fetch(slug):
 def main():
     cache = ROOT / "problems.json"
     out = json.loads(cache.read_text()) if cache.exists() else {}
+    verified = 0
+    failed = 0
     for d in sorted([*ROOT.glob("[0-9]*-*"), *ROOT.glob("SQL50-solutions/[0-9]*-*")]):
         key = d.relative_to(ROOT).as_posix()
         if key in out:
@@ -28,11 +30,16 @@ def main():
         q = fetch(ALIASES.get(slug, slug))
         if not q:
             print("NOT FOUND:", key, file=sys.stderr)
+            failed += 1
             continue
         out[key] = {"slug": slug, "id": int(q["questionFrontendId"]), "title": q["title"], "difficulty": q["difficulty"]}
         print(key, "->", out[key]["id"], out[key]["difficulty"], file=sys.stderr)
+        verified += 1
         time.sleep(0.7)
     cache.write_text(json.dumps(out, indent=1, sort_keys=True))
+    print(f"Verified: {verified} Failed: {failed}")
+    return verified, failed
 
 
-main()
+if __name__ == "__main__":
+    main()

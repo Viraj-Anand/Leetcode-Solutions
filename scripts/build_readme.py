@@ -5,6 +5,7 @@
 
 Section assignment is the hand-kept SECTIONS table below; everything else is computed.
 """
+import argparse
 import json
 import re
 import sys
@@ -14,6 +15,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 EMOJI = {"Easy": "🟢 Easy", "Medium": "🟡 Medium", "Hard": "🔴 Hard"}
 ORDER = {"Easy": 0, "Medium": 1, "Hard": 2}
+# the only part of the output that may differ between runs on different days
+DATE_LINE = re.compile(r"Last updated [\d-]+")
 
 SECTIONS = {
     "Arrays and hashing": ["best-time-to-buy-and-sell-stock", "contains-duplicate", "convert-1d-array-into-2d-array", "find-all-numbers-disappeared-in-an-array", "missing-number", "move-zeroes", "range-sum-query-immutable", "single-number", "two-sum", "find-all-duplicates-in-an-array", "longest-consecutive-sequence"],
@@ -32,27 +35,36 @@ TECHNIQUES = [("JOIN", r"\bjoin\b"), ("GROUP BY", r"\bgroup\s+by\b"), ("Subquery
               ("CASE", r"\bcase\b"), ("CTE (WITH)", r"^\s*with\b"), ("Window function", r"\bover\s*\(")]
 
 
+class BuildError(Exception):
+    """The inputs are inconsistent; nothing is written."""
+
+
+def linked(rel):
+    """Return ``rel`` if that file exists under ROOT, else raise BuildError naming it."""
+    if not (ROOT / rel).is_file():
+        raise BuildError(f"missing linked file: {rel}")
+    return rel
+
+
 def build():
     probs = json.loads((ROOT / "problems.json").read_text(encoding="utf8"))
     alg = {v["slug"]: (k, v) for k, v in probs.items() if not k.startswith("SQL50")}
     sql = [(k, v) for k, v in probs.items() if k.startswith("SQL50")]
     assigned = [s for v in SECTIONS.values() for s in v]
-    assert sorted(assigned) == sorted(alg), f"section table out of sync: {set(alg) ^ set(assigned)}"
+    if sorted(assigned) != sorted(alg):
+        raise BuildError(f"section table out of sync: {set(alg) ^ set(assigned)}")
 
     def row(k, v, ext):
-        f = k.split("/")[-1]
-        path = f"{k}/{v['slug']}.{ext}"
-        missing = not (ROOT / path).exists()
+        path = linked(f"{k}/{v['slug']}.{ext}")
+        notes = linked(f"{k}/README.md")
         return (v["difficulty"], v["title"],
                 f"| {v['id']} | [{v['title']}](https://leetcode.com/problems/{URL_SLUG.get(v['slug'], v['slug'])}/) | {EMOJI[v['difficulty']]} | "
-                f"[{v['slug']}.{ext}]({path}) | [notes]({k}/README.md) |"), missing
+                f"[{v['slug']}.{ext}]({path}) | [notes]({notes}) |")
 
     def table(items, ext, out):
-        rows = sorted((row(k, v, ext) for k, v in items), key=lambda r: (ORDER[r[0][0]], r[0][1]))
-        miss = [r for r in rows if r[1]]
-        assert not miss, "missing files"
+        rows = sorted((row(k, v, ext) for k, v in items), key=lambda r: (ORDER[r[0]], r[1]))
         out += ["| LeetCode # | Problem | Difficulty | Solution | Notes |", "|---:|---|---|---|---|"]
-        out += [r[0][2] for r in rows]
+        out += [r[2] for r in rows]
 
     def tally(items):
         t = [0, 0, 0]
@@ -96,7 +108,7 @@ def build():
         L.append("")
     L += ["## SQL", "",
           "MySQL dialect (LeetCode's default for the SQL 50 plan). Solutions are in [SQL50-solutions](SQL50-solutions/).", ""]
-    texts = [(ROOT / f"{k}/{v['slug']}.sql").read_text(encoding="utf8", errors="replace").lower() for k, v in sql]
+    texts = [(ROOT / linked(f"{k}/{v['slug']}.sql")).read_text(encoding="utf8", errors="replace").lower() for k, v in sql]
     parts = [f"{lab}: {sum(1 for t in texts if re.search(rx, t, re.M))}" for lab, rx in TECHNIQUES]
     L += ["Technique tally (solutions using each, counted from the files by regex, so approximate): " + " · ".join(parts), ""]
     table(sql, "sql", L)
@@ -108,13 +120,35 @@ def build():
     return "\n".join(L)
 
 
-if __name__ == "__main__":
-    out = build()
-    p = ROOT / "README.md"
-    if "--check" in sys.argv:
-        # ignore the date line so a day passing is not "drift"
-        norm = lambda t: re.sub(r"Last updated [\d-]+", "", t)
-        cur = p.read_text(encoding="utf8") if p.exists() else ""
-        sys.exit(0 if norm(cur) == norm(out) else "README.md is out of date: run python scripts/build_readme.py")
-    p.write_text(out, encoding="utf8", newline="\n")
+def is_current(path, out):
+    """True if the file at ``path`` matches ``out``, ignoring the date line so a day passing is not "drift"."""
+    if not path.is_file():
+        return False
+    return DATE_LINE.sub("", path.read_text(encoding="utf8")) == DATE_LINE.sub("", out)
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Generate README.md, or with --check verify it is current without writing.")
+    parser.add_argument("--check", action="store_true",
+                        help="exit 1 if README.md is out of date or a linked file is missing; never write")
+    args = parser.parse_args(argv)
+
+    try:
+        out = build()
+    except BuildError as e:
+        print(f"error: {e}", file=sys.stderr)
+        return 1
+
+    readme = ROOT / "README.md"
+    if args.check:
+        if is_current(readme, out):
+            return 0
+        print("README.md is out of date: run python scripts/build_readme.py", file=sys.stderr)
+        return 1
+    readme.write_text(out, encoding="utf8", newline="\n")
     print("wrote README.md")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
