@@ -160,6 +160,17 @@ def test_unreadable_problems_json_is_a_clean_error(repo):
     assert digest(repo / "README.md") == readme_before
 
 
+def test_problems_json_with_utf8_bom_is_accepted(repo):
+    # Windows PowerShell 5.1 and Notepad often save UTF-8 with a byte-order mark
+    raw = (repo / "problems.json").read_bytes()
+    (repo / "problems.json").write_bytes(b"\xef\xbb\xbf" + raw)
+
+    result = run(repo, "--check")
+
+    assert result.returncode == 0, result.stderr
+    assert "Traceback" not in result.stderr
+
+
 def test_problems_json_entry_with_bad_difficulty_is_a_clean_error(repo):
     (repo / "problems.json").write_text(json.dumps(
         {"1-two-sum": {"slug": "two-sum", "id": 1, "title": "Two Sum", "difficulty": "Med"}}), encoding="utf8")

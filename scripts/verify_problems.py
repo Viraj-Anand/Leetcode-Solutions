@@ -20,7 +20,8 @@ def fetch(slug):
 def main():
     cache = ROOT / "problems.json"
     try:
-        out = json.loads(cache.read_text(encoding="utf8")) if cache.exists() else {}
+        # utf-8-sig: accept a BOM (Notepad / PowerShell 5.1), the same as build_readme.py
+        out = json.loads(cache.read_text(encoding="utf-8-sig")) if cache.exists() else {}
     except OSError as e:
         # directory / permission problem: do not continue, the finally block would try to overwrite it
         print(f"problems.json could not be read, not overwriting it: {e}", file=sys.stderr)

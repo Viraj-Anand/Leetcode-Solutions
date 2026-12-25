@@ -148,6 +148,23 @@ def test_cache_with_non_ascii_titles_survives_a_rewrite(vp, monkeypatch, tmp_pat
     assert saved["1-two-sum"]["title"] == "Café 中文"
 
 
+def test_cache_with_utf8_bom_is_read_and_kept(vp, monkeypatch, tmp_path, capsys):
+    # Windows PowerShell 5.1 and Notepad save UTF-8 with a BOM; build_readme.py accepts it, so this must too.
+    root = make_root(tmp_path, ["1-two-sum", "2-add-two-numbers"])
+    cached = {"1-two-sum": {"slug": "two-sum", "id": 1, "title": "Two Sum", "difficulty": "Easy"}}
+    (root / "problems.json").write_bytes(b"\xef\xbb\xbf" + json.dumps(cached).encode("utf8"))
+    fetch = stub_fetch()
+    monkeypatch.setattr(vp, "ROOT", root)
+    monkeypatch.setattr(vp, "fetch", fetch)
+
+    assert vp.main() == (1, 0)
+
+    assert fetch.calls == ["add-two-numbers"]
+    saved = json.loads((root / "problems.json").read_text(encoding="utf8"))
+    assert saved["1-two-sum"] == cached["1-two-sum"]
+    assert "2-add-two-numbers" in saved
+
+
 def test_malformed_cache_is_a_clean_error_and_is_not_overwritten(vp, monkeypatch, tmp_path, capsys):
     root = make_root(tmp_path, ["1-two-sum"])
     cache = root / "problems.json"

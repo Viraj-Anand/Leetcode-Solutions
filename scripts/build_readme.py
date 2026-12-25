@@ -68,7 +68,7 @@ def validate(probs):
 
 def build():
     try:
-        probs = json.loads((ROOT / "problems.json").read_text(encoding="utf8"))
+        probs = json.loads((ROOT / "problems.json").read_text(encoding="utf-8-sig"))
     except ValueError as e:
         raise BuildError(f"problems.json is not valid JSON: {e}")
     validate(probs)
