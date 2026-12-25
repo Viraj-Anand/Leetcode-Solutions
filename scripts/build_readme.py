@@ -173,6 +173,9 @@ def main(argv=None):
     except BuildError as e:
         print(f"error: {e}", file=sys.stderr)
         return 1
+    except OSError as e:  # e.g. problems.json is a directory or unreadable; names the file
+        print(f"error: cannot read input: {e}", file=sys.stderr)
+        return 1
 
     readme = ROOT / "README.md"
     try:

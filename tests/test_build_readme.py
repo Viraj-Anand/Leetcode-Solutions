@@ -147,6 +147,19 @@ def test_malformed_problems_json_is_a_clean_error(repo):
     assert "Traceback" not in result.stderr
 
 
+def test_unreadable_problems_json_is_a_clean_error(repo):
+    (repo / "problems.json").unlink()
+    (repo / "problems.json").mkdir()  # a directory cannot be read as a file
+    readme_before = digest(repo / "README.md")
+
+    result = run(repo, "--check")
+
+    assert result.returncode == 1
+    assert "problems.json" in result.stderr
+    assert "Traceback" not in result.stderr
+    assert digest(repo / "README.md") == readme_before
+
+
 def test_problems_json_entry_with_bad_difficulty_is_a_clean_error(repo):
     (repo / "problems.json").write_text(json.dumps(
         {"1-two-sum": {"slug": "two-sum", "id": 1, "title": "Two Sum", "difficulty": "Med"}}), encoding="utf8")

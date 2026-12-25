@@ -2,7 +2,7 @@
 
     python scripts/verify_problems.py        # needs internet; rerun only when you add problems
 """
-import json, re, sys, time, urllib.request
+import http.client, json, re, sys, time, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -21,6 +21,10 @@ def main():
     cache = ROOT / "problems.json"
     try:
         out = json.loads(cache.read_text(encoding="utf8")) if cache.exists() else {}
+    except OSError as e:
+        # directory / permission problem: do not continue, the finally block would try to overwrite it
+        print(f"problems.json could not be read, not overwriting it: {e}", file=sys.stderr)
+        raise SystemExit(1)
     except ValueError as e:
         # refuse to continue: writing back would replace the user's file with fresh results only
         print(f"problems.json is not valid JSON, not overwriting it: {e}", file=sys.stderr)
@@ -43,7 +47,7 @@ def main():
                     failed += 1
                     continue
                 entry = {"slug": slug, "id": int(q["questionFrontendId"]), "title": q["title"], "difficulty": q["difficulty"]}
-            except (OSError, ValueError, KeyError, TypeError) as e:
+            except (OSError, ValueError, KeyError, TypeError, http.client.HTTPException) as e:
                 # one bad response must not discard the results already fetched this run
                 print("LOOKUP FAILED:", key, e, file=sys.stderr)
                 failed += 1

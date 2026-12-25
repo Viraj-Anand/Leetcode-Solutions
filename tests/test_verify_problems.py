@@ -4,6 +4,7 @@ The script talks to the LeetCode API and writes problems.json, so these tests
 point its ROOT at a temporary directory and replace fetch() with a stub.
 """
 
+import http.client
 import importlib.util
 import json
 import time
@@ -162,3 +163,40 @@ def test_malformed_cache_is_a_clean_error_and_is_not_overwritten(vp, monkeypatch
     assert "problems.json" in capsys.readouterr().err
     assert fetch.calls == []
     assert cache.read_text(encoding="utf8") == "{not json"
+
+
+def test_unreadable_cache_is_a_clean_error(vp, monkeypatch, tmp_path, capsys):
+    root = make_root(tmp_path, ["1-two-sum"])
+    (root / "problems.json").mkdir()  # exists() is True, read_text raises OSError
+    fetch = stub_fetch()
+    monkeypatch.setattr(vp, "ROOT", root)
+    monkeypatch.setattr(vp, "fetch", fetch)
+
+    with pytest.raises(SystemExit) as exc:
+        vp.main()
+
+    assert exc.value.code == 1
+    assert "problems.json" in capsys.readouterr().err
+    assert fetch.calls == []
+    assert (root / "problems.json").is_dir()
+
+
+def test_dropped_connection_for_one_slug_does_not_abort_the_run(vp, monkeypatch, tmp_path, capsys):
+    root = make_root(tmp_path, ["1-two-sum", "2-add-two-numbers", "3-dropped-problem"])
+    monkeypatch.setattr(vp, "ROOT", root)
+    stub = stub_fetch()
+
+    def dropping_fetch(slug):
+        if slug == "two-sum":
+            raise http.client.IncompleteRead(b"")
+        return stub(slug)
+
+    monkeypatch.setattr(vp, "fetch", dropping_fetch)
+
+    assert vp.main() == (2, 1)
+
+    captured = capsys.readouterr()
+    assert "LOOKUP FAILED: 1-two-sum" in captured.err
+    assert captured.out == "Verified: 2 Failed: 1\n"
+    saved = json.loads((root / "problems.json").read_text(encoding="utf8"))
+    assert sorted(saved) == ["2-add-two-numbers", "3-dropped-problem"]
