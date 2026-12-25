@@ -124,6 +124,18 @@ def test_check_fails_when_a_folder_is_not_in_problems_json(repo):
     assert digest(repo / "README.md") == readme_before
 
 
+def test_stray_file_named_like_a_problem_is_not_treated_as_a_folder(repo):
+    # a notes file whose name matches the folder pattern must not fail --check
+    (repo / "999-scratch-notes.txt").write_text("notes\n", encoding="utf8")
+    readme_before = digest(repo / "README.md")
+
+    result = run(repo, "--check")
+
+    assert result.returncode == 0, result.stderr
+    assert "999-scratch-notes.txt" not in result.stderr
+    assert digest(repo / "README.md") == readme_before
+
+
 def test_check_fails_when_two_folders_share_a_slug(repo):
     probs = json.loads((repo / "problems.json").read_text(encoding="utf8"))
     shutil.copytree(repo / "1-two-sum", repo / "999-two-sum")

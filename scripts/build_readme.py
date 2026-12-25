@@ -73,7 +73,7 @@ def build():
         raise BuildError(f"problems.json is not valid JSON: {e}")
     validate(probs)
     # same globs as verify_problems.py: a folder with no entry would be silently left out of the README
-    on_disk = [d.relative_to(ROOT).as_posix() for d in [*ROOT.glob("[0-9]*-*"), *ROOT.glob("SQL50-solutions/[0-9]*-*")]]
+    on_disk = [d.relative_to(ROOT).as_posix() for d in [*ROOT.glob("[0-9]*-*"), *ROOT.glob("SQL50-solutions/[0-9]*-*")] if d.is_dir()]
     unlisted = sorted(k for k in on_disk if k not in probs)
     if unlisted:
         raise BuildError(f"folders missing from problems.json (run scripts/verify_problems.py): {', '.join(unlisted)}")

@@ -36,7 +36,8 @@ def main():
     verified = 0
     failed = 0
     try:
-        for d in sorted([*ROOT.glob("[0-9]*-*"), *ROOT.glob("SQL50-solutions/[0-9]*-*")]):
+        # is_dir(): a stray file named like a problem (e.g. notes) is not a folder to fetch
+        for d in sorted(d for d in [*ROOT.glob("[0-9]*-*"), *ROOT.glob("SQL50-solutions/[0-9]*-*")] if d.is_dir()):
             key = d.relative_to(ROOT).as_posix()
             if key in out:
                 continue

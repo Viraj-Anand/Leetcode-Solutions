@@ -83,6 +83,21 @@ def test_no_problems_prints_zero_summary(vp, monkeypatch, tmp_path, capsys):
     assert capsys.readouterr().out == "Verified: 0 Failed: 0\n"
 
 
+def test_stray_file_named_like_a_problem_is_not_fetched(vp, monkeypatch, tmp_path, capsys):
+    root = make_root(tmp_path, ["1-two-sum"])
+    (root / "3-notes.txt").write_text("just a note")  # a file, not a problem folder
+    fetch = stub_fetch()
+    monkeypatch.setattr(vp, "ROOT", root)
+    monkeypatch.setattr(vp, "fetch", fetch)
+
+    assert vp.main() == (1, 0)
+
+    assert fetch.calls == ["two-sum"]
+    assert capsys.readouterr().out == "Verified: 1 Failed: 0\n"
+    saved = json.loads((root / "problems.json").read_text())
+    assert sorted(saved) == ["1-two-sum"]
+
+
 def test_failed_lookups_are_reported_on_stderr(vp, monkeypatch, tmp_path, capsys):
     root = make_root(tmp_path, ["3-made-up-problem"])
     monkeypatch.setattr(vp, "ROOT", root)
