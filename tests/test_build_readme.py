@@ -195,6 +195,22 @@ def test_problems_json_entry_with_bad_difficulty_is_a_clean_error(repo):
     assert "Traceback" not in result.stderr
 
 
+@pytest.mark.parametrize("blank", ["", "   "])
+def test_problems_json_entry_with_blank_title_is_a_clean_error(repo, blank):
+    # verify_problems.py refuses blank titles; build_readme.py must too, or the README gets an empty link text
+    path = repo / "problems.json"
+    probs = json.loads(path.read_text(encoding="utf8"))
+    probs["1-two-sum"]["title"] = blank
+    path.write_text(json.dumps(probs), encoding="utf8")
+
+    result = run(repo, "--check")
+
+    assert result.returncode == 1
+    assert "1-two-sum" in result.stderr
+    assert "title" in result.stderr
+    assert "Traceback" not in result.stderr
+
+
 def test_unreadable_readme_is_a_clean_error_in_check_mode(repo):
     (repo / "README.md").write_bytes(b"\xff\xfe not utf-8 \x80")
 

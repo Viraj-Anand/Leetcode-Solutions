@@ -62,6 +62,9 @@ def validate(probs):
                 raise BuildError(f"problems.json entry {k!r} is missing {field!r}")
             if type(v[field]) is not kind:
                 raise BuildError(f"problems.json entry {k!r}: {field!r} must be {kind.__name__}")
+            # verify_problems.py refuses blank titles too; an empty title or slug would render an empty link
+            if field in ("slug", "title") and not v[field].strip():
+                raise BuildError(f"problems.json entry {k!r}: {field!r} must not be empty")
         if v["difficulty"] not in EMOJI:
             raise BuildError(f"problems.json entry {k!r}: difficulty {v['difficulty']!r} must be one of {', '.join(EMOJI)}")
 

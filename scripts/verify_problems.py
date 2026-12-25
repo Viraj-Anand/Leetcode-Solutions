@@ -35,6 +35,7 @@ def main():
         raise SystemExit(1)
     verified = 0
     failed = 0
+    write_failed = False
     try:
         # is_dir(): a stray file named like a problem (e.g. notes) is not a folder to fetch
         for d in sorted(d for d in [*ROOT.glob("[0-9]*-*"), *ROOT.glob("SQL50-solutions/[0-9]*-*")] if d.is_dir()):
@@ -52,6 +53,9 @@ def main():
                 # build_readme.py rejects these, so never cache them
                 if not isinstance(entry["title"], str):
                     raise ValueError(f"bad title {entry['title']!r}")
+                # an empty title would render as an empty link text in README.md
+                if not entry["title"].strip():
+                    raise ValueError(f"empty title {entry['title']!r}")
                 if entry["difficulty"] not in ("Easy", "Medium", "Hard"):
                     raise ValueError(f"bad difficulty {entry['difficulty']!r}")
             except (OSError, ValueError, KeyError, TypeError, http.client.HTTPException) as e:
@@ -65,7 +69,14 @@ def main():
             time.sleep(0.7)
     finally:
         # runs even if the loop is interrupted, so results fetched so far are kept
-        cache.write_text(json.dumps(out, indent=1, sort_keys=True), encoding="utf8")
+        try:
+            cache.write_text(json.dumps(out, indent=1, sort_keys=True), encoding="utf8")
+        except OSError as e:
+            # e.g. a read-only file: report it plainly instead of a traceback after all the lookups
+            print(f"problems.json could not be written, results from this run are not saved: {e}", file=sys.stderr)
+            write_failed = True
+    if write_failed:
+        raise SystemExit(1)
     print(f"Verified: {verified} Failed: {failed}")
     return verified, failed
 

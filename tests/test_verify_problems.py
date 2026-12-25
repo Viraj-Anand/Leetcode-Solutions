@@ -173,6 +173,27 @@ def test_response_build_readme_would_reject_is_not_cached(vp, monkeypatch, tmp_p
     assert sorted(saved) == ["2-add-two-numbers"]
 
 
+@pytest.mark.parametrize("empty_title", ["", "   "])
+def test_empty_title_is_not_cached(vp, monkeypatch, tmp_path, capsys, empty_title):
+    # An empty title would render as an empty link text in README.md, so treat it as a failed lookup.
+    root = make_root(tmp_path, ["1-two-sum", "2-add-two-numbers"])
+    monkeypatch.setattr(vp, "ROOT", root)
+    stub = stub_fetch()
+
+    def blank_title_fetch(slug):
+        if slug == "two-sum":
+            return {"questionFrontendId": "1", "title": empty_title, "difficulty": "Easy"}
+        return stub(slug)
+
+    monkeypatch.setattr(vp, "fetch", blank_title_fetch)
+
+    assert vp.main() == (1, 1)
+
+    assert "LOOKUP FAILED: 1-two-sum" in capsys.readouterr().err
+    saved = json.loads((root / "problems.json").read_text(encoding="utf8"))
+    assert sorted(saved) == ["2-add-two-numbers"]
+
+
 def test_cache_with_non_ascii_titles_survives_a_rewrite(vp, monkeypatch, tmp_path, capsys):
     # Windows defaults to cp1252 for read_text/write_text; the cache must be read and written as UTF-8.
     root = make_root(tmp_path, ["1-two-sum"])
@@ -236,6 +257,31 @@ def test_unreadable_cache_is_a_clean_error(vp, monkeypatch, tmp_path, capsys):
     assert "problems.json" in capsys.readouterr().err
     assert fetch.calls == []
     assert (root / "problems.json").is_dir()
+
+
+def test_unwritable_cache_after_lookups_is_a_clean_error(vp, monkeypatch, tmp_path, capsys):
+    # chmod does not block writes when running as root, so fail the write itself.
+    root = make_root(tmp_path, ["1-two-sum"])
+    monkeypatch.setattr(vp, "ROOT", root)
+    monkeypatch.setattr(vp, "fetch", stub_fetch())
+    real_write_text = Path.write_text
+
+    def refuse_cache_write(self, *args, **kwargs):
+        if self.name == "problems.json":
+            raise PermissionError(13, "read-only", str(self))
+        return real_write_text(self, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "write_text", refuse_cache_write)
+
+    with pytest.raises(SystemExit) as exc:
+        vp.main()
+
+    assert exc.value.code == 1
+    captured = capsys.readouterr()
+    assert "problems.json could not be written" in captured.err
+    assert "1-two-sum ->" in captured.err  # the lookup was done before the write failed
+    assert "Traceback" not in captured.err
+    assert "Verified:" not in captured.out
 
 
 def test_dropped_connection_for_one_slug_does_not_abort_the_run(vp, monkeypatch, tmp_path, capsys):
