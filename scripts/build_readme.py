@@ -46,9 +46,44 @@ def linked(rel):
     return rel
 
 
+# every problems.json entry needs these keys, each with this JSON type
+FIELDS = {"slug": str, "id": int, "title": str, "difficulty": str}
+
+
+def validate(probs):
+    """Raise BuildError naming the first entry or field that build() could not use."""
+    if not isinstance(probs, dict):
+        raise BuildError("problems.json must be a JSON object keyed by folder name")
+    for k, v in probs.items():
+        if not isinstance(v, dict):
+            raise BuildError(f"problems.json entry {k!r} must be an object")
+        for field, kind in FIELDS.items():
+            if field not in v:
+                raise BuildError(f"problems.json entry {k!r} is missing {field!r}")
+            if type(v[field]) is not kind:
+                raise BuildError(f"problems.json entry {k!r}: {field!r} must be {kind.__name__}")
+        if v["difficulty"] not in EMOJI:
+            raise BuildError(f"problems.json entry {k!r}: difficulty {v['difficulty']!r} must be one of {', '.join(EMOJI)}")
+
+
 def build():
-    probs = json.loads((ROOT / "problems.json").read_text(encoding="utf8"))
-    alg = {v["slug"]: (k, v) for k, v in probs.items() if not k.startswith("SQL50")}
+    try:
+        probs = json.loads((ROOT / "problems.json").read_text(encoding="utf8"))
+    except ValueError as e:
+        raise BuildError(f"problems.json is not valid JSON: {e}")
+    validate(probs)
+    # same globs as verify_problems.py: a folder with no entry would be silently left out of the README
+    on_disk = [d.relative_to(ROOT).as_posix() for d in [*ROOT.glob("[0-9]*-*"), *ROOT.glob("SQL50-solutions/[0-9]*-*")]]
+    unlisted = sorted(k for k in on_disk if k not in probs)
+    if unlisted:
+        raise BuildError(f"folders missing from problems.json (run scripts/verify_problems.py): {', '.join(unlisted)}")
+    alg = {}
+    for k, v in probs.items():
+        if k.startswith("SQL50"):
+            continue
+        if v["slug"] in alg:
+            raise BuildError(f"duplicate slug {v['slug']!r}: {alg[v['slug']][0]} and {k}")
+        alg[v["slug"]] = (k, v)
     sql = [(k, v) for k, v in probs.items() if k.startswith("SQL50")]
     assigned = [s for v in SECTIONS.values() for s in v]
     if sorted(assigned) != sorted(alg):
@@ -140,12 +175,16 @@ def main(argv=None):
         return 1
 
     readme = ROOT / "README.md"
-    if args.check:
-        if is_current(readme, out):
-            return 0
-        print("README.md is out of date: run python scripts/build_readme.py", file=sys.stderr)
+    try:
+        if args.check:
+            if is_current(readme, out):
+                return 0
+            print("README.md is out of date: run python scripts/build_readme.py", file=sys.stderr)
+            return 1
+        readme.write_text(out, encoding="utf8", newline="\n")
+    except (OSError, ValueError) as e:  # ValueError covers UnicodeDecodeError
+        print(f"error: cannot use README.md: {e}", file=sys.stderr)
         return 1
-    readme.write_text(out, encoding="utf8", newline="\n")
     print("wrote README.md")
     return 0
 

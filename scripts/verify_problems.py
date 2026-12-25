@@ -19,24 +19,42 @@ def fetch(slug):
 
 def main():
     cache = ROOT / "problems.json"
-    out = json.loads(cache.read_text()) if cache.exists() else {}
+    try:
+        out = json.loads(cache.read_text(encoding="utf8")) if cache.exists() else {}
+    except ValueError as e:
+        # refuse to continue: writing back would replace the user's file with fresh results only
+        print(f"problems.json is not valid JSON, not overwriting it: {e}", file=sys.stderr)
+        raise SystemExit(1)
+    if not isinstance(out, dict):
+        print("problems.json must be a JSON object, not overwriting it", file=sys.stderr)
+        raise SystemExit(1)
     verified = 0
     failed = 0
-    for d in sorted([*ROOT.glob("[0-9]*-*"), *ROOT.glob("SQL50-solutions/[0-9]*-*")]):
-        key = d.relative_to(ROOT).as_posix()
-        if key in out:
-            continue
-        slug = re.sub(r"^\d+-", "", d.name)
-        q = fetch(ALIASES.get(slug, slug))
-        if not q:
-            print("NOT FOUND:", key, file=sys.stderr)
-            failed += 1
-            continue
-        out[key] = {"slug": slug, "id": int(q["questionFrontendId"]), "title": q["title"], "difficulty": q["difficulty"]}
-        print(key, "->", out[key]["id"], out[key]["difficulty"], file=sys.stderr)
-        verified += 1
-        time.sleep(0.7)
-    cache.write_text(json.dumps(out, indent=1, sort_keys=True))
+    try:
+        for d in sorted([*ROOT.glob("[0-9]*-*"), *ROOT.glob("SQL50-solutions/[0-9]*-*")]):
+            key = d.relative_to(ROOT).as_posix()
+            if key in out:
+                continue
+            slug = re.sub(r"^\d+-", "", d.name)
+            try:
+                q = fetch(ALIASES.get(slug, slug))
+                if not q:
+                    print("NOT FOUND:", key, file=sys.stderr)
+                    failed += 1
+                    continue
+                entry = {"slug": slug, "id": int(q["questionFrontendId"]), "title": q["title"], "difficulty": q["difficulty"]}
+            except (OSError, ValueError, KeyError, TypeError) as e:
+                # one bad response must not discard the results already fetched this run
+                print("LOOKUP FAILED:", key, e, file=sys.stderr)
+                failed += 1
+                continue
+            out[key] = entry
+            print(key, "->", entry["id"], entry["difficulty"], file=sys.stderr)
+            verified += 1
+            time.sleep(0.7)
+    finally:
+        # runs even if the loop is interrupted, so results fetched so far are kept
+        cache.write_text(json.dumps(out, indent=1, sort_keys=True), encoding="utf8")
     print(f"Verified: {verified} Failed: {failed}")
     return verified, failed
 

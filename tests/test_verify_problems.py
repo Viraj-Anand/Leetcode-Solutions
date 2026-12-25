@@ -92,3 +92,73 @@ def test_failed_lookups_are_reported_on_stderr(vp, monkeypatch, tmp_path, capsys
     captured = capsys.readouterr()
     assert "NOT FOUND: 3-made-up-problem" in captured.err
     assert captured.out == "Verified: 0 Failed: 1\n"
+
+
+def test_one_failed_request_does_not_lose_the_other_results(vp, monkeypatch, tmp_path, capsys):
+    root = make_root(tmp_path, ["1-two-sum", "2-add-two-numbers", "3-timeout-problem"])
+    monkeypatch.setattr(vp, "ROOT", root)
+    stub = stub_fetch()
+
+    def flaky_fetch(slug):
+        if slug == "timeout-problem":
+            raise TimeoutError("timed out")
+        return stub(slug)
+
+    monkeypatch.setattr(vp, "fetch", flaky_fetch)
+
+    assert vp.main() == (2, 1)
+
+    assert "3-timeout-problem" in capsys.readouterr().err
+    saved = json.loads((root / "problems.json").read_text())
+    assert sorted(saved) == ["1-two-sum", "2-add-two-numbers"]
+
+
+def test_bad_response_for_one_slug_keeps_the_other_result(vp, monkeypatch, tmp_path, capsys):
+    root = make_root(tmp_path, ["1-two-sum", "2-add-two-numbers"])
+    monkeypatch.setattr(vp, "ROOT", root)
+    stub = stub_fetch()
+
+    def odd_fetch(slug):
+        if slug == "two-sum":
+            return {"questionFrontendId": None, "title": "x", "difficulty": "Easy"}
+        return stub(slug)
+
+    monkeypatch.setattr(vp, "fetch", odd_fetch)
+
+    assert vp.main() == (1, 1)
+
+    assert "1-two-sum" in capsys.readouterr().err
+    saved = json.loads((root / "problems.json").read_text())
+    assert sorted(saved) == ["2-add-two-numbers"]
+
+
+def test_cache_with_non_ascii_titles_survives_a_rewrite(vp, monkeypatch, tmp_path, capsys):
+    # Windows defaults to cp1252 for read_text/write_text; the cache must be read and written as UTF-8.
+    root = make_root(tmp_path, ["1-two-sum"])
+    (root / "problems.json").write_bytes(json.dumps(
+        {"1-two-sum": {"slug": "two-sum", "id": 1, "title": "Café 中文", "difficulty": "Easy"}},
+        ensure_ascii=False).encode("utf8"))
+    monkeypatch.setattr(vp, "ROOT", root)
+    monkeypatch.setattr(vp, "fetch", stub_fetch())
+
+    assert vp.main() == (0, 0)
+
+    saved = json.loads((root / "problems.json").read_text(encoding="utf8"))
+    assert saved["1-two-sum"]["title"] == "Café 中文"
+
+
+def test_malformed_cache_is_a_clean_error_and_is_not_overwritten(vp, monkeypatch, tmp_path, capsys):
+    root = make_root(tmp_path, ["1-two-sum"])
+    cache = root / "problems.json"
+    cache.write_text("{not json", encoding="utf8")
+    fetch = stub_fetch()
+    monkeypatch.setattr(vp, "ROOT", root)
+    monkeypatch.setattr(vp, "fetch", fetch)
+
+    with pytest.raises(SystemExit) as exc:
+        vp.main()
+
+    assert exc.value.code == 1
+    assert "problems.json" in capsys.readouterr().err
+    assert fetch.calls == []
+    assert cache.read_text(encoding="utf8") == "{not json"

@@ -110,3 +110,87 @@ def test_default_mode_rewrites_stale_readme_to_match_check(repo):
     assert run(repo).returncode == 0
     assert readme.read_text(encoding="utf8") != "stale\n"
     assert run(repo, "--check").returncode == 0
+
+
+def test_check_fails_when_a_folder_is_not_in_problems_json(repo):
+    shutil.copytree(repo / "1-two-sum", repo / "999-brand-new")
+    readme_before = digest(repo / "README.md")
+
+    result = run(repo, "--check")
+
+    assert result.returncode == 1
+    assert "999-brand-new" in result.stderr
+    assert "Traceback" not in result.stderr
+    assert digest(repo / "README.md") == readme_before
+
+
+def test_check_fails_when_two_folders_share_a_slug(repo):
+    probs = json.loads((repo / "problems.json").read_text(encoding="utf8"))
+    shutil.copytree(repo / "1-two-sum", repo / "999-two-sum")
+    probs["999-two-sum"] = probs["1-two-sum"]
+    (repo / "problems.json").write_text(json.dumps(probs), encoding="utf8")
+
+    result = run(repo, "--check")
+
+    assert result.returncode == 1
+    assert "duplicate slug" in result.stderr
+    assert "Traceback" not in result.stderr
+
+
+def test_malformed_problems_json_is_a_clean_error(repo):
+    (repo / "problems.json").write_text("{not json", encoding="utf8")
+
+    result = run(repo, "--check")
+
+    assert result.returncode == 1
+    assert "problems.json" in result.stderr
+    assert "Traceback" not in result.stderr
+
+
+def test_problems_json_entry_with_bad_difficulty_is_a_clean_error(repo):
+    (repo / "problems.json").write_text(json.dumps(
+        {"1-two-sum": {"slug": "two-sum", "id": 1, "title": "Two Sum", "difficulty": "Med"}}), encoding="utf8")
+
+    result = run(repo, "--check")
+
+    assert result.returncode == 1
+    assert "1-two-sum" in result.stderr
+    assert "difficulty" in result.stderr
+    assert "Traceback" not in result.stderr
+
+
+def test_unreadable_readme_is_a_clean_error_in_check_mode(repo):
+    (repo / "README.md").write_bytes(b"\xff\xfe not utf-8 \x80")
+
+    result = run(repo, "--check")
+
+    assert result.returncode == 1
+    assert "README.md" in result.stderr
+    assert "Traceback" not in result.stderr
+
+
+def test_unwritable_readme_is_a_clean_error_in_default_mode(repo):
+    readme = repo / "README.md"
+    readme.unlink()
+    readme.mkdir()  # a directory cannot be overwritten with a file
+
+    result = run(repo)
+
+    assert result.returncode == 1
+    assert "cannot use README.md" in result.stderr
+    assert "Traceback" not in result.stderr
+
+
+@pytest.mark.parametrize("bad_probs, expected", [
+    ([["1-two-sum"]], "JSON object"),                                                                   # top level is a list
+    ({"1-two-sum": {"id": 1, "title": "Two Sum", "difficulty": "Easy"}}, "missing 'slug'"),              # entry has no slug
+    ({"1-two-sum": {"slug": "two-sum", "id": "1", "title": "Two Sum", "difficulty": "Easy"}}, "'id' must be int"),  # id is a string
+])
+def test_other_malformed_problems_json_shapes_are_clean_errors(repo, bad_probs, expected):
+    (repo / "problems.json").write_text(json.dumps(bad_probs), encoding="utf8")
+
+    result = run(repo, "--check")
+
+    assert result.returncode == 1
+    assert expected in result.stderr
+    assert "Traceback" not in result.stderr
