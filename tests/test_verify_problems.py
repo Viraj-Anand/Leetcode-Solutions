@@ -148,6 +148,31 @@ def test_bad_response_for_one_slug_keeps_the_other_result(vp, monkeypatch, tmp_p
     assert sorted(saved) == ["2-add-two-numbers"]
 
 
+@pytest.mark.parametrize("bad", [
+    {"title": None, "difficulty": "Easy"},
+    {"title": "Two Sum", "difficulty": "Expert"},
+    {"title": "Two Sum", "difficulty": None},
+])
+def test_response_build_readme_would_reject_is_not_cached(vp, monkeypatch, tmp_path, capsys, bad):
+    # build_readme.py rejects these entries, so caching them would break the next build.
+    root = make_root(tmp_path, ["1-two-sum", "2-add-two-numbers"])
+    monkeypatch.setattr(vp, "ROOT", root)
+    stub = stub_fetch()
+
+    def odd_fetch(slug):
+        if slug == "two-sum":
+            return {"questionFrontendId": "1", **bad}
+        return stub(slug)
+
+    monkeypatch.setattr(vp, "fetch", odd_fetch)
+
+    assert vp.main() == (1, 1)
+
+    assert "LOOKUP FAILED: 1-two-sum" in capsys.readouterr().err
+    saved = json.loads((root / "problems.json").read_text(encoding="utf8"))
+    assert sorted(saved) == ["2-add-two-numbers"]
+
+
 def test_cache_with_non_ascii_titles_survives_a_rewrite(vp, monkeypatch, tmp_path, capsys):
     # Windows defaults to cp1252 for read_text/write_text; the cache must be read and written as UTF-8.
     root = make_root(tmp_path, ["1-two-sum"])

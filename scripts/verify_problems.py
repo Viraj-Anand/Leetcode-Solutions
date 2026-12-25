@@ -49,6 +49,11 @@ def main():
                     failed += 1
                     continue
                 entry = {"slug": slug, "id": int(q["questionFrontendId"]), "title": q["title"], "difficulty": q["difficulty"]}
+                # build_readme.py rejects these, so never cache them
+                if not isinstance(entry["title"], str):
+                    raise ValueError(f"bad title {entry['title']!r}")
+                if entry["difficulty"] not in ("Easy", "Medium", "Hard"):
+                    raise ValueError(f"bad difficulty {entry['difficulty']!r}")
             except (OSError, ValueError, KeyError, TypeError, http.client.HTTPException) as e:
                 # one bad response must not discard the results already fetched this run
                 print("LOOKUP FAILED:", key, e, file=sys.stderr)
