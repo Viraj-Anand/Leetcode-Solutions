@@ -22,13 +22,13 @@ ORDER = {"Easy": 0, "Medium": 1, "Hard": 2}
 DATE_LINE = re.compile(r"Last updated [\d-]+")
 
 SECTIONS = {
-    "Arrays and hashing": ["best-time-to-buy-and-sell-stock", "contains-duplicate", "convert-1d-array-into-2d-array", "find-all-numbers-disappeared-in-an-array", "missing-number", "move-zeroes", "range-sum-query-immutable", "single-number", "two-sum", "find-all-duplicates-in-an-array", "longest-consecutive-sequence"],
-    "Strings": ["find-the-difference", "string-to-integer-atoi"],
+    "Arrays and hashing": ["best-time-to-buy-and-sell-stock", "contains-duplicate", "convert-1d-array-into-2d-array", "find-all-numbers-disappeared-in-an-array", "missing-number", "move-zeroes", "range-sum-query-immutable", "single-number", "two-sum", "find-all-duplicates-in-an-array", "longest-consecutive-sequence", "group-anagrams", "valid-anagram", "3sum", "maximum-subarray", "container-with-most-water"],
+    "Strings": ["find-the-difference", "string-to-integer-atoi", "longest-substring-without-repeating-characters", "valid-parentheses"],
     "Binary search (including on the answer value)": ["kth-smallest-element-in-a-sorted-matrix", "peak-index-in-a-mountain-array"],
     "Linked lists": ["middle-of-the-linked-list", "palindrome-linked-list", "remove-duplicates-from-sorted-list", "remove-linked-list-elements", "reverse-linked-list", "add-two-numbers", "linked-list-cycle-ii", "odd-even-linked-list", "remove-nth-node-from-end-of-list", "reorder-list", "reverse-linked-list-ii", "rotate-list", "sort-list", "swap-nodes-in-pairs"],
     "Trees": ["average-of-levels-in-binary-tree", "invert-binary-tree", "maximum-depth-of-binary-tree", "minimum-depth-of-binary-tree", "same-tree", "subtree-of-another-tree", "binary-tree-level-order-traversal", "construct-binary-tree-from-preorder-and-inorder-traversal", "kth-smallest-element-in-a-bst", "lowest-common-ancestor-of-a-binary-search-tree", "validate-binary-search-tree", "binary-tree-maximum-path-sum"],
     "Graphs": ["clone-graph", "course-schedule", "course-schedule-ii", "number-of-islands", "pacific-atlantic-water-flow"],
-    "Dynamic programming": ["climbing-stairs", "coin-change", "combination-sum-iv", "longest-common-subsequence", "longest-increasing-subsequence", "word-break"],
+    "Dynamic programming": ["climbing-stairs", "coin-change", "combination-sum-iv", "longest-common-subsequence", "longest-increasing-subsequence", "word-break", "house-robber"],
     "Intervals": ["insert-interval", "interval-list-intersections", "merge-intervals", "minimum-number-of-arrows-to-burst-balloons", "non-overlapping-intervals"],
 }
 # folder slug -> real LeetCode URL slug, where LeetSync's differs
