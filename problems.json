@@ -11,6 +11,12 @@
   "slug": "same-tree",
   "title": "Same Tree"
  },
+ "1004-max-consecutive-ones-iii": {
+  "difficulty": "Medium",
+  "id": 1004,
+  "slug": "max-consecutive-ones-iii",
+  "title": "Max Consecutive Ones III"
+ },
  "102-binary-tree-level-order-traversal": {
   "difficulty": "Medium",
   "id": 102,
@@ -167,6 +173,18 @@
   "slug": "min-stack",
   "title": "Min Stack"
  },
+ "160-intersection-of-two-linked-lists": {
+  "difficulty": "Easy",
+  "id": 160,
+  "slug": "intersection-of-two-linked-lists",
+  "title": "Intersection of Two Linked Lists"
+ },
+ "167-two-sum-ii-input-array-is-sorted": {
+  "difficulty": "Medium",
+  "id": 167,
+  "slug": "two-sum-ii-input-array-is-sorted",
+  "title": "Two Sum II - Input Array Is Sorted"
+ },
  "169-majority-element": {
   "difficulty": "Easy",
   "id": 169,
@@ -178,6 +196,12 @@
   "id": 17,
   "slug": "letter-combinations-of-a-phone-number",
   "title": "Letter Combinations of a Phone Number"
+ },
+ "173-binary-search-tree-iterator": {
+  "difficulty": "Medium",
+  "id": 173,
+  "slug": "binary-search-tree-iterator",
+  "title": "Binary Search Tree Iterator"
  },
  "189-rotate-array": {
   "difficulty": "Medium",
@@ -497,6 +521,12 @@
   "slug": "insert-delete-getrandom-o1",
   "title": "Insert Delete GetRandom O(1)"
  },
+ "387-first-unique-character-in-a-string": {
+  "difficulty": "Easy",
+  "id": 387,
+  "slug": "first-unique-character-in-a-string",
+  "title": "First Unique Character in a String"
+ },
  "389-find-the-difference": {
   "difficulty": "Easy",
   "id": 389,
@@ -532,6 +562,12 @@
   "id": 42,
   "slug": "trapping-rain-water",
   "title": "Trapping Rain Water"
+ },
+ "424-longest-repeating-character-replacement": {
+  "difficulty": "Medium",
+  "id": 424,
+  "slug": "longest-repeating-character-replacement",
+  "title": "Longest Repeating Character Replacement"
  },
  "43-multiply-strings": {
   "difficulty": "Medium",
@@ -610,6 +646,12 @@
   "id": 51,
   "slug": "n-queens",
   "title": "N-Queens"
+ },
+ "518-coin-change-ii": {
+  "difficulty": "Medium",
+  "id": 518,
+  "slug": "coin-change-ii",
+  "title": "Coin Change II"
  },
  "53-maximum-subarray": {
   "difficulty": "Medium",
