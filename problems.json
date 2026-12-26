@@ -257,6 +257,12 @@
   "slug": "course-schedule-ii",
   "title": "Course Schedule II"
  },
+ "213-house-robber-ii": {
+  "difficulty": "Medium",
+  "id": 213,
+  "slug": "house-robber-ii",
+  "title": "House Robber II"
+ },
  "2132-convert-1d-array-into-2d-array": {
   "difficulty": "Easy",
   "id": 2022,
@@ -347,11 +353,23 @@
   "slug": "meeting-rooms-ii",
   "title": "Meeting Rooms II"
  },
+ "261-graph-valid-tree": {
+  "difficulty": "Medium",
+  "id": 261,
+  "slug": "graph-valid-tree",
+  "title": "Graph Valid Tree"
+ },
  "268-missing-number": {
   "difficulty": "Easy",
   "id": 268,
   "slug": "missing-number",
   "title": "Missing Number"
+ },
+ "279-perfect-squares": {
+  "difficulty": "Medium",
+  "id": 279,
+  "slug": "perfect-squares",
+  "title": "Perfect Squares"
  },
  "283-move-zeroes": {
   "difficulty": "Easy",
@@ -395,6 +413,12 @@
   "slug": "range-sum-query-immutable",
   "title": "Range Sum Query - Immutable"
  },
+ "309-best-time-to-buy-and-sell-stock-with-cooldown": {
+  "difficulty": "Medium",
+  "id": 309,
+  "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+  "title": "Best Time to Buy and Sell Stock with Cooldown"
+ },
  "322-coin-change": {
   "difficulty": "Medium",
   "id": 322,
@@ -412,6 +436,12 @@
   "id": 33,
   "slug": "search-in-rotated-sorted-array",
   "title": "Search in Rotated Sorted Array"
+ },
+ "337-house-robber-iii": {
+  "difficulty": "Medium",
+  "id": 337,
+  "slug": "house-robber-iii",
+  "title": "House Robber III"
  },
  "338-counting-bits": {
   "difficulty": "Easy",
@@ -490,6 +520,12 @@
   "id": 435,
   "slug": "non-overlapping-intervals",
   "title": "Non-overlapping Intervals"
+ },
+ "438-find-all-anagrams-in-a-string": {
+  "difficulty": "Medium",
+  "id": 438,
+  "slug": "find-all-anagrams-in-a-string",
+  "title": "Find All Anagrams in a String"
  },
  "442-find-all-duplicates-in-an-array": {
   "difficulty": "Medium",
@@ -581,6 +617,12 @@
   "slug": "subarray-sum-equals-k",
   "title": "Subarray Sum Equals K"
  },
+ "567-permutation-in-string": {
+  "difficulty": "Medium",
+  "id": 567,
+  "slug": "permutation-in-string",
+  "title": "Permutation in String"
+ },
  "57-insert-interval": {
   "difficulty": "Medium",
   "id": 57,
@@ -670,6 +712,12 @@
   "id": 74,
   "slug": "search-a-2d-matrix",
   "title": "Search a 2D Matrix"
+ },
+ "743-network-delay-time": {
+  "difficulty": "Medium",
+  "id": 743,
+  "slug": "network-delay-time",
+  "title": "Network Delay Time"
  },
  "76-minimum-window-substring": {
   "difficulty": "Hard",
