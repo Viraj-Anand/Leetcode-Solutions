@@ -826,5 +826,53 @@
   "id": 994,
   "slug": "rotting-oranges",
   "title": "Rotting Oranges"
+ },
+ "191-number-of-1-bits": {
+  "difficulty": "Easy",
+  "id": 191,
+  "slug": "number-of-1-bits",
+  "title": "Number of 1 Bits"
+ },
+ "209-minimum-size-subarray-sum": {
+  "difficulty": "Medium",
+  "id": 209,
+  "slug": "minimum-size-subarray-sum",
+  "title": "Minimum Size Subarray Sum"
+ },
+ "227-basic-calculator-ii": {
+  "difficulty": "Medium",
+  "id": 227,
+  "slug": "basic-calculator-ii",
+  "title": "Basic Calculator II"
+ },
+ "295-find-median-from-data-stream": {
+  "difficulty": "Hard",
+  "id": 295,
+  "slug": "find-median-from-data-stream",
+  "title": "Find Median from Data Stream"
+ },
+ "380-insert-delete-getrandom-o1": {
+  "difficulty": "Medium",
+  "id": 380,
+  "slug": "insert-delete-getrandom-o1",
+  "title": "Insert Delete GetRandom O(1)"
+ },
+ "494-target-sum": {
+  "difficulty": "Medium",
+  "id": 494,
+  "slug": "target-sum",
+  "title": "Target Sum"
+ },
+ "647-palindromic-substrings": {
+  "difficulty": "Medium",
+  "id": 647,
+  "slug": "palindromic-substrings",
+  "title": "Palindromic Substrings"
+ },
+ "973-k-closest-points-to-origin": {
+  "difficulty": "Medium",
+  "id": 973,
+  "slug": "k-closest-points-to-origin",
+  "title": "K Closest Points to Origin"
  }
-}
+}

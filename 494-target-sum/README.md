@@ -1,0 +1,5 @@
+<h2><a href="https://leetcode.com/problems/target-sum">Target Sum</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>You are given an integer array <code>nums</code> and an integer <code>target</code>. You build an expression by adding <code>+</code> or <code>-</code> before each integer in <code>nums</code> and concatenating them. Return the number of different expressions that evaluate to <code>target</code>.</p>
+
+<p><strong>Example 1:</strong> <code>nums = [1,1,1,1,1], target = 3</code> &rarr; <code>5</code></p>
+<p><strong>Example 2:</strong> <code>nums = [1], target = 1</code> &rarr; <code>1</code></p>
+<p><strong>Constraints:</strong> <code>1 &lt;= nums.length &lt;= 20</code>, <code>0 &lt;= nums[i] &lt;= 1000</code>, <code>0 &lt;= sum(nums[i]) &lt;= 1000</code>, <code>-1000 &lt;= target &lt;= 1000</code></p>

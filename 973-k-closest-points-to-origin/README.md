@@ -1,0 +1,5 @@
+<h2><a href="https://leetcode.com/problems/k-closest-points-to-origin">K Closest Points to Origin</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Given an array of <code>points</code> where <code>points[i] = [x<sub>i</sub>, y<sub>i</sub>]</code> represents a point on the X-Y plane and an integer <code>k</code>, return the <code>k</code> closest points to the origin <code>(0, 0)</code>. The answer may be in any order and is guaranteed to be unique (except for the order).</p>
+
+<p><strong>Example 1:</strong> <code>points = [[1,3],[-2,2]], k = 1</code> &rarr; <code>[[-2,2]]</code></p>
+<p><strong>Example 2:</strong> <code>points = [[3,3],[5,-1],[-2,4]], k = 2</code> &rarr; <code>[[3,3],[-2,4]]</code></p>
+<p><strong>Constraints:</strong> <code>1 &lt;= k &lt;= points.length &lt;= 10<sup>4</sup></code>, <code>-10<sup>4</sup> &lt;= x<sub>i</sub>, y<sub>i</sub> &lt;= 10<sup>4</sup></code></p>
