@@ -1,0 +1,18 @@
+[project]
+name = "leetcode-solutions"
+version = "0.1.0"
+description = "Accepted solutions to coding problems, grouped by source platform"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 128
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+# the repo fixture is imported from test_build_readme and re-bound as a test argument
+"tests/test_structure.py" = ["F811"]

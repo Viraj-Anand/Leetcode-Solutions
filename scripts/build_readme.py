@@ -4,6 +4,9 @@
     python scripts/build_readme.py --check  # exit 1 if README.md is out of date or a linked file is missing
 
 Section assignment is the hand-kept SECTIONS table below; everything else is computed.
+
+Other platforms live in per-source folders (see SOURCES): ``<source>/<problem-folder>/meta.json`` plus the solution
+file it names. ``scan_sources`` reads them; the README gets a per-source count table and an index.
 """
 import argparse
 import json
@@ -33,6 +36,14 @@ URL_SLUG = {"classes-more-than-5-students": "classes-with-at-least-5-students"}
 # (label, regex) counted over the SQL files
 TECHNIQUES = [("JOIN", r"\bjoin\b"), ("GROUP BY", r"\bgroup\s+by\b"), ("Subquery", r"\(\s*select\b"),
               ("CASE", r"\bcase\b"), ("CTE (WITH)", r"^\s*with\b"), ("Window function", r"\bover\s*\(")]
+
+
+# per-platform folders that may hold problems as <source>/<problem-folder>/meta.json (LeetCode stays at the top level)
+SOURCES = {"neetcode": "NeetCode", "hackerrank": "HackerRank", "codeforces": "Codeforces", "atcoder": "AtCoder"}
+META_NAME = "meta.json"
+# meta.json keys: required, then optional; every value is a string
+META_REQUIRED = ("title", "solution")
+META_OPTIONAL = ("url", "difficulty")
 
 
 class BuildError(Exception):
@@ -67,6 +78,50 @@ def validate(probs):
                 raise BuildError(f"problems.json entry {k!r}: {field!r} must not be empty")
         if v["difficulty"] not in EMOJI:
             raise BuildError(f"problems.json entry {k!r}: difficulty {v['difficulty']!r} must be one of {', '.join(EMOJI)}")
+
+
+def parse_meta(rel, text):
+    """Validate the text of ``<rel>/meta.json`` and return the dict, or raise BuildError naming the problem."""
+    try:
+        meta = json.loads(text)
+    except ValueError as e:
+        raise BuildError(f"{rel}/{META_NAME} is not valid JSON: {e}")
+    if not isinstance(meta, dict):
+        raise BuildError(f"{rel}/{META_NAME} must be a JSON object")
+    for key in META_REQUIRED:
+        if key not in meta:
+            raise BuildError(f"{rel}/{META_NAME} is missing {key!r}")
+    for key in (*META_REQUIRED, *META_OPTIONAL):
+        if key in meta and (type(meta[key]) is not str or not meta[key].strip()):
+            raise BuildError(f"{rel}/{META_NAME}: {key!r} must be a non-empty string")
+    unknown = sorted(set(meta) - {*META_REQUIRED, *META_OPTIONAL})
+    if unknown:
+        raise BuildError(f"{rel}/{META_NAME} has unknown keys: {', '.join(unknown)}")
+    sol = meta["solution"]
+    if "/" in sol or "\\" in sol or sol in (".", ".."):
+        raise BuildError(f"{rel}/{META_NAME}: 'solution' must be a file name inside the folder")
+    linked(f"{rel}/{sol}")
+    return meta
+
+
+def scan_sources():
+    """Return {source: [(folder-rel-path, meta), ...]} for every SOURCES folder that exists, sorted by folder name."""
+    found = {}
+    for src in SOURCES:
+        base = ROOT / src
+        if not base.is_dir():
+            continue
+        items = []
+        for d in sorted(base.iterdir()):
+            if not d.is_dir() or d.name.startswith((".", "_")) or d.name == "__pycache__":
+                continue
+            rel = f"{src}/{d.name}"
+            f = d / META_NAME
+            if not f.is_file():
+                raise BuildError(f"{rel} has no {META_NAME} (see 'Other platforms' in README)")
+            items.append((rel, parse_meta(rel, f.read_text(encoding="utf-8-sig"))))
+        found[src] = items
+    return found
 
 
 def build():
@@ -110,6 +165,7 @@ def build():
             t[ORDER[v["difficulty"]]] += 1
         return t + [sum(t)]
 
+    sources = scan_sources()
     a_items = list(alg.values())
     a, s = tally(a_items), tally(sql)
     tot = [x + y for x, y in zip(a, s)]
@@ -129,12 +185,14 @@ def build():
           "Solutions are mine and accepted by LeetCode; complexities and runtimes are only stated where I checked them.", "",
           "## Contents", ""]
     L += [f"- [{n}](#{re.sub(r'[^a-z0-9 -]', '', n.lower()).replace(' ', '-')})" for n in SECTIONS]
-    L += ["- [SQL](#sql)", "- [More](#more)", ""]
+    L += ["- [SQL](#sql)", "- [Other platforms](#other-platforms)", "- [More](#more)", ""]
     L += ["## How the folders work", "",
           "Folders are created by [LeetSync](https://github.com/LeetSync/LeetSync) and named `<folder-number>-<slug>`. "
           "The folder number is LeetSync's own and is **not always the LeetCode number**, so every table below shows the real "
           "**LeetCode #** in its own column.", "",
           "```", "<folder-number>-<slug>/", "  README.md      problem statement (from LeetCode)", "  <slug>.py      my accepted solution (.sql for SQL)", "```", "",
+          "Other platforms live under their own folder (`neetcode/`, `hackerrank/`, `codeforces/`, `atcoder/`) as "
+          "`<source>/<problem-folder>/` with a `meta.json` and the solution file it names; see [Other platforms](#other-platforms).", "",
           "## Start here", "",
           "A gentle path through the existing problems: "
           "[Two Sum](1-two-sum/) → [Contains Duplicate](217-contains-duplicate/) → [Reverse Linked List](206-reverse-linked-list/) → "
@@ -150,6 +208,24 @@ def build():
     parts = [f"{lab}: {sum(1 for t in texts if re.search(rx, t, re.M))}" for lab, rx in TECHNIQUES]
     L += ["Technique tally (solutions using each, counted from the files by regex, so approximate): " + " · ".join(parts), ""]
     table(sql, "sql", L)
+    L += ["", "## Other platforms", "",
+          "Each problem sits in `<source>/<problem-folder>/` with a `meta.json` "
+          "(`title` and `solution` required; `url` and `difficulty` optional) and the solution file it names. "
+          "`python scripts/build_readme.py` counts them here.", "",
+          "| Source | Folder | Problems |", "|---|---|---:|",
+          f"| LeetCode | repo root, `SQL50-solutions/` | {tot[3]} |"]
+    L += [f"| {SOURCES[src]} | `{src}/` | {len(sources.get(src, []))} |" for src in SOURCES]
+    L += ["", "### Index", ""]
+    if not any(sources.values()):
+        L.append("No problems from other platforms yet.")
+    for src, items in sources.items():
+        if not items:
+            continue
+        L += [f"#### {SOURCES[src]}", "", "| Problem | Difficulty | Solution |", "|---|---|---|"]
+        for rel, m in items:
+            title = f"[{m['title']}]({m['url']})" if "url" in m else m["title"]
+            L.append(f"| {title} | {m.get('difficulty', '')} | [{m['solution']}]({rel}/{m['solution']}) |")
+        L.append("")
     L += ["", "## More", "",
           "- [COVERAGE.md](COVERAGE.md): what is and is not covered versus the NeetCode 150",
           "- [PATTERNS.md](PATTERNS.md): which technique to reach for",
