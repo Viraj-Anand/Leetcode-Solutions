@@ -47,6 +47,12 @@
   "slug": "minimum-depth-of-binary-tree",
   "title": "Minimum Depth of Binary Tree"
  },
+ "118-pascals-triangle": {
+  "difficulty": "Easy",
+  "id": 118,
+  "slug": "pascals-triangle",
+  "title": "Pascal's Triangle"
+ },
  "121-best-time-to-buy-and-sell-stock": {
   "difficulty": "Easy",
   "id": 121,
@@ -82,6 +88,12 @@
   "id": 133,
   "slug": "clone-graph",
   "title": "Clone Graph"
+ },
+ "134-gas-station": {
+  "difficulty": "Medium",
+  "id": 134,
+  "slug": "gas-station",
+  "title": "Gas Station"
  },
  "136-single-number": {
   "difficulty": "Easy",
@@ -130,6 +142,12 @@
   "id": 15,
   "slug": "3sum",
   "title": "3Sum"
+ },
+ "150-evaluate-reverse-polish-notation": {
+  "difficulty": "Medium",
+  "id": 150,
+  "slug": "evaluate-reverse-polish-notation",
+  "title": "Evaluate Reverse Polish Notation"
  },
  "152-maximum-product-subarray": {
   "difficulty": "Medium",
@@ -455,6 +473,12 @@
   "slug": "top-k-frequent-elements",
   "title": "Top K Frequent Elements"
  },
+ "36-valid-sudoku": {
+  "difficulty": "Medium",
+  "id": 36,
+  "slug": "valid-sudoku",
+  "title": "Valid Sudoku"
+ },
  "377-combination-sum-iv": {
   "difficulty": "Medium",
   "id": 377,
@@ -580,6 +604,12 @@
   "id": 5,
   "slug": "longest-palindromic-substring",
   "title": "Longest Palindromic Substring"
+ },
+ "51-n-queens": {
+  "difficulty": "Hard",
+  "id": 51,
+  "slug": "n-queens",
+  "title": "N-Queens"
  },
  "53-maximum-subarray": {
   "difficulty": "Medium",
@@ -719,11 +749,23 @@
   "slug": "network-delay-time",
   "title": "Network Delay Time"
  },
+ "75-sort-colors": {
+  "difficulty": "Medium",
+  "id": 75,
+  "slug": "sort-colors",
+  "title": "Sort Colors"
+ },
  "76-minimum-window-substring": {
   "difficulty": "Hard",
   "id": 76,
   "slug": "minimum-window-substring",
   "title": "Minimum Window Substring"
+ },
+ "77-combinations": {
+  "difficulty": "Medium",
+  "id": 77,
+  "slug": "combinations",
+  "title": "Combinations"
  },
  "78-subsets": {
   "difficulty": "Medium",
