@@ -257,6 +257,12 @@
   "slug": "odd-even-linked-list",
   "title": "Odd Even Linked List"
  },
+ "33-search-in-rotated-sorted-array": {
+  "difficulty": "Medium",
+  "id": 33,
+  "slug": "search-in-rotated-sorted-array",
+  "title": "Search in Rotated Sorted Array"
+ },
  "377-combination-sum-iv": {
   "difficulty": "Medium",
   "id": 377,
@@ -274,6 +280,12 @@
   "id": 389,
   "slug": "find-the-difference",
   "title": "Find the Difference"
+ },
+ "39-combination-sum": {
+  "difficulty": "Medium",
+  "id": 39,
+  "slug": "combination-sum",
+  "title": "Combination Sum"
  },
  "417-pacific-atlantic-water-flow": {
   "difficulty": "Medium",
@@ -305,6 +317,12 @@
   "slug": "minimum-number-of-arrows-to-burst-balloons",
   "title": "Minimum Number of Arrows to Burst Balloons"
  },
+ "46-permutations": {
+  "difficulty": "Medium",
+  "id": 46,
+  "slug": "permutations",
+  "title": "Permutations"
+ },
  "49-group-anagrams": {
   "difficulty": "Medium",
   "id": 49,
@@ -316,6 +334,12 @@
   "id": 53,
   "slug": "maximum-subarray",
   "title": "Maximum Subarray"
+ },
+ "55-jump-game": {
+  "difficulty": "Medium",
+  "id": 55,
+  "slug": "jump-game",
+  "title": "Jump Game"
  },
  "56-merge-intervals": {
   "difficulty": "Medium",
@@ -341,6 +365,12 @@
   "slug": "rotate-list",
   "title": "Rotate List"
  },
+ "62-unique-paths": {
+  "difficulty": "Medium",
+  "id": 62,
+  "slug": "unique-paths",
+  "title": "Unique Paths"
+ },
  "637-average-of-levels-in-binary-tree": {
   "difficulty": "Easy",
   "id": 637,
@@ -352,6 +382,24 @@
   "id": 70,
   "slug": "climbing-stairs",
   "title": "Climbing Stairs"
+ },
+ "704-binary-search": {
+  "difficulty": "Easy",
+  "id": 704,
+  "slug": "binary-search",
+  "title": "Binary Search"
+ },
+ "739-daily-temperatures": {
+  "difficulty": "Medium",
+  "id": 739,
+  "slug": "daily-temperatures",
+  "title": "Daily Temperatures"
+ },
+ "74-search-a-2d-matrix": {
+  "difficulty": "Medium",
+  "id": 74,
+  "slug": "search-a-2d-matrix",
+  "title": "Search a 2D Matrix"
  },
  "8-string-to-integer-atoi": {
   "difficulty": "Medium",
