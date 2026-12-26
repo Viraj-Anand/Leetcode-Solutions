@@ -106,3 +106,22 @@ def test_hidden_and_underscore_folders_are_ignored(repo):
     (repo / "neetcode" / "_template").mkdir(parents=True)
     (repo / "neetcode" / ".cache").mkdir()
     assert run(repo).returncode == 0
+
+
+def test_no_pytest_temp_folders_tracked():
+    import shutil
+    import subprocess
+    from pathlib import Path
+
+    import pytest
+
+    if shutil.which("git") is None:
+        pytest.skip("git not available")
+    root = Path(__file__).resolve().parent.parent
+    out = subprocess.run(
+        ["git", "ls-files", "leet-r9-pytest", "pytest-of-*"],
+        cwd=root, capture_output=True, text=True,
+    )
+    if out.returncode != 0:
+        pytest.skip("not a git repository")
+    assert out.stdout.strip() == ""
