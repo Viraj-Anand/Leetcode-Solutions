@@ -730,5 +730,53 @@
   "id": 450,
   "slug": "delete-node-in-a-bst",
   "title": "Delete Node in a BST"
+ },
+ "5-longest-palindromic-substring": {
+  "difficulty": "Medium",
+  "id": 5,
+  "slug": "longest-palindromic-substring",
+  "title": "Longest Palindromic Substring"
+ },
+ "54-spiral-matrix": {
+  "difficulty": "Medium",
+  "id": 54,
+  "slug": "spiral-matrix",
+  "title": "Spiral Matrix"
+ },
+ "76-minimum-window-substring": {
+  "difficulty": "Hard",
+  "id": 76,
+  "slug": "minimum-window-substring",
+  "title": "Minimum Window Substring"
+ },
+ "84-largest-rectangle-in-histogram": {
+  "difficulty": "Hard",
+  "id": 84,
+  "slug": "largest-rectangle-in-histogram",
+  "title": "Largest Rectangle in Histogram"
+ },
+ "169-majority-element": {
+  "difficulty": "Easy",
+  "id": 169,
+  "slug": "majority-element",
+  "title": "Majority Element"
+ },
+ "394-decode-string": {
+  "difficulty": "Medium",
+  "id": 394,
+  "slug": "decode-string",
+  "title": "Decode String"
+ },
+ "560-subarray-sum-equals-k": {
+  "difficulty": "Medium",
+  "id": 560,
+  "slug": "subarray-sum-equals-k",
+  "title": "Subarray Sum Equals K"
+ },
+ "695-max-area-of-island": {
+  "difficulty": "Medium",
+  "id": 695,
+  "slug": "max-area-of-island",
+  "title": "Max Area of Island"
  }
 }
