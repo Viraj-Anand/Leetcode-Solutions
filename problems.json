@@ -95,6 +95,12 @@
   "slug": "word-break",
   "title": "Word Break"
  },
+ "141-linked-list-cycle": {
+  "difficulty": "Easy",
+  "id": 141,
+  "slug": "linked-list-cycle",
+  "title": "Linked List Cycle"
+ },
  "142-linked-list-cycle-ii": {
   "difficulty": "Medium",
   "id": 142,
@@ -173,6 +179,18 @@
   "slug": "course-schedule",
   "title": "Course Schedule"
  },
+ "208-implement-trie-prefix-tree": {
+  "difficulty": "Medium",
+  "id": 208,
+  "slug": "implement-trie-prefix-tree",
+  "title": "Implement Trie (Prefix Tree)"
+ },
+ "21-merge-two-sorted-lists": {
+  "difficulty": "Easy",
+  "id": 21,
+  "slug": "merge-two-sorted-lists",
+  "title": "Merge Two Sorted Lists"
+ },
  "210-course-schedule-ii": {
   "difficulty": "Medium",
   "id": 210,
@@ -203,6 +221,12 @@
   "slug": "invert-binary-tree",
   "title": "Invert Binary Tree"
  },
+ "23-merge-k-sorted-lists": {
+  "difficulty": "Hard",
+  "id": 23,
+  "slug": "merge-k-sorted-lists",
+  "title": "Merge k Sorted Lists"
+ },
  "230-kth-smallest-element-in-a-bst": {
   "difficulty": "Medium",
   "id": 230,
@@ -220,6 +244,12 @@
   "id": 235,
   "slug": "lowest-common-ancestor-of-a-binary-search-tree",
   "title": "Lowest Common Ancestor of a Binary Search Tree"
+ },
+ "236-lowest-common-ancestor-of-a-binary-tree": {
+  "difficulty": "Medium",
+  "id": 236,
+  "slug": "lowest-common-ancestor-of-a-binary-tree",
+  "title": "Lowest Common Ancestor of a Binary Tree"
  },
  "238-product-of-array-except-self": {
   "difficulty": "Medium",
@@ -250,6 +280,12 @@
   "id": 283,
   "slug": "move-zeroes",
   "title": "Move Zeroes"
+ },
+ "287-find-the-duplicate-number": {
+  "difficulty": "Medium",
+  "id": 287,
+  "slug": "find-the-duplicate-number",
+  "title": "Find the Duplicate Number"
  },
  "3-longest-substring-without-repeating-characters": {
   "difficulty": "Medium",
@@ -322,6 +358,12 @@
   "id": 417,
   "slug": "pacific-atlantic-water-flow",
   "title": "Pacific Atlantic Water Flow"
+ },
+ "42-trapping-rain-water": {
+  "difficulty": "Hard",
+  "id": 42,
+  "slug": "trapping-rain-water",
+  "title": "Trapping Rain Water"
  },
  "435-non-overlapping-intervals": {
   "difficulty": "Medium",
@@ -875,4 +917,4 @@
   "slug": "k-closest-points-to-origin",
   "title": "K Closest Points to Origin"
  }
-}
+}
