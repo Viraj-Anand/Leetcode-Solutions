@@ -778,5 +778,53 @@
   "id": 695,
   "slug": "max-area-of-island",
   "title": "Max Area of Island"
+ },
+ "73-set-matrix-zeroes": {
+  "difficulty": "Medium",
+  "id": 73,
+  "slug": "set-matrix-zeroes",
+  "title": "Set Matrix Zeroes"
+ },
+ "189-rotate-array": {
+  "difficulty": "Medium",
+  "id": 189,
+  "slug": "rotate-array",
+  "title": "Rotate Array"
+ },
+ "202-happy-number": {
+  "difficulty": "Easy",
+  "id": 202,
+  "slug": "happy-number",
+  "title": "Happy Number"
+ },
+ "253-meeting-rooms-ii": {
+  "difficulty": "Medium",
+  "id": 253,
+  "slug": "meeting-rooms-ii",
+  "title": "Meeting Rooms II"
+ },
+ "416-partition-equal-subset-sum": {
+  "difficulty": "Medium",
+  "id": 416,
+  "slug": "partition-equal-subset-sum",
+  "title": "Partition Equal Subset Sum"
+ },
+ "543-diameter-of-binary-tree": {
+  "difficulty": "Easy",
+  "id": 543,
+  "slug": "diameter-of-binary-tree",
+  "title": "Diameter of Binary Tree"
+ },
+ "621-task-scheduler": {
+  "difficulty": "Medium",
+  "id": 621,
+  "slug": "task-scheduler",
+  "title": "Task Scheduler"
+ },
+ "994-rotting-oranges": {
+  "difficulty": "Medium",
+  "id": 994,
+  "slug": "rotting-oranges",
+  "title": "Rotting Oranges"
  }
 }
