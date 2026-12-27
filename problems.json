@@ -1625,6 +1625,18 @@
   "slug": "multiply-strings",
   "title": "Multiply Strings"
  },
+ "433-minimum-genetic-mutation": {
+  "difficulty": "Medium",
+  "id": 433,
+  "slug": "minimum-genetic-mutation",
+  "title": "Minimum Genetic Mutation"
+ },
+ "434-number-of-segments-in-a-string": {
+  "difficulty": "Easy",
+  "id": 434,
+  "slug": "number-of-segments-in-a-string",
+  "title": "Number of Segments in a String"
+ },
  "435-non-overlapping-intervals": {
   "difficulty": "Medium",
   "id": 435,
@@ -1649,6 +1661,12 @@
   "slug": "find-all-anagrams-in-a-string",
   "title": "Find All Anagrams in a String"
  },
+ "440-k-th-smallest-in-lexicographical-order": {
+  "difficulty": "Hard",
+  "id": 440,
+  "slug": "k-th-smallest-in-lexicographical-order",
+  "title": "K-th Smallest in Lexicographical Order"
+ },
  "441-arranging-coins": {
   "difficulty": "Easy",
   "id": 441,
@@ -1661,11 +1679,41 @@
   "slug": "find-all-duplicates-in-an-array",
   "title": "Find All Duplicates in an Array"
  },
+ "443-string-compression": {
+  "difficulty": "Medium",
+  "id": 443,
+  "slug": "string-compression",
+  "title": "String Compression"
+ },
+ "445-add-two-numbers-ii": {
+  "difficulty": "Medium",
+  "id": 445,
+  "slug": "add-two-numbers-ii",
+  "title": "Add Two Numbers II"
+ },
+ "446-arithmetic-slices-ii-subsequence": {
+  "difficulty": "Hard",
+  "id": 446,
+  "slug": "arithmetic-slices-ii-subsequence",
+  "title": "Arithmetic Slices II - Subsequence"
+ },
+ "447-number-of-boomerangs": {
+  "difficulty": "Medium",
+  "id": 447,
+  "slug": "number-of-boomerangs",
+  "title": "Number of Boomerangs"
+ },
  "448-find-all-numbers-disappeared-in-an-array": {
   "difficulty": "Easy",
   "id": 448,
   "slug": "find-all-numbers-disappeared-in-an-array",
   "title": "Find All Numbers Disappeared in an Array"
+ },
+ "449-serialize-and-deserialize-bst": {
+  "difficulty": "Medium",
+  "id": 449,
+  "slug": "serialize-and-deserialize-bst",
+  "title": "Serialize and Deserialize BST"
  },
  "45-jump-game-ii": {
   "difficulty": "Medium",
