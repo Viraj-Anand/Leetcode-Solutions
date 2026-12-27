@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii">Find Minimum in Rotated Sorted Array II</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p>Given a sorted array that was rotated between 1 and <code>n</code> times and may contain duplicates, return its minimum element.</p>
+
+<p><strong>Approach:</strong> Binary search comparing <code>nums[mid]</code> with <code>nums[hi]</code>: greater means the minimum is right of mid, smaller means mid or left, equal means shrink <code>hi</code> by one. O(log n) average, O(n) worst case.</p>

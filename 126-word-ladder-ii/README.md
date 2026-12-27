@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/word-ladder-ii">Word Ladder II</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p>Given <code>beginWord</code>, <code>endWord</code> and a <code>wordList</code>, return all shortest transformation sequences from <code>beginWord</code> to <code>endWord</code>, changing one letter at a time with every intermediate word in <code>wordList</code>. Return an empty list if none exists.</p>
+
+<p><strong>Approach:</strong> Level-by-level BFS records the parents of each word on its shortest level, then a DFS from <code>endWord</code> back to <code>beginWord</code> rebuilds every shortest path.</p>
