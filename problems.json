@@ -3785,6 +3785,12 @@
   "slug": "online-stock-span",
   "title": "Online Stock Span"
  },
+ "902-numbers-at-most-n-given-digit-set": {
+  "difficulty": "Hard",
+  "id": 902,
+  "slug": "numbers-at-most-n-given-digit-set",
+  "title": "Numbers At Most N Given Digit Set"
+ },
  "903-valid-permutations-for-di-sequence": {
   "difficulty": "Hard",
   "id": 903,
@@ -3803,11 +3809,23 @@
   "slug": "sort-array-by-parity",
   "title": "Sort Array By Parity"
  },
+ "907-sum-of-subarray-minimums": {
+  "difficulty": "Medium",
+  "id": 907,
+  "slug": "sum-of-subarray-minimums",
+  "title": "Sum of Subarray Minimums"
+ },
  "908-middle-of-the-linked-list": {
   "difficulty": "Easy",
   "id": 876,
   "slug": "middle-of-the-linked-list",
   "title": "Middle of the Linked List"
+ },
+ "909-snakes-and-ladders": {
+  "difficulty": "Medium",
+  "id": 909,
+  "slug": "snakes-and-ladders",
+  "title": "Snakes and Ladders"
  },
  "91-decode-ways": {
   "difficulty": "Medium",
@@ -3815,11 +3833,41 @@
   "slug": "decode-ways",
   "title": "Decode Ways"
  },
+ "910-smallest-range-ii": {
+  "difficulty": "Medium",
+  "id": 910,
+  "slug": "smallest-range-ii",
+  "title": "Smallest Range II"
+ },
+ "911-online-election": {
+  "difficulty": "Medium",
+  "id": 911,
+  "slug": "online-election",
+  "title": "Online Election"
+ },
  "912-sort-an-array": {
   "difficulty": "Medium",
   "id": 912,
   "slug": "sort-an-array",
   "title": "Sort an Array"
+ },
+ "914-x-of-a-kind-in-a-deck-of-cards": {
+  "difficulty": "Easy",
+  "id": 914,
+  "slug": "x-of-a-kind-in-a-deck-of-cards",
+  "title": "X of a Kind in a Deck of Cards"
+ },
+ "915-partition-array-into-disjoint-intervals": {
+  "difficulty": "Medium",
+  "id": 915,
+  "slug": "partition-array-into-disjoint-intervals",
+  "title": "Partition Array into Disjoint Intervals"
+ },
+ "916-word-subsets": {
+  "difficulty": "Medium",
+  "id": 916,
+  "slug": "word-subsets",
+  "title": "Word Subsets"
  },
  "92-reverse-linked-list-ii": {
   "difficulty": "Medium",
