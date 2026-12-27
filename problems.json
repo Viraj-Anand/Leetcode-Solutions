@@ -3977,6 +3977,54 @@
   "slug": "binary-subarrays-with-sum",
   "title": "Binary Subarrays With Sum"
  },
+ "931-minimum-falling-path-sum": {
+  "difficulty": "Medium",
+  "id": 931,
+  "slug": "minimum-falling-path-sum",
+  "title": "Minimum Falling Path Sum"
+ },
+ "932-beautiful-array": {
+  "difficulty": "Medium",
+  "id": 932,
+  "slug": "beautiful-array",
+  "title": "Beautiful Array"
+ },
+ "933-number-of-recent-calls": {
+  "difficulty": "Easy",
+  "id": 933,
+  "slug": "number-of-recent-calls",
+  "title": "Number of Recent Calls"
+ },
+ "934-shortest-bridge": {
+  "difficulty": "Medium",
+  "id": 934,
+  "slug": "shortest-bridge",
+  "title": "Shortest Bridge"
+ },
+ "935-knight-dialer": {
+  "difficulty": "Medium",
+  "id": 935,
+  "slug": "knight-dialer",
+  "title": "Knight Dialer"
+ },
+ "936-stamping-the-sequence": {
+  "difficulty": "Hard",
+  "id": 936,
+  "slug": "stamping-the-sequence",
+  "title": "Stamping The Sequence"
+ },
+ "937-reorder-data-in-log-files": {
+  "difficulty": "Medium",
+  "id": 937,
+  "slug": "reorder-data-in-log-files",
+  "title": "Reorder Data in Log Files"
+ },
+ "938-range-sum-of-bst": {
+  "difficulty": "Easy",
+  "id": 938,
+  "slug": "range-sum-of-bst",
+  "title": "Range Sum of BST"
+ },
  "94-binary-tree-inorder-traversal": {
   "difficulty": "Easy",
   "id": 94,
