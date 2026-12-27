@@ -2621,11 +2621,41 @@
   "slug": "valid-palindrome-ii",
   "title": "Valid Palindrome II"
  },
+ "686-repeated-string-match": {
+  "difficulty": "Medium",
+  "id": 686,
+  "slug": "repeated-string-match",
+  "title": "Repeated String Match"
+ },
+ "687-longest-univalue-path": {
+  "difficulty": "Medium",
+  "id": 687,
+  "slug": "longest-univalue-path",
+  "title": "Longest Univalue Path"
+ },
  "69-sqrtx": {
   "difficulty": "Easy",
   "id": 69,
   "slug": "sqrtx",
   "title": "Sqrt(x)"
+ },
+ "690-employee-importance": {
+  "difficulty": "Medium",
+  "id": 690,
+  "slug": "employee-importance",
+  "title": "Employee Importance"
+ },
+ "692-top-k-frequent-words": {
+  "difficulty": "Medium",
+  "id": 692,
+  "slug": "top-k-frequent-words",
+  "title": "Top K Frequent Words"
+ },
+ "693-binary-number-with-alternating-bits": {
+  "difficulty": "Easy",
+  "id": 693,
+  "slug": "binary-number-with-alternating-bits",
+  "title": "Binary Number with Alternating Bits"
  },
  "695-max-area-of-island": {
   "difficulty": "Medium",
@@ -2645,6 +2675,18 @@
   "slug": "degree-of-an-array",
   "title": "Degree of an Array"
  },
+ "698-partition-to-k-equal-sum-subsets": {
+  "difficulty": "Medium",
+  "id": 698,
+  "slug": "partition-to-k-equal-sum-subsets",
+  "title": "Partition to K Equal Sum Subsets"
+ },
+ "699-falling-squares": {
+  "difficulty": "Hard",
+  "id": 699,
+  "slug": "falling-squares",
+  "title": "Falling Squares"
+ },
  "7-reverse-integer": {
   "difficulty": "Medium",
   "id": 7,
@@ -2662,6 +2704,12 @@
   "id": 700,
   "slug": "search-in-a-binary-search-tree",
   "title": "Search in a Binary Search Tree"
+ },
+ "701-insert-into-a-binary-search-tree": {
+  "difficulty": "Medium",
+  "id": 701,
+  "slug": "insert-into-a-binary-search-tree",
+  "title": "Insert into a Binary Search Tree"
  },
  "704-binary-search": {
   "difficulty": "Easy",
