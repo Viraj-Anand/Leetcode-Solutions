@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/minimum-cost-for-tickets">Minimum Cost For Tickets</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>You have planned some train traveling one year in advance. The days of the year in which you will travel are given as an integer array <code>days</code>. Each day is an integer from <code>1</code> to <code>365</code>.</p>
+<p>Train tickets are sold in three different ways: a 1-day pass for <code>costs[0]</code> dollars, a 7-day pass for <code>costs[1]</code> dollars, and a 30-day pass for <code>costs[2]</code> dollars.</p>
+<p>Return <em>the minimum number of dollars you need to travel every day in the given list of days</em>.</p>

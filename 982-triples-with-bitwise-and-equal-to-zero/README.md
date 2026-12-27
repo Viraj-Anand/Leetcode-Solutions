@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero">Triples with Bitwise AND Equal to Zero</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p>Given an integer array nums, return <em>the number of <strong>AND triples</strong></em>.</p>
+<p>An <strong>AND triple</strong> is a triple of indices <code>(i, j, k)</code> such that <code>0 &lt;= i, j, k &lt; nums.length</code> and <code>nums[i] &amp; nums[j] &amp; nums[k] == 0</code>.</p>
+<p><strong>Constraints:</strong> <code>1 &lt;= nums.length &lt;= 1000</code>, <code>0 &lt;= nums[i] &lt; 2<sup>16</sup></code>.</p>
