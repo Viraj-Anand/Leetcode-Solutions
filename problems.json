@@ -149,6 +149,12 @@
   "slug": "longest-consecutive-sequence",
   "title": "Longest Consecutive Sequence"
  },
+ "13-roman-to-integer": {
+  "difficulty": "Easy",
+  "id": 13,
+  "slug": "roman-to-integer",
+  "title": "Roman to Integer"
+ },
  "130-surrounded-regions": {
   "difficulty": "Medium",
   "id": 130,
@@ -178,6 +184,12 @@
   "id": 139,
   "slug": "word-break",
   "title": "Word Break"
+ },
+ "14-longest-common-prefix": {
+  "difficulty": "Easy",
+  "id": 14,
+  "slug": "longest-common-prefix",
+  "title": "Longest Common Prefix"
  },
  "141-linked-list-cycle": {
   "difficulty": "Easy",
@@ -527,6 +539,12 @@
   "slug": "binary-tree-paths",
   "title": "Binary Tree Paths"
  },
+ "26-remove-duplicates-from-sorted-array": {
+  "difficulty": "Easy",
+  "id": 26,
+  "slug": "remove-duplicates-from-sorted-array",
+  "title": "Remove Duplicates from Sorted Array"
+ },
  "261-graph-valid-tree": {
   "difficulty": "Medium",
   "id": 261,
@@ -665,6 +683,12 @@
   "slug": "intersection-of-two-arrays",
   "title": "Intersection of Two Arrays"
  },
+ "35-search-insert-position": {
+  "difficulty": "Easy",
+  "id": 35,
+  "slug": "search-insert-position",
+  "title": "Search Insert Position"
+ },
  "350-intersection-of-two-arrays-ii": {
   "difficulty": "Easy",
   "id": 350,
@@ -730,6 +754,12 @@
   "id": 399,
   "slug": "evaluate-division",
   "title": "Evaluate Division"
+ },
+ "4-median-of-two-sorted-arrays": {
+  "difficulty": "Hard",
+  "id": 4,
+  "slug": "median-of-two-sorted-arrays",
+  "title": "Median of Two Sorted Arrays"
  },
  "404-sum-of-left-leaves": {
   "difficulty": "Easy",
@@ -1049,6 +1079,12 @@
   "slug": "two-sum-iv-input-is-a-bst",
   "title": "Two Sum IV - Input is a BST"
  },
+ "66-plus-one": {
+  "difficulty": "Easy",
+  "id": 66,
+  "slug": "plus-one",
+  "title": "Plus One"
+ },
  "665-non-decreasing-array": {
   "difficulty": "Medium",
   "id": 665,
@@ -1090,6 +1126,12 @@
   "id": 695,
   "slug": "max-area-of-island",
   "title": "Max Area of Island"
+ },
+ "7-reverse-integer": {
+  "difficulty": "Medium",
+  "id": 7,
+  "slug": "reverse-integer",
+  "title": "Reverse Integer"
  },
  "70-climbing-stairs": {
   "difficulty": "Easy",
@@ -1252,6 +1294,12 @@
   "id": 886,
   "slug": "possible-bipartition",
   "title": "Possible Bipartition"
+ },
+ "9-palindrome-number": {
+  "difficulty": "Easy",
+  "id": 9,
+  "slug": "palindrome-number",
+  "title": "Palindrome Number"
  },
  "90-subsets-ii": {
   "difficulty": "Medium",
