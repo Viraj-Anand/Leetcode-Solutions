@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/sliding-puzzle">Sliding Puzzle</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p>See the problem statement on <a href="https://leetcode.com/problems/sliding-puzzle">LeetCode</a>.</p>

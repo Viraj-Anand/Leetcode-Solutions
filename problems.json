@@ -2999,6 +2999,18 @@
   "slug": "jewels-and-stones",
   "title": "Jewels and Stones"
  },
+ "773-sliding-puzzle": {
+  "difficulty": "Hard",
+  "id": 773,
+  "slug": "sliding-puzzle",
+  "title": "Sliding Puzzle"
+ },
+ "775-global-and-local-inversions": {
+  "difficulty": "Medium",
+  "id": 775,
+  "slug": "global-and-local-inversions",
+  "title": "Global and Local Inversions"
+ },
  "778-swim-in-rising-water": {
   "difficulty": "Hard",
   "id": 778,
@@ -3047,11 +3059,47 @@
   "slug": "is-graph-bipartite",
   "title": "Is Graph Bipartite?"
  },
+ "786-k-th-smallest-prime-fraction": {
+  "difficulty": "Medium",
+  "id": 786,
+  "slug": "k-th-smallest-prime-fraction",
+  "title": "K-th Smallest Prime Fraction"
+ },
+ "787-cheapest-flights-within-k-stops": {
+  "difficulty": "Medium",
+  "id": 787,
+  "slug": "cheapest-flights-within-k-stops",
+  "title": "Cheapest Flights Within K Stops"
+ },
+ "788-rotated-digits": {
+  "difficulty": "Medium",
+  "id": 788,
+  "slug": "rotated-digits",
+  "title": "Rotated Digits"
+ },
  "79-word-search": {
   "difficulty": "Medium",
   "id": 79,
   "slug": "word-search",
   "title": "Word Search"
+ },
+ "790-domino-and-tromino-tiling": {
+  "difficulty": "Medium",
+  "id": 790,
+  "slug": "domino-and-tromino-tiling",
+  "title": "Domino and Tromino Tiling"
+ },
+ "791-custom-sort-string": {
+  "difficulty": "Medium",
+  "id": 791,
+  "slug": "custom-sort-string",
+  "title": "Custom Sort String"
+ },
+ "792-number-of-matching-subsequences": {
+  "difficulty": "Medium",
+  "id": 792,
+  "slug": "number-of-matching-subsequences",
+  "title": "Number of Matching Subsequences"
  },
  "797-all-paths-from-source-to-target": {
   "difficulty": "Medium",
