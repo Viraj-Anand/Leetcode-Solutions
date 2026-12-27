@@ -1276,5 +1276,53 @@
   "id": 278,
   "slug": "first-bad-version",
   "title": "First Bad Version"
+ },
+ "130-surrounded-regions": {
+  "difficulty": "Medium",
+  "id": 130,
+  "slug": "surrounded-regions",
+  "title": "Surrounded Regions"
+ },
+ "332-reconstruct-itinerary": {
+  "difficulty": "Hard",
+  "id": 332,
+  "slug": "reconstruct-itinerary",
+  "title": "Reconstruct Itinerary"
+ },
+ "343-integer-break": {
+  "difficulty": "Medium",
+  "id": 343,
+  "slug": "integer-break",
+  "title": "Integer Break"
+ },
+ "350-intersection-of-two-arrays-ii": {
+  "difficulty": "Easy",
+  "id": 350,
+  "slug": "intersection-of-two-arrays-ii",
+  "title": "Intersection of Two Arrays II"
+ },
+ "399-evaluate-division": {
+  "difficulty": "Medium",
+  "id": 399,
+  "slug": "evaluate-division",
+  "title": "Evaluate Division"
+ },
+ "583-delete-operation-for-two-strings": {
+  "difficulty": "Medium",
+  "id": 583,
+  "slug": "delete-operation-for-two-strings",
+  "title": "Delete Operation for Two Strings"
+ },
+ "673-number-of-longest-increasing-subsequence": {
+  "difficulty": "Medium",
+  "id": 673,
+  "slug": "number-of-longest-increasing-subsequence",
+  "title": "Number of Longest Increasing Subsequence"
+ },
+ "678-valid-parenthesis-string": {
+  "difficulty": "Medium",
+  "id": 678,
+  "slug": "valid-parenthesis-string",
+  "title": "Valid Parenthesis String"
  }
 }
