@@ -3737,6 +3737,36 @@
   "slug": "all-possible-full-binary-trees",
   "title": "All Possible Full Binary Trees"
  },
+ "895-maximum-frequency-stack": {
+  "difficulty": "Hard",
+  "id": 895,
+  "slug": "maximum-frequency-stack",
+  "title": "Maximum Frequency Stack"
+ },
+ "896-monotonic-array": {
+  "difficulty": "Easy",
+  "id": 896,
+  "slug": "monotonic-array",
+  "title": "Monotonic Array"
+ },
+ "897-increasing-order-search-tree": {
+  "difficulty": "Easy",
+  "id": 897,
+  "slug": "increasing-order-search-tree",
+  "title": "Increasing Order Search Tree"
+ },
+ "898-bitwise-ors-of-subarrays": {
+  "difficulty": "Medium",
+  "id": 898,
+  "slug": "bitwise-ors-of-subarrays",
+  "title": "Bitwise ORs of Subarrays"
+ },
+ "899-orderly-queue": {
+  "difficulty": "Hard",
+  "id": 899,
+  "slug": "orderly-queue",
+  "title": "Orderly Queue"
+ },
  "9-palindrome-number": {
   "difficulty": "Easy",
   "id": 9,
@@ -3748,6 +3778,24 @@
   "id": 90,
   "slug": "subsets-ii",
   "title": "Subsets II"
+ },
+ "901-online-stock-span": {
+  "difficulty": "Medium",
+  "id": 901,
+  "slug": "online-stock-span",
+  "title": "Online Stock Span"
+ },
+ "903-valid-permutations-for-di-sequence": {
+  "difficulty": "Hard",
+  "id": 903,
+  "slug": "valid-permutations-for-di-sequence",
+  "title": "Valid Permutations for DI Sequence"
+ },
+ "904-fruit-into-baskets": {
+  "difficulty": "Medium",
+  "id": 904,
+  "slug": "fruit-into-baskets",
+  "title": "Fruit Into Baskets"
  },
  "905-sort-array-by-parity": {
   "difficulty": "Easy",

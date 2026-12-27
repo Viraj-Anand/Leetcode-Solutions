@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/bitwise-ors-of-subarrays">Bitwise ORs of Subarrays</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Given an integer array <code>arr</code>, return <em>the number of distinct bitwise ORs of all the non-empty subarrays of</em> <code>arr</code>.</p>
