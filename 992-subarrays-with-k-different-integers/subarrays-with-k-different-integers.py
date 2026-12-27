@@ -1,0 +1,21 @@
+from collections import defaultdict
+from typing import List
+
+
+class Solution:
+    def subarraysWithKDistinct(self, nums: List[int], k: int) -> int:
+        def at_most(limit: int) -> int:
+            count = defaultdict(int)
+            left = 0
+            total = 0
+            for right, x in enumerate(nums):
+                count[x] += 1
+                while len(count) > limit:
+                    count[nums[left]] -= 1
+                    if count[nums[left]] == 0:
+                        del count[nums[left]]
+                    left += 1
+                total += right - left + 1  # subarrays ending at right
+            return total
+
+        return at_most(k) - at_most(k - 1)

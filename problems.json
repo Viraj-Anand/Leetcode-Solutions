@@ -4349,17 +4349,59 @@
   "slug": "smallest-string-starting-from-leaf",
   "title": "Smallest String Starting From Leaf"
  },
+ "989-add-to-array-form-of-integer": {
+  "difficulty": "Easy",
+  "id": 989,
+  "slug": "add-to-array-form-of-integer",
+  "title": "Add to Array-Form of Integer"
+ },
  "99-recover-binary-search-tree": {
   "difficulty": "Medium",
   "id": 99,
   "slug": "recover-binary-search-tree",
   "title": "Recover Binary Search Tree"
  },
+ "990-satisfiability-of-equality-equations": {
+  "difficulty": "Medium",
+  "id": 990,
+  "slug": "satisfiability-of-equality-equations",
+  "title": "Satisfiability of Equality Equations"
+ },
+ "991-broken-calculator": {
+  "difficulty": "Medium",
+  "id": 991,
+  "slug": "broken-calculator",
+  "title": "Broken Calculator"
+ },
+ "992-subarrays-with-k-different-integers": {
+  "difficulty": "Hard",
+  "id": 992,
+  "slug": "subarrays-with-k-different-integers",
+  "title": "Subarrays with K Different Integers"
+ },
+ "993-cousins-in-binary-tree": {
+  "difficulty": "Easy",
+  "id": 993,
+  "slug": "cousins-in-binary-tree",
+  "title": "Cousins in Binary Tree"
+ },
  "994-rotting-oranges": {
   "difficulty": "Medium",
   "id": 994,
   "slug": "rotting-oranges",
   "title": "Rotting Oranges"
+ },
+ "995-minimum-number-of-k-consecutive-bit-flips": {
+  "difficulty": "Hard",
+  "id": 995,
+  "slug": "minimum-number-of-k-consecutive-bit-flips",
+  "title": "Minimum Number of K Consecutive Bit Flips"
+ },
+ "996-number-of-squareful-arrays": {
+  "difficulty": "Hard",
+  "id": 996,
+  "slug": "number-of-squareful-arrays",
+  "title": "Number of Squareful Arrays"
  },
  "SQL50-solutions/1135-customers-who-bought-all-products": {
   "difficulty": "Medium",
