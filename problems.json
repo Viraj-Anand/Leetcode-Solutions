@@ -1090,5 +1090,47 @@
   "id": 626,
   "slug": "exchange-seats",
   "title": "Exchange Seats"
+ },
+ "67-add-binary": {
+  "difficulty": "Easy",
+  "id": 67,
+  "slug": "add-binary",
+  "title": "Add Binary"
+ },
+ "69-sqrtx": {
+  "difficulty": "Easy",
+  "id": 69,
+  "slug": "sqrtx",
+  "title": "Sqrt(x)"
+ },
+ "122-best-time-to-buy-and-sell-stock-ii": {
+  "difficulty": "Medium",
+  "id": 122,
+  "slug": "best-time-to-buy-and-sell-stock-ii",
+  "title": "Best Time to Buy and Sell Stock II"
+ },
+ "410-split-array-largest-sum": {
+  "difficulty": "Hard",
+  "id": 410,
+  "slug": "split-array-largest-sum",
+  "title": "Split Array Largest Sum"
+ },
+ "581-shortest-unsorted-continuous-subarray": {
+  "difficulty": "Medium",
+  "id": 581,
+  "slug": "shortest-unsorted-continuous-subarray",
+  "title": "Shortest Unsorted Continuous Subarray"
+ },
+ "680-valid-palindrome-ii": {
+  "difficulty": "Easy",
+  "id": 680,
+  "slug": "valid-palindrome-ii",
+  "title": "Valid Palindrome II"
+ },
+ "763-partition-labels": {
+  "difficulty": "Medium",
+  "id": 763,
+  "slug": "partition-labels",
+  "title": "Partition Labels"
  }
 }
