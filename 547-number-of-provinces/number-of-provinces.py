@@ -1,0 +1,24 @@
+from typing import List
+
+
+class Solution:
+    def findCircleNum(self, isConnected: List[List[int]]) -> int:
+        # Union-find with path halving: each successful union merges two provinces.
+        n = len(isConnected)
+        parent = list(range(n))
+
+        def find(x: int) -> int:
+            while parent[x] != x:
+                parent[x] = parent[parent[x]]
+                x = parent[x]
+            return x
+
+        provinces = n
+        for i in range(n):
+            for j in range(i + 1, n):
+                if isConnected[i][j]:
+                    a, b = find(i), find(j)
+                    if a != b:
+                        parent[a] = b
+                        provinces -= 1
+        return provinces
