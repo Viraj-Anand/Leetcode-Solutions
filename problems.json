@@ -4079,11 +4079,59 @@
   "slug": "validate-stack-sequences",
   "title": "Validate Stack Sequences"
  },
+ "947-most-stones-removed-with-same-row-or-column": {
+  "difficulty": "Medium",
+  "id": 947,
+  "slug": "most-stones-removed-with-same-row-or-column",
+  "title": "Most Stones Removed with Same Row or Column"
+ },
+ "948-bag-of-tokens": {
+  "difficulty": "Medium",
+  "id": 948,
+  "slug": "bag-of-tokens",
+  "title": "Bag of Tokens"
+ },
+ "949-largest-time-for-given-digits": {
+  "difficulty": "Medium",
+  "id": 949,
+  "slug": "largest-time-for-given-digits",
+  "title": "Largest Time for Given Digits"
+ },
  "95-unique-binary-search-trees-ii": {
   "difficulty": "Medium",
   "id": 95,
   "slug": "unique-binary-search-trees-ii",
   "title": "Unique Binary Search Trees II"
+ },
+ "950-reveal-cards-in-increasing-order": {
+  "difficulty": "Medium",
+  "id": 950,
+  "slug": "reveal-cards-in-increasing-order",
+  "title": "Reveal Cards In Increasing Order"
+ },
+ "951-flip-equivalent-binary-trees": {
+  "difficulty": "Medium",
+  "id": 951,
+  "slug": "flip-equivalent-binary-trees",
+  "title": "Flip Equivalent Binary Trees"
+ },
+ "952-largest-component-size-by-common-factor": {
+  "difficulty": "Hard",
+  "id": 952,
+  "slug": "largest-component-size-by-common-factor",
+  "title": "Largest Component Size by Common Factor"
+ },
+ "953-verifying-an-alien-dictionary": {
+  "difficulty": "Easy",
+  "id": 953,
+  "slug": "verifying-an-alien-dictionary",
+  "title": "Verifying an Alien Dictionary"
+ },
+ "954-array-of-doubled-pairs": {
+  "difficulty": "Medium",
+  "id": 954,
+  "slug": "array-of-doubled-pairs",
+  "title": "Array of Doubled Pairs"
  },
  "96-unique-binary-search-trees": {
   "difficulty": "Medium",
