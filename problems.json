@@ -3623,11 +3623,29 @@
   "slug": "nth-magical-number",
   "title": "Nth Magical Number"
  },
+ "879-profitable-schemes": {
+  "difficulty": "Hard",
+  "id": 879,
+  "slug": "profitable-schemes",
+  "title": "Profitable Schemes"
+ },
  "88-merge-sorted-array": {
   "difficulty": "Easy",
   "id": 88,
   "slug": "merge-sorted-array",
   "title": "Merge Sorted Array"
+ },
+ "880-decoded-string-at-index": {
+  "difficulty": "Medium",
+  "id": 880,
+  "slug": "decoded-string-at-index",
+  "title": "Decoded String at Index"
+ },
+ "881-boats-to-save-people": {
+  "difficulty": "Medium",
+  "id": 881,
+  "slug": "boats-to-save-people",
+  "title": "Boats to Save People"
  },
  "882-peak-index-in-a-mountain-array": {
   "difficulty": "Medium",
@@ -3635,11 +3653,35 @@
   "slug": "peak-index-in-a-mountain-array",
   "title": "Peak Index in a Mountain Array"
  },
+ "883-projection-area-of-3d-shapes": {
+  "difficulty": "Easy",
+  "id": 883,
+  "slug": "projection-area-of-3d-shapes",
+  "title": "Projection Area of 3D Shapes"
+ },
+ "884-uncommon-words-from-two-sentences": {
+  "difficulty": "Easy",
+  "id": 884,
+  "slug": "uncommon-words-from-two-sentences",
+  "title": "Uncommon Words from Two Sentences"
+ },
+ "885-spiral-matrix-iii": {
+  "difficulty": "Medium",
+  "id": 885,
+  "slug": "spiral-matrix-iii",
+  "title": "Spiral Matrix III"
+ },
  "886-possible-bipartition": {
   "difficulty": "Medium",
   "id": 886,
   "slug": "possible-bipartition",
   "title": "Possible Bipartition"
+ },
+ "887-super-egg-drop": {
+  "difficulty": "Hard",
+  "id": 887,
+  "slug": "super-egg-drop",
+  "title": "Super Egg Drop"
  },
  "89-gray-code": {
   "difficulty": "Medium",
