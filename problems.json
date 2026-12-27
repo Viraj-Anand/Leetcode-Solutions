@@ -3269,6 +3269,54 @@
   "slug": "remove-duplicates-from-sorted-list-ii",
   "title": "Remove Duplicates from Sorted List II"
  },
+ "820-short-encoding-of-words": {
+  "difficulty": "Medium",
+  "id": 820,
+  "slug": "short-encoding-of-words",
+  "title": "Short Encoding of Words"
+ },
+ "821-shortest-distance-to-a-character": {
+  "difficulty": "Easy",
+  "id": 821,
+  "slug": "shortest-distance-to-a-character",
+  "title": "Shortest Distance to a Character"
+ },
+ "822-card-flipping-game": {
+  "difficulty": "Medium",
+  "id": 822,
+  "slug": "card-flipping-game",
+  "title": "Card Flipping Game"
+ },
+ "823-binary-trees-with-factors": {
+  "difficulty": "Medium",
+  "id": 823,
+  "slug": "binary-trees-with-factors",
+  "title": "Binary Trees With Factors"
+ },
+ "824-goat-latin": {
+  "difficulty": "Easy",
+  "id": 824,
+  "slug": "goat-latin",
+  "title": "Goat Latin"
+ },
+ "825-friends-of-appropriate-ages": {
+  "difficulty": "Medium",
+  "id": 825,
+  "slug": "friends-of-appropriate-ages",
+  "title": "Friends Of Appropriate Ages"
+ },
+ "826-most-profit-assigning-work": {
+  "difficulty": "Medium",
+  "id": 826,
+  "slug": "most-profit-assigning-work",
+  "title": "Most Profit Assigning Work"
+ },
+ "827-making-a-large-island": {
+  "difficulty": "Hard",
+  "id": 827,
+  "slug": "making-a-large-island",
+  "title": "Making A Large Island"
+ },
  "83-remove-duplicates-from-sorted-list": {
   "difficulty": "Easy",
   "id": 83,
