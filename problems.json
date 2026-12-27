@@ -797,6 +797,12 @@
   "slug": "implement-queue-using-stacks",
   "title": "Implement Queue using Stacks"
  },
+ "233-number-of-digit-one": {
+  "difficulty": "Hard",
+  "id": 233,
+  "slug": "number-of-digit-one",
+  "title": "Number of Digit One"
+ },
  "234-palindrome-linked-list": {
   "difficulty": "Easy",
   "id": 234,
@@ -814,6 +820,12 @@
   "id": 236,
   "slug": "lowest-common-ancestor-of-a-binary-tree",
   "title": "Lowest Common Ancestor of a Binary Tree"
+ },
+ "237-delete-node-in-a-linked-list": {
+  "difficulty": "Medium",
+  "id": 237,
+  "slug": "delete-node-in-a-linked-list",
+  "title": "Delete Node in a Linked List"
  },
  "238-product-of-array-except-self": {
   "difficulty": "Medium",
@@ -839,6 +851,12 @@
   "slug": "search-a-2d-matrix-ii",
   "title": "Search a 2D Matrix II"
  },
+ "241-different-ways-to-add-parentheses": {
+  "difficulty": "Medium",
+  "id": 241,
+  "slug": "different-ways-to-add-parentheses",
+  "title": "Different Ways to Add Parentheses"
+ },
  "242-valid-anagram": {
   "difficulty": "Easy",
   "id": 242,
@@ -863,17 +881,41 @@
   "slug": "binary-tree-paths",
   "title": "Binary Tree Paths"
  },
+ "258-add-digits": {
+  "difficulty": "Easy",
+  "id": 258,
+  "slug": "add-digits",
+  "title": "Add Digits"
+ },
  "26-remove-duplicates-from-sorted-array": {
   "difficulty": "Easy",
   "id": 26,
   "slug": "remove-duplicates-from-sorted-array",
   "title": "Remove Duplicates from Sorted Array"
  },
+ "260-single-number-iii": {
+  "difficulty": "Medium",
+  "id": 260,
+  "slug": "single-number-iii",
+  "title": "Single Number III"
+ },
  "261-graph-valid-tree": {
   "difficulty": "Medium",
   "id": 261,
   "slug": "graph-valid-tree",
   "title": "Graph Valid Tree"
+ },
+ "263-ugly-number": {
+  "difficulty": "Easy",
+  "id": 263,
+  "slug": "ugly-number",
+  "title": "Ugly Number"
+ },
+ "264-ugly-number-ii": {
+  "difficulty": "Medium",
+  "id": 264,
+  "slug": "ugly-number-ii",
+  "title": "Ugly Number II"
  },
  "268-missing-number": {
   "difficulty": "Easy",
@@ -886,6 +928,12 @@
   "id": 27,
   "slug": "remove-element",
   "title": "Remove Element"
+ },
+ "273-integer-to-english-words": {
+  "difficulty": "Hard",
+  "id": 273,
+  "slug": "integer-to-english-words",
+  "title": "Integer to English Words"
  },
  "278-first-bad-version": {
   "difficulty": "Easy",
