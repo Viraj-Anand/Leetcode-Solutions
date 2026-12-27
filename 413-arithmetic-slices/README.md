@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/arithmetic-slices">Arithmetic Slices</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>An integer array is arithmetic if it has at least three elements and the difference between any two consecutive elements is the same. Given an integer array <code>nums</code>, return the number of arithmetic <strong>subarrays</strong> of <code>nums</code>.</p>
+
+<p><strong>Approach:</strong> DP: let cur be the number of arithmetic slices ending at i; extend it when the difference repeats, otherwise reset to 0. Sum cur over all i.</p>

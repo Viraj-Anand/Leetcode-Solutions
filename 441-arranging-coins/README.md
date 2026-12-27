@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/arranging-coins">Arranging Coins</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>You have <code>n</code> coins and you want to build a staircase with these coins. The staircase consists of <code>k</code> rows where the <code>i<sup>th</sup></code> row has exactly <code>i</code> coins. The last row of the staircase <strong>may be</strong> incomplete. Given the integer <code>n</code>, return <em>the number of <strong>complete rows</strong> of the staircase you will build</em>.</p>
+
+<p><strong>Approach:</strong> Binary search the largest k with k(k+1)/2 <= n.</p>

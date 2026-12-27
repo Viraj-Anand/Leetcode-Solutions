@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/battleships-in-a-board">Battleships in a Board</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Given an <code>m x n</code> matrix <code>board</code> where each cell is a battleship <code>'X'</code> or empty <code>'.'</code>, return the number of battleships on <code>board</code>. Battleships can only be placed horizontally or vertically and are separated by at least one empty cell.</p>
+
+<p><strong>Approach:</strong> Count only the top-left cell of each ship: an 'X' with no 'X' above or to the left. One pass, O(1) extra space.</p>

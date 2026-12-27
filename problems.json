@@ -1523,6 +1523,12 @@
   "slug": "sum-of-left-leaves",
   "title": "Sum of Left Leaves"
  },
+ "405-convert-a-number-to-hexadecimal": {
+  "difficulty": "Easy",
+  "id": 405,
+  "slug": "convert-a-number-to-hexadecimal",
+  "title": "Convert a Number to Hexadecimal"
+ },
  "406-queue-reconstruction-by-height": {
   "difficulty": "Medium",
   "id": 406,
@@ -1553,6 +1559,18 @@
   "slug": "fizz-buzz",
   "title": "Fizz Buzz"
  },
+ "413-arithmetic-slices": {
+  "difficulty": "Medium",
+  "id": 413,
+  "slug": "arithmetic-slices",
+  "title": "Arithmetic Slices"
+ },
+ "414-third-maximum-number": {
+  "difficulty": "Easy",
+  "id": 414,
+  "slug": "third-maximum-number",
+  "title": "Third Maximum Number"
+ },
  "415-add-strings": {
   "difficulty": "Easy",
   "id": 415,
@@ -1571,11 +1589,29 @@
   "slug": "pacific-atlantic-water-flow",
   "title": "Pacific Atlantic Water Flow"
  },
+ "419-battleships-in-a-board": {
+  "difficulty": "Medium",
+  "id": 419,
+  "slug": "battleships-in-a-board",
+  "title": "Battleships in a Board"
+ },
  "42-trapping-rain-water": {
   "difficulty": "Hard",
   "id": 42,
   "slug": "trapping-rain-water",
   "title": "Trapping Rain Water"
+ },
+ "421-maximum-xor-of-two-numbers-in-an-array": {
+  "difficulty": "Medium",
+  "id": 421,
+  "slug": "maximum-xor-of-two-numbers-in-an-array",
+  "title": "Maximum XOR of Two Numbers in an Array"
+ },
+ "423-reconstruct-original-digits-from-english": {
+  "difficulty": "Medium",
+  "id": 423,
+  "slug": "reconstruct-original-digits-from-english",
+  "title": "Reconstruct Original Digits from English"
  },
  "424-longest-repeating-character-replacement": {
   "difficulty": "Medium",
@@ -1595,6 +1631,12 @@
   "slug": "non-overlapping-intervals",
   "title": "Non-overlapping Intervals"
  },
+ "436-find-right-interval": {
+  "difficulty": "Medium",
+  "id": 436,
+  "slug": "find-right-interval",
+  "title": "Find Right Interval"
+ },
  "437-path-sum-iii": {
   "difficulty": "Medium",
   "id": 437,
@@ -1606,6 +1648,12 @@
   "id": 438,
   "slug": "find-all-anagrams-in-a-string",
   "title": "Find All Anagrams in a String"
+ },
+ "441-arranging-coins": {
+  "difficulty": "Easy",
+  "id": 441,
+  "slug": "arranging-coins",
+  "title": "Arranging Coins"
  },
  "442-find-all-duplicates-in-an-array": {
   "difficulty": "Medium",

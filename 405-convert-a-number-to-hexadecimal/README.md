@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/convert-a-number-to-hexadecimal">Convert a Number to Hexadecimal</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Given a 32-bit integer <code>num</code>, return a string representing its hexadecimal representation. For negative integers, two's complement method is used. Letters must be lowercase and there are no leading zeros except for zero itself. You may not use any library method that converts or formats numbers directly.</p>
+
+<p><strong>Approach:</strong> Mask negative numbers with 0xFFFFFFFF (two's complement), then peel off 4 bits at a time.</p>
