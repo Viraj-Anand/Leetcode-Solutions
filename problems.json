@@ -3317,11 +3317,83 @@
   "slug": "making-a-large-island",
   "title": "Making A Large Island"
  },
+ "828-count-unique-characters-of-all-substrings-of-a-given-string": {
+  "difficulty": "Hard",
+  "id": 828,
+  "slug": "count-unique-characters-of-all-substrings-of-a-given-string",
+  "title": "Count Unique Characters of All Substrings of a Given String"
+ },
+ "829-consecutive-numbers-sum": {
+  "difficulty": "Hard",
+  "id": 829,
+  "slug": "consecutive-numbers-sum",
+  "title": "Consecutive Numbers Sum"
+ },
  "83-remove-duplicates-from-sorted-list": {
   "difficulty": "Easy",
   "id": 83,
   "slug": "remove-duplicates-from-sorted-list",
   "title": "Remove Duplicates from Sorted List"
+ },
+ "830-positions-of-large-groups": {
+  "difficulty": "Easy",
+  "id": 830,
+  "slug": "positions-of-large-groups",
+  "title": "Positions of Large Groups"
+ },
+ "831-masking-personal-information": {
+  "difficulty": "Medium",
+  "id": 831,
+  "slug": "masking-personal-information",
+  "title": "Masking Personal Information"
+ },
+ "832-flipping-an-image": {
+  "difficulty": "Easy",
+  "id": 832,
+  "slug": "flipping-an-image",
+  "title": "Flipping an Image"
+ },
+ "833-find-and-replace-in-string": {
+  "difficulty": "Medium",
+  "id": 833,
+  "slug": "find-and-replace-in-string",
+  "title": "Find And Replace in String"
+ },
+ "834-sum-of-distances-in-tree": {
+  "difficulty": "Hard",
+  "id": 834,
+  "slug": "sum-of-distances-in-tree",
+  "title": "Sum of Distances in Tree"
+ },
+ "835-image-overlap": {
+  "difficulty": "Medium",
+  "id": 835,
+  "slug": "image-overlap",
+  "title": "Image Overlap"
+ },
+ "836-rectangle-overlap": {
+  "difficulty": "Easy",
+  "id": 836,
+  "slug": "rectangle-overlap",
+  "title": "Rectangle Overlap"
+ },
+ "837-new-21-game": {
+  "difficulty": "Medium",
+  "id": 837,
+  "slug": "new-21-game",
+  "title": "New 21 Game"
+ },
+ "838-push-dominoes": {
+  "difficulty": "Medium",
+  "id": 838,
+  "slug": "push-dominoes",
+  "title": "Push Dominoes"
+ },
+ "839-similar-string-groups": {
+  "difficulty": "Hard",
+  "id": 839,
+  "slug": "similar-string-groups",
+  "title": "Similar String Groups"
  },
  "84-largest-rectangle-in-histogram": {
   "difficulty": "Hard",
@@ -3329,11 +3401,35 @@
   "slug": "largest-rectangle-in-histogram",
   "title": "Largest Rectangle in Histogram"
  },
+ "840-magic-squares-in-grid": {
+  "difficulty": "Medium",
+  "id": 840,
+  "slug": "magic-squares-in-grid",
+  "title": "Magic Squares In Grid"
+ },
  "841-keys-and-rooms": {
   "difficulty": "Medium",
   "id": 841,
   "slug": "keys-and-rooms",
   "title": "Keys and Rooms"
+ },
+ "842-split-array-into-fibonacci-sequence": {
+  "difficulty": "Medium",
+  "id": 842,
+  "slug": "split-array-into-fibonacci-sequence",
+  "title": "Split Array into Fibonacci Sequence"
+ },
+ "843-guess-the-word": {
+  "difficulty": "Hard",
+  "id": 843,
+  "slug": "guess-the-word",
+  "title": "Guess the Word"
+ },
+ "844-backspace-string-compare": {
+  "difficulty": "Easy",
+  "id": 844,
+  "slug": "backspace-string-compare",
+  "title": "Backspace String Compare"
  },
  "853-car-fleet": {
   "difficulty": "Medium",
@@ -3676,53 +3772,5 @@
   "id": 626,
   "slug": "exchange-seats",
   "title": "Exchange Seats"
- },
- "828-count-unique-characters-of-all-substrings-of-a-given-string": {
-  "difficulty": "Hard",
-  "id": 828,
-  "slug": "count-unique-characters-of-all-substrings-of-a-given-string",
-  "title": "Count Unique Characters of All Substrings of a Given String"
- },
- "829-consecutive-numbers-sum": {
-  "difficulty": "Hard",
-  "id": 829,
-  "slug": "consecutive-numbers-sum",
-  "title": "Consecutive Numbers Sum"
- },
- "830-positions-of-large-groups": {
-  "difficulty": "Easy",
-  "id": 830,
-  "slug": "positions-of-large-groups",
-  "title": "Positions of Large Groups"
- },
- "831-masking-personal-information": {
-  "difficulty": "Medium",
-  "id": 831,
-  "slug": "masking-personal-information",
-  "title": "Masking Personal Information"
- },
- "832-flipping-an-image": {
-  "difficulty": "Easy",
-  "id": 832,
-  "slug": "flipping-an-image",
-  "title": "Flipping an Image"
- },
- "833-find-and-replace-in-string": {
-  "difficulty": "Medium",
-  "id": 833,
-  "slug": "find-and-replace-in-string",
-  "title": "Find And Replace in String"
- },
- "834-sum-of-distances-in-tree": {
-  "difficulty": "Hard",
-  "id": 834,
-  "slug": "sum-of-distances-in-tree",
-  "title": "Sum of Distances in Tree"
- },
- "835-image-overlap": {
-  "difficulty": "Medium",
-  "id": 835,
-  "slug": "image-overlap",
-  "title": "Image Overlap"
  }
 }
