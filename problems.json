@@ -2069,6 +2069,12 @@
   "slug": "longest-uncommon-subsequence-i",
   "title": "Longest Uncommon Subsequence I"
  },
+ "522-longest-uncommon-subsequence-ii": {
+  "difficulty": "Medium",
+  "id": 522,
+  "slug": "longest-uncommon-subsequence-ii",
+  "title": "Longest Uncommon Subsequence II"
+ },
  "523-continuous-subarray-sum": {
   "difficulty": "Medium",
   "id": 523,
@@ -2093,6 +2099,12 @@
   "slug": "beautiful-arrangement",
   "title": "Beautiful Arrangement"
  },
+ "529-minesweeper": {
+  "difficulty": "Medium",
+  "id": 529,
+  "slug": "minesweeper",
+  "title": "Minesweeper"
+ },
  "53-maximum-subarray": {
   "difficulty": "Medium",
   "id": 53,
@@ -2111,17 +2123,53 @@
   "slug": "k-diff-pairs-in-an-array",
   "title": "K-diff Pairs in an Array"
  },
+ "535-encode-and-decode-tinyurl": {
+  "difficulty": "Medium",
+  "id": 535,
+  "slug": "encode-and-decode-tinyurl",
+  "title": "Encode and Decode TinyURL"
+ },
+ "537-complex-number-multiplication": {
+  "difficulty": "Medium",
+  "id": 537,
+  "slug": "complex-number-multiplication",
+  "title": "Complex Number Multiplication"
+ },
+ "538-convert-bst-to-greater-tree": {
+  "difficulty": "Medium",
+  "id": 538,
+  "slug": "convert-bst-to-greater-tree",
+  "title": "Convert BST to Greater Tree"
+ },
+ "539-minimum-time-difference": {
+  "difficulty": "Medium",
+  "id": 539,
+  "slug": "minimum-time-difference",
+  "title": "Minimum Time Difference"
+ },
  "54-spiral-matrix": {
   "difficulty": "Medium",
   "id": 54,
   "slug": "spiral-matrix",
   "title": "Spiral Matrix"
  },
+ "540-single-element-in-a-sorted-array": {
+  "difficulty": "Medium",
+  "id": 540,
+  "slug": "single-element-in-a-sorted-array",
+  "title": "Single Element in a Sorted Array"
+ },
  "541-reverse-string-ii": {
   "difficulty": "Easy",
   "id": 541,
   "slug": "reverse-string-ii",
   "title": "Reverse String II"
+ },
+ "542-01-matrix": {
+  "difficulty": "Medium",
+  "id": 542,
+  "slug": "01-matrix",
+  "title": "01 Matrix"
  },
  "543-diameter-of-binary-tree": {
   "difficulty": "Easy",
