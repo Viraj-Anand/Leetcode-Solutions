@@ -935,6 +935,18 @@
   "slug": "integer-to-english-words",
   "title": "Integer to English Words"
  },
+ "274-h-index": {
+  "difficulty": "Medium",
+  "id": 274,
+  "slug": "h-index",
+  "title": "H-Index"
+ },
+ "275-h-index-ii": {
+  "difficulty": "Medium",
+  "id": 275,
+  "slug": "h-index-ii",
+  "title": "H-Index II"
+ },
  "278-first-bad-version": {
   "difficulty": "Easy",
   "id": 278,
@@ -953,11 +965,23 @@
   "slug": "find-the-index-of-the-first-occurrence-in-a-string",
   "title": "Find the Index of the First Occurrence in a String"
  },
+ "282-expression-add-operators": {
+  "difficulty": "Hard",
+  "id": 282,
+  "slug": "expression-add-operators",
+  "title": "Expression Add Operators"
+ },
  "283-move-zeroes": {
   "difficulty": "Easy",
   "id": 283,
   "slug": "move-zeroes",
   "title": "Move Zeroes"
+ },
+ "284-peeking-iterator": {
+  "difficulty": "Medium",
+  "id": 284,
+  "slug": "peeking-iterator",
+  "title": "Peeking Iterator"
  },
  "287-find-the-duplicate-number": {
   "difficulty": "Medium",
@@ -965,11 +989,29 @@
   "slug": "find-the-duplicate-number",
   "title": "Find the Duplicate Number"
  },
+ "289-game-of-life": {
+  "difficulty": "Medium",
+  "id": 289,
+  "slug": "game-of-life",
+  "title": "Game of Life"
+ },
  "29-divide-two-integers": {
   "difficulty": "Medium",
   "id": 29,
   "slug": "divide-two-integers",
   "title": "Divide Two Integers"
+ },
+ "290-word-pattern": {
+  "difficulty": "Easy",
+  "id": 290,
+  "slug": "word-pattern",
+  "title": "Word Pattern"
+ },
+ "292-nim-game": {
+  "difficulty": "Easy",
+  "id": 292,
+  "slug": "nim-game",
+  "title": "Nim Game"
  },
  "295-find-median-from-data-stream": {
   "difficulty": "Hard",
@@ -982,6 +1024,12 @@
   "id": 297,
   "slug": "serialize-and-deserialize-binary-tree",
   "title": "Serialize and Deserialize Binary Tree"
+ },
+ "299-bulls-and-cows": {
+  "difficulty": "Medium",
+  "id": 299,
+  "slug": "bulls-and-cows",
+  "title": "Bulls and Cows"
  },
  "3-longest-substring-without-repeating-characters": {
   "difficulty": "Medium",
