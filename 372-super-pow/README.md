@@ -1,0 +1,15 @@
+<h2><a href="https://leetcode.com/problems/super-pow">Super Pow</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-yellow' alt='Difficulty: Medium' /><hr><p>Your task is to calculate <code>a<sup>b</sup></code> mod <code>1337</code> where <code>a</code> is a positive integer and <code>b</code> is an extremely large positive integer given in the form of an array.</p>
+
+<p><strong class="example">Example 1:</strong></p>
+<pre>
+<strong>Input:</strong> a = 2, b = [3]
+<strong>Output:</strong> 8
+</pre>
+
+<p><strong class="example">Example 2:</strong></p>
+<pre>
+<strong>Input:</strong> a = 2, b = [1,0]
+<strong>Output:</strong> 1024
+</pre>
+
+<p><strong>Constraints:</strong> <code>1 &lt;= a &lt;= 2<sup>31</sup> - 1</code>, <code>1 &lt;= b.length &lt;= 2000</code>, <code>0 &lt;= b[i] &lt;= 9</code>, no leading zeros.</p>

@@ -1283,11 +1283,29 @@
   "slug": "intersection-of-two-arrays-ii",
   "title": "Intersection of Two Arrays II"
  },
+ "352-data-stream-as-disjoint-intervals": {
+  "difficulty": "Hard",
+  "id": 352,
+  "slug": "data-stream-as-disjoint-intervals",
+  "title": "Data Stream as Disjoint Intervals"
+ },
  "354-russian-doll-envelopes": {
   "difficulty": "Hard",
   "id": 354,
   "slug": "russian-doll-envelopes",
   "title": "Russian Doll Envelopes"
+ },
+ "355-design-twitter": {
+  "difficulty": "Medium",
+  "id": 355,
+  "slug": "design-twitter",
+  "title": "Design Twitter"
+ },
+ "357-count-numbers-with-unique-digits": {
+  "difficulty": "Medium",
+  "id": 357,
+  "slug": "count-numbers-with-unique-digits",
+  "title": "Count Numbers with Unique Digits"
  },
  "36-valid-sudoku": {
   "difficulty": "Medium",
@@ -1301,11 +1319,35 @@
   "slug": "valid-perfect-square",
   "title": "Valid Perfect Square"
  },
+ "368-largest-divisible-subset": {
+  "difficulty": "Medium",
+  "id": 368,
+  "slug": "largest-divisible-subset",
+  "title": "Largest Divisible Subset"
+ },
  "371-sum-of-two-integers": {
   "difficulty": "Medium",
   "id": 371,
   "slug": "sum-of-two-integers",
   "title": "Sum of Two Integers"
+ },
+ "372-super-pow": {
+  "difficulty": "Medium",
+  "id": 372,
+  "slug": "super-pow",
+  "title": "Super Pow"
+ },
+ "373-find-k-pairs-with-smallest-sums": {
+  "difficulty": "Medium",
+  "id": 373,
+  "slug": "find-k-pairs-with-smallest-sums",
+  "title": "Find K Pairs with Smallest Sums"
+ },
+ "376-wiggle-subsequence": {
+  "difficulty": "Medium",
+  "id": 376,
+  "slug": "wiggle-subsequence",
+  "title": "Wiggle Subsequence"
  },
  "377-combination-sum-iv": {
   "difficulty": "Medium",
@@ -1330,6 +1372,12 @@
   "id": 380,
   "slug": "insert-delete-getrandom-o1",
   "title": "Insert Delete GetRandom O(1)"
+ },
+ "382-linked-list-random-node": {
+  "difficulty": "Medium",
+  "id": 382,
+  "slug": "linked-list-random-node",
+  "title": "Linked List Random Node"
  },
  "387-first-unique-character-in-a-string": {
   "difficulty": "Easy",
