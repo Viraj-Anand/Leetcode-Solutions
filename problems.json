@@ -1967,11 +1967,47 @@
   "slug": "keyboard-row",
   "title": "Keyboard Row"
  },
+ "501-find-mode-in-binary-search-tree": {
+  "difficulty": "Easy",
+  "id": 501,
+  "slug": "find-mode-in-binary-search-tree",
+  "title": "Find Mode in Binary Search Tree"
+ },
+ "502-ipo": {
+  "difficulty": "Hard",
+  "id": 502,
+  "slug": "ipo",
+  "title": "IPO"
+ },
+ "503-next-greater-element-ii": {
+  "difficulty": "Medium",
+  "id": 503,
+  "slug": "next-greater-element-ii",
+  "title": "Next Greater Element II"
+ },
+ "504-base-7": {
+  "difficulty": "Easy",
+  "id": 504,
+  "slug": "base-7",
+  "title": "Base 7"
+ },
  "506-relative-ranks": {
   "difficulty": "Easy",
   "id": 506,
   "slug": "relative-ranks",
   "title": "Relative Ranks"
+ },
+ "507-perfect-number": {
+  "difficulty": "Easy",
+  "id": 507,
+  "slug": "perfect-number",
+  "title": "Perfect Number"
+ },
+ "508-most-frequent-subtree-sum": {
+  "difficulty": "Medium",
+  "id": 508,
+  "slug": "most-frequent-subtree-sum",
+  "title": "Most Frequent Subtree Sum"
  },
  "509-fibonacci-number": {
   "difficulty": "Easy",
@@ -1991,11 +2027,23 @@
   "slug": "find-bottom-left-tree-value",
   "title": "Find Bottom Left Tree Value"
  },
+ "514-freedom-trail": {
+  "difficulty": "Hard",
+  "id": 514,
+  "slug": "freedom-trail",
+  "title": "Freedom Trail"
+ },
  "515-find-largest-value-in-each-tree-row": {
   "difficulty": "Medium",
   "id": 515,
   "slug": "find-largest-value-in-each-tree-row",
   "title": "Find Largest Value in Each Tree Row"
+ },
+ "516-longest-palindromic-subsequence": {
+  "difficulty": "Medium",
+  "id": 516,
+  "slug": "longest-palindromic-subsequence",
+  "title": "Longest Palindromic Subsequence"
  },
  "518-coin-change-ii": {
   "difficulty": "Medium",
