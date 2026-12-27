@@ -2981,11 +2981,35 @@
   "slug": "reorganize-string",
   "title": "Reorganize String"
  },
+ "769-max-chunks-to-make-sorted": {
+  "difficulty": "Medium",
+  "id": 769,
+  "slug": "max-chunks-to-make-sorted",
+  "title": "Max Chunks To Make Sorted"
+ },
  "77-combinations": {
   "difficulty": "Medium",
   "id": 77,
   "slug": "combinations",
   "title": "Combinations"
+ },
+ "771-jewels-and-stones": {
+  "difficulty": "Easy",
+  "id": 771,
+  "slug": "jewels-and-stones",
+  "title": "Jewels and Stones"
+ },
+ "778-swim-in-rising-water": {
+  "difficulty": "Hard",
+  "id": 778,
+  "slug": "swim-in-rising-water",
+  "title": "Swim in Rising Water"
+ },
+ "779-k-th-symbol-in-grammar": {
+  "difficulty": "Medium",
+  "id": 779,
+  "slug": "k-th-symbol-in-grammar",
+  "title": "K-th Symbol in Grammar"
  },
  "78-subsets": {
   "difficulty": "Medium",
@@ -2993,11 +3017,35 @@
   "slug": "subsets",
   "title": "Subsets"
  },
+ "780-reaching-points": {
+  "difficulty": "Hard",
+  "id": 780,
+  "slug": "reaching-points",
+  "title": "Reaching Points"
+ },
+ "781-rabbits-in-forest": {
+  "difficulty": "Medium",
+  "id": 781,
+  "slug": "rabbits-in-forest",
+  "title": "Rabbits in Forest"
+ },
+ "783-minimum-distance-between-bst-nodes": {
+  "difficulty": "Easy",
+  "id": 783,
+  "slug": "minimum-distance-between-bst-nodes",
+  "title": "Minimum Distance Between BST Nodes"
+ },
  "784-letter-case-permutation": {
   "difficulty": "Medium",
   "id": 784,
   "slug": "letter-case-permutation",
   "title": "Letter Case Permutation"
+ },
+ "785-is-graph-bipartite": {
+  "difficulty": "Medium",
+  "id": 785,
+  "slug": "is-graph-bipartite",
+  "title": "Is Graph Bipartite?"
  },
  "79-word-search": {
   "difficulty": "Medium",
