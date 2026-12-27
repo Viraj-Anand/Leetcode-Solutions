@@ -4025,11 +4025,59 @@
   "slug": "range-sum-of-bst",
   "title": "Range Sum of BST"
  },
+ "939-minimum-area-rectangle": {
+  "difficulty": "Medium",
+  "id": 939,
+  "slug": "minimum-area-rectangle",
+  "title": "Minimum Area Rectangle"
+ },
  "94-binary-tree-inorder-traversal": {
   "difficulty": "Easy",
   "id": 94,
   "slug": "binary-tree-inorder-traversal",
   "title": "Binary Tree Inorder Traversal"
+ },
+ "940-distinct-subsequences-ii": {
+  "difficulty": "Hard",
+  "id": 940,
+  "slug": "distinct-subsequences-ii",
+  "title": "Distinct Subsequences II"
+ },
+ "941-valid-mountain-array": {
+  "difficulty": "Easy",
+  "id": 941,
+  "slug": "valid-mountain-array",
+  "title": "Valid Mountain Array"
+ },
+ "942-di-string-match": {
+  "difficulty": "Easy",
+  "id": 942,
+  "slug": "di-string-match",
+  "title": "DI String Match"
+ },
+ "943-find-the-shortest-superstring": {
+  "difficulty": "Hard",
+  "id": 943,
+  "slug": "find-the-shortest-superstring",
+  "title": "Find the Shortest Superstring"
+ },
+ "944-delete-columns-to-make-sorted": {
+  "difficulty": "Easy",
+  "id": 944,
+  "slug": "delete-columns-to-make-sorted",
+  "title": "Delete Columns to Make Sorted"
+ },
+ "945-minimum-increment-to-make-array-unique": {
+  "difficulty": "Medium",
+  "id": 945,
+  "slug": "minimum-increment-to-make-array-unique",
+  "title": "Minimum Increment to Make Array Unique"
+ },
+ "946-validate-stack-sequences": {
+  "difficulty": "Medium",
+  "id": 946,
+  "slug": "validate-stack-sequences",
+  "title": "Validate Stack Sequences"
  },
  "95-unique-binary-search-trees-ii": {
   "difficulty": "Medium",
