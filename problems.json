@@ -3479,11 +3479,53 @@
   "slug": "car-fleet",
   "title": "Car Fleet"
  },
+ "854-k-similar-strings": {
+  "difficulty": "Hard",
+  "id": 854,
+  "slug": "k-similar-strings",
+  "title": "K-Similar Strings"
+ },
+ "855-exam-room": {
+  "difficulty": "Medium",
+  "id": 855,
+  "slug": "exam-room",
+  "title": "Exam Room"
+ },
+ "856-score-of-parentheses": {
+  "difficulty": "Medium",
+  "id": 856,
+  "slug": "score-of-parentheses",
+  "title": "Score of Parentheses"
+ },
+ "857-minimum-cost-to-hire-k-workers": {
+  "difficulty": "Hard",
+  "id": 857,
+  "slug": "minimum-cost-to-hire-k-workers",
+  "title": "Minimum Cost to Hire K Workers"
+ },
+ "858-mirror-reflection": {
+  "difficulty": "Medium",
+  "id": 858,
+  "slug": "mirror-reflection",
+  "title": "Mirror Reflection"
+ },
+ "859-buddy-strings": {
+  "difficulty": "Easy",
+  "id": 859,
+  "slug": "buddy-strings",
+  "title": "Buddy Strings"
+ },
  "86-partition-list": {
   "difficulty": "Medium",
   "id": 86,
   "slug": "partition-list",
   "title": "Partition List"
+ },
+ "860-lemonade-change": {
+  "difficulty": "Easy",
+  "id": 860,
+  "slug": "lemonade-change",
+  "title": "Lemonade Change"
  },
  "877-stone-game": {
   "difficulty": "Medium",
