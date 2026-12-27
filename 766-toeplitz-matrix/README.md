@@ -1,0 +1,2 @@
+<h2><a href="https://leetcode.com/problems/toeplitz-matrix">Toeplitz Matrix</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Given an <code>m x n</code> <code>matrix</code>, return <code>true</code> if the matrix is Toeplitz (every diagonal from top-left to bottom-right has the same elements).</p>
+<p><strong>Constraints:</strong> <code>1 &lt;= m, n &lt;= 20</code>, <code>0 &lt;= matrix[i][j] &lt;= 99</code>.</p>

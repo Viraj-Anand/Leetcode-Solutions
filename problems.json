@@ -2921,17 +2921,65 @@
   "slug": "reach-a-number",
   "title": "Reach a Number"
  },
+ "756-pyramid-transition-matrix": {
+  "difficulty": "Medium",
+  "id": 756,
+  "slug": "pyramid-transition-matrix",
+  "title": "Pyramid Transition Matrix"
+ },
+ "757-set-intersection-size-at-least-two": {
+  "difficulty": "Hard",
+  "id": 757,
+  "slug": "set-intersection-size-at-least-two",
+  "title": "Set Intersection Size At Least Two"
+ },
  "76-minimum-window-substring": {
   "difficulty": "Hard",
   "id": 76,
   "slug": "minimum-window-substring",
   "title": "Minimum Window Substring"
  },
+ "761-special-binary-string": {
+  "difficulty": "Hard",
+  "id": 761,
+  "slug": "special-binary-string",
+  "title": "Special Binary String"
+ },
+ "762-prime-number-of-set-bits-in-binary-representation": {
+  "difficulty": "Easy",
+  "id": 762,
+  "slug": "prime-number-of-set-bits-in-binary-representation",
+  "title": "Prime Number of Set Bits in Binary Representation"
+ },
  "763-partition-labels": {
   "difficulty": "Medium",
   "id": 763,
   "slug": "partition-labels",
   "title": "Partition Labels"
+ },
+ "764-largest-plus-sign": {
+  "difficulty": "Medium",
+  "id": 764,
+  "slug": "largest-plus-sign",
+  "title": "Largest Plus Sign"
+ },
+ "765-couples-holding-hands": {
+  "difficulty": "Hard",
+  "id": 765,
+  "slug": "couples-holding-hands",
+  "title": "Couples Holding Hands"
+ },
+ "766-toeplitz-matrix": {
+  "difficulty": "Easy",
+  "id": 766,
+  "slug": "toeplitz-matrix",
+  "title": "Toeplitz Matrix"
+ },
+ "767-reorganize-string": {
+  "difficulty": "Medium",
+  "id": 767,
+  "slug": "reorganize-string",
+  "title": "Reorganize String"
  },
  "77-combinations": {
   "difficulty": "Medium",

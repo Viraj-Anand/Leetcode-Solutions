@@ -1,0 +1,2 @@
+<h2><a href="https://leetcode.com/problems/reorganize-string">Reorganize String</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-yellow' alt='Difficulty: Medium' /><hr><p>Given a string <code>s</code>, rearrange its characters so that no two adjacent characters are the same. Return any possible rearrangement or <code>""</code> if not possible.</p>
+<p><strong>Constraints:</strong> <code>1 &lt;= s.length &lt;= 500</code>, <code>s</code> consists of lowercase English letters.</p>
