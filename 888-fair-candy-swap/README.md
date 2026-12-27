@@ -1,0 +1,5 @@
+<h2><a href="https://leetcode.com/problems/fair-candy-swap">Fair Candy Swap</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-green' alt='Difficulty: Easy' /><hr><p>Alice and Bob have a different total number of candies. You are given two integer arrays <code>aliceSizes</code> and <code>bobSizes</code> where <code>aliceSizes[i]</code> is the number of candies in the <code>i<sup>th</sup></code> box of candy Alice has and <code>bobSizes[j]</code> is the number of candies in the <code>j<sup>th</sup></code> box Bob has.</p>
+
+<p>Since they are friends, they would like to exchange one candy box each so that after the exchange, they both have the same total amount of candy. Return an integer array <code>answer</code> where <code>answer[0]</code> is the number of candies in the box that Alice must exchange, and <code>answer[1]</code> is the number of candies in the box that Bob must exchange. If there are multiple answers, you may <strong>return any</strong> one of them. It is guaranteed that at least one answer exists.</p>
+
+<p><strong>Example:</strong> aliceSizes = [1,1], bobSizes = [2,2] &rarr; [1,2]</p>

@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/surface-area-of-3d-shapes">Surface Area of 3D Shapes</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-green' alt='Difficulty: Easy' /><hr><p>You are given an <code>n x n</code> <code>grid</code> where you have placed some <code>1 x 1 x 1</code> cubes. Each value <code>v = grid[i][j]</code> represents a tower of <code>v</code> cubes placed on top of cell <code>(i, j)</code>. After placing these cubes, you have decided to glue any directly adjacent cubes to each other, forming several irregular 3D shapes. Return <em>the total surface area of the resulting shapes</em>. The bottom face of each shape counts toward its surface area.</p>
+
+<p><strong>Example:</strong> grid = [[1,2],[3,4]] &rarr; 34</p>

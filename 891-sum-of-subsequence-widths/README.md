@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/sum-of-subsequence-widths">Sum of Subsequence Widths</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p>The <strong>width</strong> of a sequence is the difference between the maximum and minimum elements in the sequence. Given an array of integers <code>nums</code>, return <em>the sum of the <strong>widths</strong> of all the non-empty <strong>subsequences</strong> of</em> <code>nums</code>. Since the answer may be very large, return it <strong>modulo</strong> <code>10<sup>9</sup> + 7</code>.</p>
+
+<p><strong>Example:</strong> nums = [2,1,3] &rarr; 6</p>

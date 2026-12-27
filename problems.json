@@ -3167,6 +3167,12 @@
   "slug": "find-eventual-safe-states",
   "title": "Find Eventual Safe States"
  },
+ "803-bricks-falling-when-hit": {
+  "difficulty": "Hard",
+  "id": 803,
+  "slug": "bricks-falling-when-hit",
+  "title": "Bricks Falling When Hit"
+ },
  "804-unique-morse-code-words": {
   "difficulty": "Easy",
   "id": 804,
@@ -3683,11 +3689,53 @@
   "slug": "super-egg-drop",
   "title": "Super Egg Drop"
  },
+ "888-fair-candy-swap": {
+  "difficulty": "Easy",
+  "id": 888,
+  "slug": "fair-candy-swap",
+  "title": "Fair Candy Swap"
+ },
+ "889-construct-binary-tree-from-preorder-and-postorder-traversal": {
+  "difficulty": "Medium",
+  "id": 889,
+  "slug": "construct-binary-tree-from-preorder-and-postorder-traversal",
+  "title": "Construct Binary Tree from Preorder and Postorder Traversal"
+ },
  "89-gray-code": {
   "difficulty": "Medium",
   "id": 89,
   "slug": "gray-code",
   "title": "Gray Code"
+ },
+ "890-find-and-replace-pattern": {
+  "difficulty": "Medium",
+  "id": 890,
+  "slug": "find-and-replace-pattern",
+  "title": "Find and Replace Pattern"
+ },
+ "891-sum-of-subsequence-widths": {
+  "difficulty": "Hard",
+  "id": 891,
+  "slug": "sum-of-subsequence-widths",
+  "title": "Sum of Subsequence Widths"
+ },
+ "892-surface-area-of-3d-shapes": {
+  "difficulty": "Easy",
+  "id": 892,
+  "slug": "surface-area-of-3d-shapes",
+  "title": "Surface Area of 3D Shapes"
+ },
+ "893-groups-of-special-equivalent-strings": {
+  "difficulty": "Medium",
+  "id": 893,
+  "slug": "groups-of-special-equivalent-strings",
+  "title": "Groups of Special-Equivalent Strings"
+ },
+ "894-all-possible-full-binary-trees": {
+  "difficulty": "Medium",
+  "id": 894,
+  "slug": "all-possible-full-binary-trees",
+  "title": "All Possible Full Binary Trees"
  },
  "9-palindrome-number": {
   "difficulty": "Easy",

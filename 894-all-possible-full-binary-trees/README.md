@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/all-possible-full-binary-trees">All Possible Full Binary Trees</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Given an integer <code>n</code>, return <em>a list of all possible <strong>full binary trees</strong> with</em> <code>n</code> <em>nodes</em>. Each node of each tree in the answer must have <code>Node.val == 0</code>. A <strong>full binary tree</strong> is a binary tree where each node has exactly <code>0</code> or <code>2</code> children. You may return the final list of trees in <strong>any order</strong>.</p>
+
+<p><strong>Example:</strong> n = 7 &rarr; 5 trees</p>
