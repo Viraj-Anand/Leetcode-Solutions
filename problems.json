@@ -3676,5 +3676,53 @@
   "id": 626,
   "slug": "exchange-seats",
   "title": "Exchange Seats"
+ },
+ "828-count-unique-characters-of-all-substrings-of-a-given-string": {
+  "difficulty": "Hard",
+  "id": 828,
+  "slug": "count-unique-characters-of-all-substrings-of-a-given-string",
+  "title": "Count Unique Characters of All Substrings of a Given String"
+ },
+ "829-consecutive-numbers-sum": {
+  "difficulty": "Hard",
+  "id": 829,
+  "slug": "consecutive-numbers-sum",
+  "title": "Consecutive Numbers Sum"
+ },
+ "830-positions-of-large-groups": {
+  "difficulty": "Easy",
+  "id": 830,
+  "slug": "positions-of-large-groups",
+  "title": "Positions of Large Groups"
+ },
+ "831-masking-personal-information": {
+  "difficulty": "Medium",
+  "id": 831,
+  "slug": "masking-personal-information",
+  "title": "Masking Personal Information"
+ },
+ "832-flipping-an-image": {
+  "difficulty": "Easy",
+  "id": 832,
+  "slug": "flipping-an-image",
+  "title": "Flipping an Image"
+ },
+ "833-find-and-replace-in-string": {
+  "difficulty": "Medium",
+  "id": 833,
+  "slug": "find-and-replace-in-string",
+  "title": "Find And Replace in String"
+ },
+ "834-sum-of-distances-in-tree": {
+  "difficulty": "Hard",
+  "id": 834,
+  "slug": "sum-of-distances-in-tree",
+  "title": "Sum of Distances in Tree"
+ },
+ "835-image-overlap": {
+  "difficulty": "Medium",
+  "id": 835,
+  "slug": "image-overlap",
+  "title": "Image Overlap"
  }
 }
