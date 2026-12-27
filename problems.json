@@ -1379,6 +1379,24 @@
   "slug": "linked-list-random-node",
   "title": "Linked List Random Node"
  },
+ "383-ransom-note": {
+  "difficulty": "Easy",
+  "id": 383,
+  "slug": "ransom-note",
+  "title": "Ransom Note"
+ },
+ "384-shuffle-an-array": {
+  "difficulty": "Medium",
+  "id": 384,
+  "slug": "shuffle-an-array",
+  "title": "Shuffle an Array"
+ },
+ "386-lexicographical-numbers": {
+  "difficulty": "Medium",
+  "id": 386,
+  "slug": "lexicographical-numbers",
+  "title": "Lexicographical Numbers"
+ },
  "387-first-unique-character-in-a-string": {
   "difficulty": "Easy",
   "id": 387,
@@ -1397,11 +1415,41 @@
   "slug": "combination-sum",
   "title": "Combination Sum"
  },
+ "390-elimination-game": {
+  "difficulty": "Medium",
+  "id": 390,
+  "slug": "elimination-game",
+  "title": "Elimination Game"
+ },
+ "391-perfect-rectangle": {
+  "difficulty": "Hard",
+  "id": 391,
+  "slug": "perfect-rectangle",
+  "title": "Perfect Rectangle"
+ },
+ "392-is-subsequence": {
+  "difficulty": "Easy",
+  "id": 392,
+  "slug": "is-subsequence",
+  "title": "Is Subsequence"
+ },
+ "393-utf-8-validation": {
+  "difficulty": "Medium",
+  "id": 393,
+  "slug": "utf-8-validation",
+  "title": "UTF-8 Validation"
+ },
  "394-decode-string": {
   "difficulty": "Medium",
   "id": 394,
   "slug": "decode-string",
   "title": "Decode String"
+ },
+ "395-longest-substring-with-at-least-k-repeating-characters": {
+  "difficulty": "Medium",
+  "id": 395,
+  "slug": "longest-substring-with-at-least-k-repeating-characters",
+  "title": "Longest Substring with At Least K Repeating Characters"
  },
  "399-evaluate-division": {
   "difficulty": "Medium",
