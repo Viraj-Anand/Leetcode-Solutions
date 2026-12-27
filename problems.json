@@ -539,6 +539,12 @@
   "slug": "remove-nth-node-from-end-of-list",
   "title": "Remove Nth Node From End of List"
  },
+ "190-reverse-bits": {
+  "difficulty": "Easy",
+  "id": 190,
+  "slug": "reverse-bits",
+  "title": "Reverse Bits"
+ },
  "191-number-of-1-bits": {
   "difficulty": "Easy",
   "id": 191,
@@ -575,6 +581,12 @@
   "slug": "number-of-islands",
   "title": "Number of Islands"
  },
+ "201-bitwise-and-of-numbers-range": {
+  "difficulty": "Medium",
+  "id": 201,
+  "slug": "bitwise-and-of-numbers-range",
+  "title": "Bitwise AND of Numbers Range"
+ },
  "202-happy-number": {
   "difficulty": "Easy",
   "id": 202,
@@ -586,6 +598,18 @@
   "id": 203,
   "slug": "remove-linked-list-elements",
   "title": "Remove Linked List Elements"
+ },
+ "204-count-primes": {
+  "difficulty": "Medium",
+  "id": 204,
+  "slug": "count-primes",
+  "title": "Count Primes"
+ },
+ "205-isomorphic-strings": {
+  "difficulty": "Easy",
+  "id": 205,
+  "slug": "isomorphic-strings",
+  "title": "Isomorphic Strings"
  },
  "206-reverse-linked-list": {
   "difficulty": "Easy",
@@ -623,6 +647,12 @@
   "slug": "course-schedule-ii",
   "title": "Course Schedule II"
  },
+ "211-design-add-and-search-words-data-structure": {
+  "difficulty": "Medium",
+  "id": 211,
+  "slug": "design-add-and-search-words-data-structure",
+  "title": "Design Add and Search Words Data Structure"
+ },
  "212-word-search-ii": {
   "difficulty": "Hard",
   "id": 212,
@@ -641,17 +671,35 @@
   "slug": "convert-1d-array-into-2d-array",
   "title": "Convert 1D Array Into 2D Array"
  },
+ "214-shortest-palindrome": {
+  "difficulty": "Hard",
+  "id": 214,
+  "slug": "shortest-palindrome",
+  "title": "Shortest Palindrome"
+ },
  "215-kth-largest-element-in-an-array": {
   "difficulty": "Medium",
   "id": 215,
   "slug": "kth-largest-element-in-an-array",
   "title": "Kth Largest Element in an Array"
  },
+ "216-combination-sum-iii": {
+  "difficulty": "Medium",
+  "id": 216,
+  "slug": "combination-sum-iii",
+  "title": "Combination Sum III"
+ },
  "217-contains-duplicate": {
   "difficulty": "Easy",
   "id": 217,
   "slug": "contains-duplicate",
   "title": "Contains Duplicate"
+ },
+ "218-the-skyline-problem": {
+  "difficulty": "Hard",
+  "id": 218,
+  "slug": "the-skyline-problem",
+  "title": "The Skyline Problem"
  },
  "22-generate-parentheses": {
   "difficulty": "Medium",
