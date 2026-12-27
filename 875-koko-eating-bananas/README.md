@@ -1,0 +1,26 @@
+<h2><a href="https://leetcode.com/problems/koko-eating-bananas">Koko Eating Bananas</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Koko loves to eat bananas. There are <code>n</code> piles of bananas, the <code>i<sup>th</sup></code> pile has <code>piles[i]</code> bananas. The guards will come back in <code>h</code> hours.</p>
+
+<p>Koko can decide her bananas-per-hour eating speed of <code>k</code>. Each hour, she chooses some pile and eats <code>k</code> bananas from it. If the pile has fewer than <code>k</code> bananas, she eats all of them instead and will not eat any more bananas during that hour.</p>
+
+<p>Return <em>the minimum integer</em> <code>k</code> <em>such that she can eat all the bananas within</em> <code>h</code> <em>hours</em>.</p>
+
+<p><strong>Example 1:</strong></p>
+<pre>
+<strong>Input:</strong> piles = [3,6,7,11], h = 8
+<strong>Output:</strong> 4
+</pre>
+
+<p><strong>Example 2:</strong></p>
+<pre>
+<strong>Input:</strong> piles = [30,11,23,4,20], h = 5
+<strong>Output:</strong> 30
+</pre>
+
+<p><strong>Example 3:</strong></p>
+<pre>
+<strong>Input:</strong> piles = [30,11,23,4,20], h = 6
+<strong>Output:</strong> 23
+</pre>
+
+<p><strong>Constraints:</strong></p>
+<ul><li><code>1 &lt;= piles.length &lt;= 10<sup>4</sup></code></li><li><code>piles.length &lt;= h &lt;= 10<sup>9</sup></code></li><li><code>1 &lt;= piles[i] &lt;= 10<sup>9</sup></code></li></ul>

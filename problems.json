@@ -3575,11 +3575,53 @@
   "slug": "binary-gap",
   "title": "Binary Gap"
  },
+ "869-reordered-power-of-2": {
+  "difficulty": "Medium",
+  "id": 869,
+  "slug": "reordered-power-of-2",
+  "title": "Reordered Power of 2"
+ },
+ "870-advantage-shuffle": {
+  "difficulty": "Medium",
+  "id": 870,
+  "slug": "advantage-shuffle",
+  "title": "Advantage Shuffle"
+ },
+ "871-minimum-number-of-refueling-stops": {
+  "difficulty": "Hard",
+  "id": 871,
+  "slug": "minimum-number-of-refueling-stops",
+  "title": "Minimum Number of Refueling Stops"
+ },
+ "872-leaf-similar-trees": {
+  "difficulty": "Easy",
+  "id": 872,
+  "slug": "leaf-similar-trees",
+  "title": "Leaf-Similar Trees"
+ },
+ "873-length-of-longest-fibonacci-subsequence": {
+  "difficulty": "Medium",
+  "id": 873,
+  "slug": "length-of-longest-fibonacci-subsequence",
+  "title": "Length of Longest Fibonacci Subsequence"
+ },
+ "875-koko-eating-bananas": {
+  "difficulty": "Medium",
+  "id": 875,
+  "slug": "koko-eating-bananas",
+  "title": "Koko Eating Bananas"
+ },
  "877-stone-game": {
   "difficulty": "Medium",
   "id": 877,
   "slug": "stone-game",
   "title": "Stone Game"
+ },
+ "878-nth-magical-number": {
+  "difficulty": "Hard",
+  "id": 878,
+  "slug": "nth-magical-number",
+  "title": "Nth Magical Number"
  },
  "88-merge-sorted-array": {
   "difficulty": "Easy",
