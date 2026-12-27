@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/range-addition-ii">Range Addition II</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>You are given an <code>m x n</code> matrix <code>M</code> initialized with all <code>0</code>'s and an array of operations <code>ops</code>, where <code>ops[i] = [ai, bi]</code> means <code>M[x][y]</code> should be incremented by one for all <code>0 &lt;= x &lt; ai</code> and <code>0 &lt;= y &lt; bi</code>. Count and return the number of maximum integers in the matrix after performing all the operations.</p>
+
+<p><strong>Constraints:</strong> <code>1 &lt;= m, n &lt;= 4 * 10<sup>4</sup></code>; <code>0 &lt;= ops.length &lt;= 10<sup>4</sup></code></p>

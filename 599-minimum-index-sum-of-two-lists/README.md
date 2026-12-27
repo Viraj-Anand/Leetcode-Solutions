@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/minimum-index-sum-of-two-lists">Minimum Index Sum of Two Lists</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-brightgreen' alt='Difficulty: Easy' /><hr><p>Given two arrays of strings <code>list1</code> and <code>list2</code>, find the <strong>common strings with the least index sum</strong>. A common string is a string that appeared in both <code>list1</code> and <code>list2</code>. Return all the common strings with the least index sum, in any order.</p>
+
+<p><strong>Constraints:</strong> <code>1 &lt;= list1.length, list2.length &lt;= 1000</code>; each list has unique strings.</p>

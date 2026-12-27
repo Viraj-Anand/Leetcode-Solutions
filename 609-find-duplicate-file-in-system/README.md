@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/find-duplicate-file-in-system">Find Duplicate File in System</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-yellow' alt='Difficulty: Medium' /><hr><p>Given a list <code>paths</code> of directory info, including the directory path and all the files with contents in this directory, return all the duplicate files in the file system in terms of their paths. A group of duplicate files consists of at least two files that have the same content. Each entry looks like <code>&quot;root/d1/d2 1.txt(abcd) 2.txt(efgh)&quot;</code>.</p>
+
+<p><strong>Constraints:</strong> <code>1 &lt;= paths.length &lt;= 2 * 10<sup>4</sup></code></p>

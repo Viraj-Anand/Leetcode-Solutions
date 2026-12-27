@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/design-circular-queue">Design Circular Queue</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-yellow' alt='Difficulty: Medium' /><hr><p>Design your implementation of the circular queue: <code>MyCircularQueue(k)</code>, <code>enQueue(value)</code>, <code>deQueue()</code>, <code>Front()</code>, <code>Rear()</code>, <code>isEmpty()</code> and <code>isFull()</code>. Front and Rear return <code>-1</code> when the queue is empty.</p>
+
+<p><strong>Constraints:</strong> <code>1 &lt;= k &lt;= 1000</code>; <code>0 &lt;= value &lt;= 1000</code></p>
