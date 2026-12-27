@@ -1043,11 +1043,35 @@
   "slug": "longest-increasing-subsequence",
   "title": "Longest Increasing Subsequence"
  },
+ "301-remove-invalid-parentheses": {
+  "difficulty": "Hard",
+  "id": 301,
+  "slug": "remove-invalid-parentheses",
+  "title": "Remove Invalid Parentheses"
+ },
  "303-range-sum-query-immutable": {
   "difficulty": "Easy",
   "id": 303,
   "slug": "range-sum-query-immutable",
   "title": "Range Sum Query - Immutable"
+ },
+ "304-range-sum-query-2d-immutable": {
+  "difficulty": "Medium",
+  "id": 304,
+  "slug": "range-sum-query-2d-immutable",
+  "title": "Range Sum Query 2D - Immutable"
+ },
+ "306-additive-number": {
+  "difficulty": "Medium",
+  "id": 306,
+  "slug": "additive-number",
+  "title": "Additive Number"
+ },
+ "307-range-sum-query-mutable": {
+  "difficulty": "Medium",
+  "id": 307,
+  "slug": "range-sum-query-mutable",
+  "title": "Range Sum Query - Mutable"
  },
  "309-best-time-to-buy-and-sell-stock-with-cooldown": {
   "difficulty": "Medium",
@@ -1060,6 +1084,30 @@
   "id": 31,
   "slug": "next-permutation",
   "title": "Next Permutation"
+ },
+ "310-minimum-height-trees": {
+  "difficulty": "Medium",
+  "id": 310,
+  "slug": "minimum-height-trees",
+  "title": "Minimum Height Trees"
+ },
+ "312-burst-balloons": {
+  "difficulty": "Hard",
+  "id": 312,
+  "slug": "burst-balloons",
+  "title": "Burst Balloons"
+ },
+ "313-super-ugly-number": {
+  "difficulty": "Medium",
+  "id": 313,
+  "slug": "super-ugly-number",
+  "title": "Super Ugly Number"
+ },
+ "315-count-of-smaller-numbers-after-self": {
+  "difficulty": "Hard",
+  "id": 315,
+  "slug": "count-of-smaller-numbers-after-self",
+  "title": "Count of Smaller Numbers After Self"
  },
  "32-longest-valid-parentheses": {
   "difficulty": "Hard",

@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/minimum-height-trees">Minimum Height Trees</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>LeetCode 310. See the <a href="https://leetcode.com/problems/minimum-height-trees">problem statement</a>.</p>

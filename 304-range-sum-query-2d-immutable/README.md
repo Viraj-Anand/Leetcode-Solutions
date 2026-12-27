@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/range-sum-query-2d-immutable">Range Sum Query 2D - Immutable</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>LeetCode 304. See the <a href="https://leetcode.com/problems/range-sum-query-2d-immutable">problem statement</a>.</p>
