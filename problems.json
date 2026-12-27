@@ -443,11 +443,23 @@
   "slug": "compare-version-numbers",
   "title": "Compare Version Numbers"
  },
+ "166-fraction-to-recurring-decimal": {
+  "difficulty": "Medium",
+  "id": 166,
+  "slug": "fraction-to-recurring-decimal",
+  "title": "Fraction to Recurring Decimal"
+ },
  "167-two-sum-ii-input-array-is-sorted": {
   "difficulty": "Medium",
   "id": 167,
   "slug": "two-sum-ii-input-array-is-sorted",
   "title": "Two Sum II - Input Array Is Sorted"
+ },
+ "168-excel-sheet-column-title": {
+  "difficulty": "Easy",
+  "id": 168,
+  "slug": "excel-sheet-column-title",
+  "title": "Excel Sheet Column Title"
  },
  "169-majority-element": {
   "difficulty": "Easy",
@@ -461,11 +473,29 @@
   "slug": "letter-combinations-of-a-phone-number",
   "title": "Letter Combinations of a Phone Number"
  },
+ "171-excel-sheet-column-number": {
+  "difficulty": "Easy",
+  "id": 171,
+  "slug": "excel-sheet-column-number",
+  "title": "Excel Sheet Column Number"
+ },
+ "172-factorial-trailing-zeroes": {
+  "difficulty": "Medium",
+  "id": 172,
+  "slug": "factorial-trailing-zeroes",
+  "title": "Factorial Trailing Zeroes"
+ },
  "173-binary-search-tree-iterator": {
   "difficulty": "Medium",
   "id": 173,
   "slug": "binary-search-tree-iterator",
   "title": "Binary Search Tree Iterator"
+ },
+ "174-dungeon-game": {
+  "difficulty": "Hard",
+  "id": 174,
+  "slug": "dungeon-game",
+  "title": "Dungeon Game"
  },
  "1768-merge-strings-alternately": {
   "difficulty": "Easy",
@@ -473,11 +503,29 @@
   "slug": "merge-strings-alternately",
   "title": "Merge Strings Alternately"
  },
+ "179-largest-number": {
+  "difficulty": "Medium",
+  "id": 179,
+  "slug": "largest-number",
+  "title": "Largest Number"
+ },
  "18-4sum": {
   "difficulty": "Medium",
   "id": 18,
   "slug": "4sum",
   "title": "4Sum"
+ },
+ "187-repeated-dna-sequences": {
+  "difficulty": "Medium",
+  "id": 187,
+  "slug": "repeated-dna-sequences",
+  "title": "Repeated DNA Sequences"
+ },
+ "188-best-time-to-buy-and-sell-stock-iv": {
+  "difficulty": "Hard",
+  "id": 188,
+  "slug": "best-time-to-buy-and-sell-stock-iv",
+  "title": "Best Time to Buy and Sell Stock IV"
  },
  "189-rotate-array": {
   "difficulty": "Medium",
