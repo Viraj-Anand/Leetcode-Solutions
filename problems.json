@@ -4187,11 +4187,59 @@
   "slug": "maximum-width-ramp",
   "title": "Maximum Width Ramp"
  },
+ "963-minimum-area-rectangle-ii": {
+  "difficulty": "Medium",
+  "id": 963,
+  "slug": "minimum-area-rectangle-ii",
+  "title": "Minimum Area Rectangle II"
+ },
+ "965-univalued-binary-tree": {
+  "difficulty": "Easy",
+  "id": 965,
+  "slug": "univalued-binary-tree",
+  "title": "Univalued Binary Tree"
+ },
+ "966-vowel-spellchecker": {
+  "difficulty": "Medium",
+  "id": 966,
+  "slug": "vowel-spellchecker",
+  "title": "Vowel Spellchecker"
+ },
+ "967-numbers-with-same-consecutive-differences": {
+  "difficulty": "Medium",
+  "id": 967,
+  "slug": "numbers-with-same-consecutive-differences",
+  "title": "Numbers With Same Consecutive Differences"
+ },
+ "968-binary-tree-cameras": {
+  "difficulty": "Hard",
+  "id": 968,
+  "slug": "binary-tree-cameras",
+  "title": "Binary Tree Cameras"
+ },
+ "969-pancake-sorting": {
+  "difficulty": "Medium",
+  "id": 969,
+  "slug": "pancake-sorting",
+  "title": "Pancake Sorting"
+ },
  "97-interleaving-string": {
   "difficulty": "Medium",
   "id": 97,
   "slug": "interleaving-string",
   "title": "Interleaving String"
+ },
+ "970-powerful-integers": {
+  "difficulty": "Medium",
+  "id": 970,
+  "slug": "powerful-integers",
+  "title": "Powerful Integers"
+ },
+ "971-flip-binary-tree-to-match-preorder-traversal": {
+  "difficulty": "Medium",
+  "id": 971,
+  "slug": "flip-binary-tree-to-match-preorder-traversal",
+  "title": "Flip Binary Tree To Match Preorder Traversal"
  },
  "973-k-closest-points-to-origin": {
   "difficulty": "Medium",
