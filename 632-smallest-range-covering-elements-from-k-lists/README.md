@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists">Smallest Range Covering Elements from K Lists</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p>You have <code>k</code> lists of integers sorted in non-decreasing order. Find the <em>smallest</em> range <code>[a, b]</code> that includes at least one number from each of the <code>k</code> lists. Range <code>[a, b]</code> is smaller than <code>[c, d]</code> if <code>b - a &lt; d - c</code> or (<code>b - a == d - c</code> and <code>a &lt; c</code>).</p>
+
+<p><strong>Example:</strong> <code>nums = [[4,10,15,24,26],[0,9,12,20],[5,18,22,30]]</code> &rarr; <code>[20,24]</code></p>

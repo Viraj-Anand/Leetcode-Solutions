@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/shopping-offers">Shopping Offers</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Given <code>price[i]</code> (unit price of item <code>i</code>), a list of <code>special</code> offers (each lists item counts followed by the bundle price) and <code>needs</code>, return the lowest price to buy exactly the needed items. You may not buy more than needed, even if cheaper.</p>
+
+<p><strong>Example:</strong> <code>price = [2,5], special = [[3,0,5],[1,2,10]], needs = [3,2]</code> &rarr; <code>14</code></p>

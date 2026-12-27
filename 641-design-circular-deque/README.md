@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/design-circular-deque">Design Circular Deque</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Design a circular double-ended queue: <code>MyCircularDeque(k)</code>, <code>insertFront(value)</code>, <code>insertLast(value)</code>, <code>deleteFront()</code>, <code>deleteLast()</code>, <code>getFront()</code>, <code>getRear()</code>, <code>isEmpty()</code> and <code>isFull()</code>. Inserts/deletes return a boolean; getFront/getRear return <code>-1</code> when empty.</p>
+
+<p><strong>Constraints:</strong> <code>1 &lt;= k &lt;= 1000</code>; <code>0 &lt;= value &lt;= 1000</code></p>

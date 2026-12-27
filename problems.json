@@ -2429,11 +2429,29 @@
   "slug": "unique-paths-ii",
   "title": "Unique Paths II"
  },
+ "632-smallest-range-covering-elements-from-k-lists": {
+  "difficulty": "Hard",
+  "id": 632,
+  "slug": "smallest-range-covering-elements-from-k-lists",
+  "title": "Smallest Range Covering Elements from K Lists"
+ },
  "637-average-of-levels-in-binary-tree": {
   "difficulty": "Easy",
   "id": 637,
   "slug": "average-of-levels-in-binary-tree",
   "title": "Average of Levels in Binary Tree"
+ },
+ "638-shopping-offers": {
+  "difficulty": "Medium",
+  "id": 638,
+  "slug": "shopping-offers",
+  "title": "Shopping Offers"
+ },
+ "639-decode-ways-ii": {
+  "difficulty": "Hard",
+  "id": 639,
+  "slug": "decode-ways-ii",
+  "title": "Decode Ways II"
  },
  "64-minimum-path-sum": {
   "difficulty": "Medium",
@@ -2441,11 +2459,41 @@
   "slug": "minimum-path-sum",
   "title": "Minimum Path Sum"
  },
+ "641-design-circular-deque": {
+  "difficulty": "Medium",
+  "id": 641,
+  "slug": "design-circular-deque",
+  "title": "Design Circular Deque"
+ },
+ "643-maximum-average-subarray-i": {
+  "difficulty": "Easy",
+  "id": 643,
+  "slug": "maximum-average-subarray-i",
+  "title": "Maximum Average Subarray I"
+ },
+ "645-set-mismatch": {
+  "difficulty": "Easy",
+  "id": 645,
+  "slug": "set-mismatch",
+  "title": "Set Mismatch"
+ },
+ "646-maximum-length-of-pair-chain": {
+  "difficulty": "Medium",
+  "id": 646,
+  "slug": "maximum-length-of-pair-chain",
+  "title": "Maximum Length of Pair Chain"
+ },
  "647-palindromic-substrings": {
   "difficulty": "Medium",
   "id": 647,
   "slug": "palindromic-substrings",
   "title": "Palindromic Substrings"
+ },
+ "648-replace-words": {
+  "difficulty": "Medium",
+  "id": 648,
+  "slug": "replace-words",
+  "title": "Replace Words"
  },
  "653-two-sum-iv-input-is-a-bst": {
   "difficulty": "Easy",
