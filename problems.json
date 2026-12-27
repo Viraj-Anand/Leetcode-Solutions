@@ -2243,6 +2243,30 @@
   "slug": "subarray-sum-equals-k",
   "title": "Subarray Sum Equals K"
  },
+ "561-array-partition": {
+  "difficulty": "Easy",
+  "id": 561,
+  "slug": "array-partition",
+  "title": "Array Partition"
+ },
+ "563-binary-tree-tilt": {
+  "difficulty": "Easy",
+  "id": 563,
+  "slug": "binary-tree-tilt",
+  "title": "Binary Tree Tilt"
+ },
+ "565-array-nesting": {
+  "difficulty": "Medium",
+  "id": 565,
+  "slug": "array-nesting",
+  "title": "Array Nesting"
+ },
+ "566-reshape-the-matrix": {
+  "difficulty": "Easy",
+  "id": 566,
+  "slug": "reshape-the-matrix",
+  "title": "Reshape the Matrix"
+ },
  "567-permutation-in-string": {
   "difficulty": "Medium",
   "id": 567,
@@ -2260,6 +2284,18 @@
   "id": 572,
   "slug": "subtree-of-another-tree",
   "title": "Subtree of Another Tree"
+ },
+ "575-distribute-candies": {
+  "difficulty": "Easy",
+  "id": 575,
+  "slug": "distribute-candies",
+  "title": "Distribute Candies"
+ },
+ "576-out-of-boundary-paths": {
+  "difficulty": "Medium",
+  "id": 576,
+  "slug": "out-of-boundary-paths",
+  "title": "Out of Boundary Paths"
  },
  "58-length-of-last-word": {
   "difficulty": "Easy",
@@ -2279,11 +2315,23 @@
   "slug": "delete-operation-for-two-strings",
   "title": "Delete Operation for Two Strings"
  },
+ "589-n-ary-tree-preorder-traversal": {
+  "difficulty": "Easy",
+  "id": 589,
+  "slug": "n-ary-tree-preorder-traversal",
+  "title": "N-ary Tree Preorder Traversal"
+ },
  "59-spiral-matrix-ii": {
   "difficulty": "Medium",
   "id": 59,
   "slug": "spiral-matrix-ii",
   "title": "Spiral Matrix II"
+ },
+ "590-n-ary-tree-postorder-traversal": {
+  "difficulty": "Easy",
+  "id": 590,
+  "slug": "n-ary-tree-postorder-traversal",
+  "title": "N-ary Tree Postorder Traversal"
  },
  "6-zigzag-conversion": {
   "difficulty": "Medium",
