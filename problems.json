@@ -1180,5 +1180,53 @@
   "id": 90,
   "slug": "subsets-ii",
   "title": "Subsets II"
+ },
+ "119-pascals-triangle-ii": {
+  "difficulty": "Easy",
+  "id": 119,
+  "slug": "pascals-triangle-ii",
+  "title": "Pascal's Triangle II"
+ },
+ "344-reverse-string": {
+  "difficulty": "Easy",
+  "id": 344,
+  "slug": "reverse-string",
+  "title": "Reverse String"
+ },
+ "463-island-perimeter": {
+  "difficulty": "Easy",
+  "id": 463,
+  "slug": "island-perimeter",
+  "title": "Island Perimeter"
+ },
+ "509-fibonacci-number": {
+  "difficulty": "Easy",
+  "id": 509,
+  "slug": "fibonacci-number",
+  "title": "Fibonacci Number"
+ },
+ "617-merge-two-binary-trees": {
+  "difficulty": "Easy",
+  "id": 617,
+  "slug": "merge-two-binary-trees",
+  "title": "Merge Two Binary Trees"
+ },
+ "700-search-in-a-binary-search-tree": {
+  "difficulty": "Easy",
+  "id": 700,
+  "slug": "search-in-a-binary-search-tree",
+  "title": "Search in a Binary Search Tree"
+ },
+ "841-keys-and-rooms": {
+  "difficulty": "Medium",
+  "id": 841,
+  "slug": "keys-and-rooms",
+  "title": "Keys and Rooms"
+ },
+ "853-car-fleet": {
+  "difficulty": "Medium",
+  "id": 853,
+  "slug": "car-fleet",
+  "title": "Car Fleet"
  }
 }
