@@ -1181,6 +1181,18 @@
   "slug": "search-in-rotated-sorted-array",
   "title": "Search in Rotated Sorted Array"
  },
+ "330-patching-array": {
+  "difficulty": "Hard",
+  "id": 330,
+  "slug": "patching-array",
+  "title": "Patching Array"
+ },
+ "331-verify-preorder-serialization-of-a-binary-tree": {
+  "difficulty": "Medium",
+  "id": 331,
+  "slug": "verify-preorder-serialization-of-a-binary-tree",
+  "title": "Verify Preorder Serialization of a Binary Tree"
+ },
  "332-reconstruct-itinerary": {
   "difficulty": "Hard",
   "id": 332,
@@ -1192,6 +1204,18 @@
   "id": 334,
   "slug": "increasing-triplet-subsequence",
   "title": "Increasing Triplet Subsequence"
+ },
+ "335-self-crossing": {
+  "difficulty": "Hard",
+  "id": 335,
+  "slug": "self-crossing",
+  "title": "Self Crossing"
+ },
+ "336-palindrome-pairs": {
+  "difficulty": "Hard",
+  "id": 336,
+  "slug": "palindrome-pairs",
+  "title": "Palindrome Pairs"
  },
  "337-house-robber-iii": {
   "difficulty": "Medium",
@@ -1211,6 +1235,12 @@
   "slug": "find-first-and-last-position-of-element-in-sorted-array",
   "title": "Find First and Last Position of Element in Sorted Array"
  },
+ "342-power-of-four": {
+  "difficulty": "Easy",
+  "id": 342,
+  "slug": "power-of-four",
+  "title": "Power of Four"
+ },
  "343-integer-break": {
   "difficulty": "Medium",
   "id": 343,
@@ -1222,6 +1252,12 @@
   "id": 344,
   "slug": "reverse-string",
   "title": "Reverse String"
+ },
+ "345-reverse-vowels-of-a-string": {
+  "difficulty": "Easy",
+  "id": 345,
+  "slug": "reverse-vowels-of-a-string",
+  "title": "Reverse Vowels of a String"
  },
  "347-top-k-frequent-elements": {
   "difficulty": "Medium",
@@ -1247,11 +1283,23 @@
   "slug": "intersection-of-two-arrays-ii",
   "title": "Intersection of Two Arrays II"
  },
+ "354-russian-doll-envelopes": {
+  "difficulty": "Hard",
+  "id": 354,
+  "slug": "russian-doll-envelopes",
+  "title": "Russian Doll Envelopes"
+ },
  "36-valid-sudoku": {
   "difficulty": "Medium",
   "id": 36,
   "slug": "valid-sudoku",
   "title": "Valid Sudoku"
+ },
+ "367-valid-perfect-square": {
+  "difficulty": "Easy",
+  "id": 367,
+  "slug": "valid-perfect-square",
+  "title": "Valid Perfect Square"
  },
  "371-sum-of-two-integers": {
   "difficulty": "Medium",
