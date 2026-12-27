@@ -3101,11 +3101,47 @@
   "slug": "number-of-matching-subsequences",
   "title": "Number of Matching Subsequences"
  },
+ "793-preimage-size-of-factorial-zeroes-function": {
+  "difficulty": "Hard",
+  "id": 793,
+  "slug": "preimage-size-of-factorial-zeroes-function",
+  "title": "Preimage Size of Factorial Zeroes Function"
+ },
+ "794-valid-tic-tac-toe-state": {
+  "difficulty": "Medium",
+  "id": 794,
+  "slug": "valid-tic-tac-toe-state",
+  "title": "Valid Tic-Tac-Toe State"
+ },
+ "795-number-of-subarrays-with-bounded-maximum": {
+  "difficulty": "Medium",
+  "id": 795,
+  "slug": "number-of-subarrays-with-bounded-maximum",
+  "title": "Number of Subarrays with Bounded Maximum"
+ },
+ "796-rotate-string": {
+  "difficulty": "Easy",
+  "id": 796,
+  "slug": "rotate-string",
+  "title": "Rotate String"
+ },
  "797-all-paths-from-source-to-target": {
   "difficulty": "Medium",
   "id": 797,
   "slug": "all-paths-from-source-to-target",
   "title": "All Paths From Source to Target"
+ },
+ "798-smallest-rotation-with-highest-score": {
+  "difficulty": "Hard",
+  "id": 798,
+  "slug": "smallest-rotation-with-highest-score",
+  "title": "Smallest Rotation with Highest Score"
+ },
+ "799-champagne-tower": {
+  "difficulty": "Medium",
+  "id": 799,
+  "slug": "champagne-tower",
+  "title": "Champagne Tower"
  },
  "8-string-to-integer-atoi": {
   "difficulty": "Medium",
@@ -3118,6 +3154,18 @@
   "id": 80,
   "slug": "remove-duplicates-from-sorted-array-ii",
   "title": "Remove Duplicates from Sorted Array II"
+ },
+ "801-minimum-swaps-to-make-sequences-increasing": {
+  "difficulty": "Hard",
+  "id": 801,
+  "slug": "minimum-swaps-to-make-sequences-increasing",
+  "title": "Minimum Swaps To Make Sequences Increasing"
+ },
+ "802-find-eventual-safe-states": {
+  "difficulty": "Medium",
+  "id": 802,
+  "slug": "find-eventual-safe-states",
+  "title": "Find Eventual Safe States"
  },
  "82-remove-duplicates-from-sorted-list-ii": {
   "difficulty": "Medium",
