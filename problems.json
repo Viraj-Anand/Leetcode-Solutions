@@ -1793,17 +1793,65 @@
   "slug": "hamming-distance",
   "title": "Hamming Distance"
  },
+ "462-minimum-moves-to-equal-array-elements-ii": {
+  "difficulty": "Medium",
+  "id": 462,
+  "slug": "minimum-moves-to-equal-array-elements-ii",
+  "title": "Minimum Moves to Equal Array Elements II"
+ },
  "463-island-perimeter": {
   "difficulty": "Easy",
   "id": 463,
   "slug": "island-perimeter",
   "title": "Island Perimeter"
  },
+ "464-can-i-win": {
+  "difficulty": "Medium",
+  "id": 464,
+  "slug": "can-i-win",
+  "title": "Can I Win"
+ },
+ "467-unique-substrings-in-wraparound-string": {
+  "difficulty": "Medium",
+  "id": 467,
+  "slug": "unique-substrings-in-wraparound-string",
+  "title": "Unique Substrings in Wraparound String"
+ },
+ "468-validate-ip-address": {
+  "difficulty": "Medium",
+  "id": 468,
+  "slug": "validate-ip-address",
+  "title": "Validate IP Address"
+ },
  "47-permutations-ii": {
   "difficulty": "Medium",
   "id": 47,
   "slug": "permutations-ii",
   "title": "Permutations II"
+ },
+ "472-concatenated-words": {
+  "difficulty": "Hard",
+  "id": 472,
+  "slug": "concatenated-words",
+  "title": "Concatenated Words"
+ },
+ "473-matchsticks-to-square": {
+  "difficulty": "Medium",
+  "id": 473,
+  "slug": "matchsticks-to-square",
+  "title": "Matchsticks to Square"
+ },
+ "474-ones-and-zeroes": {
+  "difficulty": "Medium",
+  "id": 474,
+  "slug": "ones-and-zeroes",
+  "title": "Ones and Zeroes"
+ },
+ "475-heaters": {
+  "difficulty": "Medium",
+  "id": 475,
+  "slug": "heaters",
+  "title": "Heaters"
  },
  "48-rotate-image": {
   "difficulty": "Medium",
