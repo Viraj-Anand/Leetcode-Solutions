@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/candy">Candy</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p><code>n</code> children stand in a line, each with a rating. Give each child at least one candy, and any child with a higher rating than a neighbour must get more candy than that neighbour. Return the minimum total candies. Constraints: <code>1 &lt;= n &lt;= 2 * 10<sup>4</sup></code>.</p>
+
+<p><strong>Approach:</strong> Two passes: left-to-right enforces the left-neighbour rule, right-to-left enforces the right-neighbour rule taking the max. O(n) time, O(n) space.</p>

@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/sum-root-to-leaf-numbers">Sum Root to Leaf Numbers</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Each root-to-leaf path in a binary tree of digits <code>0-9</code> represents a number (e.g. <code>1-&gt;2-&gt;3</code> is <code>123</code>). Return the total sum of all root-to-leaf numbers. Constraints: nodes in <code>[1, 1000]</code>, depth at most 10.</p>
+
+<p><strong>Approach:</strong> Depth-first search carrying the number built so far (<code>cur * 10 + val</code>); add it to the total at each leaf. Iterative to avoid recursion limits. O(n) time.</p>

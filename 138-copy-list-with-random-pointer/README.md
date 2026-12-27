@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/copy-list-with-random-pointer">Copy List with Random Pointer</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>A linked list of length <code>n</code> has nodes with an extra <code>random</code> pointer to any node in the list or <code>null</code>. Return a deep copy: <code>n</code> brand new nodes whose <code>next</code> and <code>random</code> pointers mirror the original structure and never point into the original list. Constraints: <code>0 &lt;= n &lt;= 1000</code>.</p>
+
+<p><strong>Approach:</strong> Map every original node to its copy in a dictionary, then wire <code>next</code> and <code>random</code> using the map. O(n) time and space.</p>
