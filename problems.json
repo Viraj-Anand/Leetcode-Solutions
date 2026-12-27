@@ -3167,6 +3167,54 @@
   "slug": "find-eventual-safe-states",
   "title": "Find Eventual Safe States"
  },
+ "804-unique-morse-code-words": {
+  "difficulty": "Easy",
+  "id": 804,
+  "slug": "unique-morse-code-words",
+  "title": "Unique Morse Code Words"
+ },
+ "806-number-of-lines-to-write-string": {
+  "difficulty": "Easy",
+  "id": 806,
+  "slug": "number-of-lines-to-write-string",
+  "title": "Number of Lines To Write String"
+ },
+ "807-max-increase-to-keep-city-skyline": {
+  "difficulty": "Medium",
+  "id": 807,
+  "slug": "max-increase-to-keep-city-skyline",
+  "title": "Max Increase to Keep City Skyline"
+ },
+ "808-soup-servings": {
+  "difficulty": "Medium",
+  "id": 808,
+  "slug": "soup-servings",
+  "title": "Soup Servings"
+ },
+ "809-expressive-words": {
+  "difficulty": "Medium",
+  "id": 809,
+  "slug": "expressive-words",
+  "title": "Expressive Words"
+ },
+ "811-subdomain-visit-count": {
+  "difficulty": "Medium",
+  "id": 811,
+  "slug": "subdomain-visit-count",
+  "title": "Subdomain Visit Count"
+ },
+ "812-largest-triangle-area": {
+  "difficulty": "Easy",
+  "id": 812,
+  "slug": "largest-triangle-area",
+  "title": "Largest Triangle Area"
+ },
+ "813-largest-sum-of-averages": {
+  "difficulty": "Medium",
+  "id": 813,
+  "slug": "largest-sum-of-averages",
+  "title": "Largest Sum of Averages"
+ },
  "82-remove-duplicates-from-sorted-list-ii": {
   "difficulty": "Medium",
   "id": 82,
