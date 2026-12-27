@@ -2717,11 +2717,29 @@
   "slug": "binary-search",
   "title": "Binary Search"
  },
+ "705-design-hashset": {
+  "difficulty": "Easy",
+  "id": 705,
+  "slug": "design-hashset",
+  "title": "Design HashSet"
+ },
+ "706-design-hashmap": {
+  "difficulty": "Easy",
+  "id": 706,
+  "slug": "design-hashmap",
+  "title": "Design HashMap"
+ },
  "707-design-linked-list": {
   "difficulty": "Medium",
   "id": 707,
   "slug": "design-linked-list",
   "title": "Design Linked List"
+ },
+ "709-to-lower-case": {
+  "difficulty": "Easy",
+  "id": 709,
+  "slug": "to-lower-case",
+  "title": "To Lower Case"
  },
  "71-simplify-path": {
   "difficulty": "Medium",
@@ -2729,11 +2747,41 @@
   "slug": "simplify-path",
   "title": "Simplify Path"
  },
+ "712-minimum-ascii-delete-sum-for-two-strings": {
+  "difficulty": "Medium",
+  "id": 712,
+  "slug": "minimum-ascii-delete-sum-for-two-strings",
+  "title": "Minimum ASCII Delete Sum for Two Strings"
+ },
+ "714-best-time-to-buy-and-sell-stock-with-transaction-fee": {
+  "difficulty": "Medium",
+  "id": 714,
+  "slug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+  "title": "Best Time to Buy and Sell Stock with Transaction Fee"
+ },
+ "718-maximum-length-of-repeated-subarray": {
+  "difficulty": "Medium",
+  "id": 718,
+  "slug": "maximum-length-of-repeated-subarray",
+  "title": "Maximum Length of Repeated Subarray"
+ },
  "72-edit-distance": {
   "difficulty": "Medium",
   "id": 72,
   "slug": "edit-distance",
   "title": "Edit Distance"
+ },
+ "720-longest-word-in-dictionary": {
+  "difficulty": "Medium",
+  "id": 720,
+  "slug": "longest-word-in-dictionary",
+  "title": "Longest Word in Dictionary"
+ },
+ "721-accounts-merge": {
+  "difficulty": "Medium",
+  "id": 721,
+  "slug": "accounts-merge",
+  "title": "Accounts Merge"
  },
  "724-find-pivot-index": {
   "difficulty": "Easy",
