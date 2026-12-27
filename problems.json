@@ -545,6 +545,12 @@
   "slug": "valid-anagram",
   "title": "Valid Anagram"
  },
+ "25-reverse-nodes-in-k-group": {
+  "difficulty": "Hard",
+  "id": 25,
+  "slug": "reverse-nodes-in-k-group",
+  "title": "Reverse Nodes in k-Group"
+ },
  "253-meeting-rooms-ii": {
   "difficulty": "Medium",
   "id": 253,
@@ -611,6 +617,12 @@
   "slug": "find-the-duplicate-number",
   "title": "Find the Duplicate Number"
  },
+ "29-divide-two-integers": {
+  "difficulty": "Medium",
+  "id": 29,
+  "slug": "divide-two-integers",
+  "title": "Divide Two Integers"
+ },
  "295-find-median-from-data-stream": {
   "difficulty": "Hard",
   "id": 295,
@@ -652,6 +664,12 @@
   "id": 31,
   "slug": "next-permutation",
   "title": "Next Permutation"
+ },
+ "32-longest-valid-parentheses": {
+  "difficulty": "Hard",
+  "id": 32,
+  "slug": "longest-valid-parentheses",
+  "title": "Longest Valid Parentheses"
  },
  "322-coin-change": {
   "difficulty": "Medium",
@@ -761,6 +779,12 @@
   "slug": "kth-smallest-element-in-a-sorted-matrix",
   "title": "Kth Smallest Element in a Sorted Matrix"
  },
+ "38-count-and-say": {
+  "difficulty": "Medium",
+  "id": 38,
+  "slug": "count-and-say",
+  "title": "Count and Say"
+ },
  "380-insert-delete-getrandom-o1": {
   "difficulty": "Medium",
   "id": 380,
@@ -803,6 +827,12 @@
   "slug": "median-of-two-sorted-arrays",
   "title": "Median of Two Sorted Arrays"
  },
+ "40-combination-sum-ii": {
+  "difficulty": "Medium",
+  "id": 40,
+  "slug": "combination-sum-ii",
+  "title": "Combination Sum II"
+ },
  "404-sum-of-left-leaves": {
   "difficulty": "Easy",
   "id": 404,
@@ -820,6 +850,12 @@
   "id": 409,
   "slug": "longest-palindrome",
   "title": "Longest Palindrome"
+ },
+ "41-first-missing-positive": {
+  "difficulty": "Hard",
+  "id": 41,
+  "slug": "first-missing-positive",
+  "title": "First Missing Positive"
  },
  "410-split-array-largest-sum": {
   "difficulty": "Hard",
@@ -971,6 +1007,12 @@
   "slug": "longest-palindromic-substring",
   "title": "Longest Palindromic Substring"
  },
+ "50-powx-n": {
+  "difficulty": "Medium",
+  "id": 50,
+  "slug": "powx-n",
+  "title": "Pow(x, n)"
+ },
  "509-fibonacci-number": {
   "difficulty": "Easy",
   "id": 509,
@@ -1066,6 +1108,12 @@
   "id": 583,
   "slug": "delete-operation-for-two-strings",
   "title": "Delete Operation for Two Strings"
+ },
+ "6-zigzag-conversion": {
+  "difficulty": "Medium",
+  "id": 6,
+  "slug": "zigzag-conversion",
+  "title": "Zigzag Conversion"
  },
  "605-can-place-flowers": {
   "difficulty": "Easy",
