@@ -4133,11 +4133,59 @@
   "slug": "array-of-doubled-pairs",
   "title": "Array of Doubled Pairs"
  },
+ "955-delete-columns-to-make-sorted-ii": {
+  "difficulty": "Medium",
+  "id": 955,
+  "slug": "delete-columns-to-make-sorted-ii",
+  "title": "Delete Columns to Make Sorted II"
+ },
+ "956-tallest-billboard": {
+  "difficulty": "Hard",
+  "id": 956,
+  "slug": "tallest-billboard",
+  "title": "Tallest Billboard"
+ },
+ "957-prison-cells-after-n-days": {
+  "difficulty": "Medium",
+  "id": 957,
+  "slug": "prison-cells-after-n-days",
+  "title": "Prison Cells After N Days"
+ },
+ "958-check-completeness-of-a-binary-tree": {
+  "difficulty": "Medium",
+  "id": 958,
+  "slug": "check-completeness-of-a-binary-tree",
+  "title": "Check Completeness of a Binary Tree"
+ },
+ "959-regions-cut-by-slashes": {
+  "difficulty": "Medium",
+  "id": 959,
+  "slug": "regions-cut-by-slashes",
+  "title": "Regions Cut By Slashes"
+ },
  "96-unique-binary-search-trees": {
   "difficulty": "Medium",
   "id": 96,
   "slug": "unique-binary-search-trees",
   "title": "Unique Binary Search Trees"
+ },
+ "960-delete-columns-to-make-sorted-iii": {
+  "difficulty": "Hard",
+  "id": 960,
+  "slug": "delete-columns-to-make-sorted-iii",
+  "title": "Delete Columns to Make Sorted III"
+ },
+ "961-n-repeated-element-in-size-2n-array": {
+  "difficulty": "Easy",
+  "id": 961,
+  "slug": "n-repeated-element-in-size-2n-array",
+  "title": "N-Repeated Element in Size 2N Array"
+ },
+ "962-maximum-width-ramp": {
+  "difficulty": "Medium",
+  "id": 962,
+  "slug": "maximum-width-ramp",
+  "title": "Maximum Width Ramp"
  },
  "97-interleaving-string": {
   "difficulty": "Medium",
