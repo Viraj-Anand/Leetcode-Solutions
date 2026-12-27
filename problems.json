@@ -1228,5 +1228,53 @@
   "id": 853,
   "slug": "car-fleet",
   "title": "Car Fleet"
+ },
+ "1046-last-stone-weight": {
+  "difficulty": "Easy",
+  "id": 1046,
+  "slug": "last-stone-weight",
+  "title": "Last Stone Weight"
+ },
+ "114-flatten-binary-tree-to-linked-list": {
+  "difficulty": "Medium",
+  "id": 114,
+  "slug": "flatten-binary-tree-to-linked-list",
+  "title": "Flatten Binary Tree to Linked List"
+ },
+ "162-find-peak-element": {
+  "difficulty": "Medium",
+  "id": 162,
+  "slug": "find-peak-element",
+  "title": "Find Peak Element"
+ },
+ "231-power-of-two": {
+  "difficulty": "Easy",
+  "id": 231,
+  "slug": "power-of-two",
+  "title": "Power of Two"
+ },
+ "232-implement-queue-using-stacks": {
+  "difficulty": "Easy",
+  "id": 232,
+  "slug": "implement-queue-using-stacks",
+  "title": "Implement Queue using Stacks"
+ },
+ "239-sliding-window-maximum": {
+  "difficulty": "Hard",
+  "id": 239,
+  "slug": "sliding-window-maximum",
+  "title": "Sliding Window Maximum"
+ },
+ "240-search-a-2d-matrix-ii": {
+  "difficulty": "Medium",
+  "id": 240,
+  "slug": "search-a-2d-matrix-ii",
+  "title": "Search a 2D Matrix II"
+ },
+ "278-first-bad-version": {
+  "difficulty": "Easy",
+  "id": 278,
+  "slug": "first-bad-version",
+  "title": "First Bad Version"
  }
 }
