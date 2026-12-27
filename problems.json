@@ -4193,6 +4193,12 @@
   "slug": "minimum-area-rectangle-ii",
   "title": "Minimum Area Rectangle II"
  },
+ "964-least-operators-to-express-number": {
+  "difficulty": "Hard",
+  "id": 964,
+  "slug": "least-operators-to-express-number",
+  "title": "Least Operators to Express Number"
+ },
  "965-univalued-binary-tree": {
   "difficulty": "Easy",
   "id": 965,
@@ -4241,11 +4247,53 @@
   "slug": "flip-binary-tree-to-match-preorder-traversal",
   "title": "Flip Binary Tree To Match Preorder Traversal"
  },
+ "972-equal-rational-numbers": {
+  "difficulty": "Hard",
+  "id": 972,
+  "slug": "equal-rational-numbers",
+  "title": "Equal Rational Numbers"
+ },
  "973-k-closest-points-to-origin": {
   "difficulty": "Medium",
   "id": 973,
   "slug": "k-closest-points-to-origin",
   "title": "K Closest Points to Origin"
+ },
+ "974-subarray-sums-divisible-by-k": {
+  "difficulty": "Medium",
+  "id": 974,
+  "slug": "subarray-sums-divisible-by-k",
+  "title": "Subarray Sums Divisible by K"
+ },
+ "975-odd-even-jump": {
+  "difficulty": "Hard",
+  "id": 975,
+  "slug": "odd-even-jump",
+  "title": "Odd Even Jump"
+ },
+ "976-largest-perimeter-triangle": {
+  "difficulty": "Easy",
+  "id": 976,
+  "slug": "largest-perimeter-triangle",
+  "title": "Largest Perimeter Triangle"
+ },
+ "977-squares-of-a-sorted-array": {
+  "difficulty": "Easy",
+  "id": 977,
+  "slug": "squares-of-a-sorted-array",
+  "title": "Squares of a Sorted Array"
+ },
+ "978-longest-turbulent-subarray": {
+  "difficulty": "Medium",
+  "id": 978,
+  "slug": "longest-turbulent-subarray",
+  "title": "Longest Turbulent Subarray"
+ },
+ "979-distribute-coins-in-binary-tree": {
+  "difficulty": "Medium",
+  "id": 979,
+  "slug": "distribute-coins-in-binary-tree",
+  "title": "Distribute Coins in Binary Tree"
  },
  "98-validate-binary-search-tree": {
   "difficulty": "Medium",
