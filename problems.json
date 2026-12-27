@@ -2057,11 +2057,59 @@
   "slug": "n-queens-ii",
   "title": "N-Queens II"
  },
+ "520-detect-capital": {
+  "difficulty": "Easy",
+  "id": 520,
+  "slug": "detect-capital",
+  "title": "Detect Capital"
+ },
+ "521-longest-uncommon-subsequence-i": {
+  "difficulty": "Easy",
+  "id": 521,
+  "slug": "longest-uncommon-subsequence-i",
+  "title": "Longest Uncommon Subsequence I"
+ },
+ "523-continuous-subarray-sum": {
+  "difficulty": "Medium",
+  "id": 523,
+  "slug": "continuous-subarray-sum",
+  "title": "Continuous Subarray Sum"
+ },
+ "524-longest-word-in-dictionary-through-deleting": {
+  "difficulty": "Medium",
+  "id": 524,
+  "slug": "longest-word-in-dictionary-through-deleting",
+  "title": "Longest Word in Dictionary through Deleting"
+ },
+ "525-contiguous-array": {
+  "difficulty": "Medium",
+  "id": 525,
+  "slug": "contiguous-array",
+  "title": "Contiguous Array"
+ },
+ "526-beautiful-arrangement": {
+  "difficulty": "Medium",
+  "id": 526,
+  "slug": "beautiful-arrangement",
+  "title": "Beautiful Arrangement"
+ },
  "53-maximum-subarray": {
   "difficulty": "Medium",
   "id": 53,
   "slug": "maximum-subarray",
   "title": "Maximum Subarray"
+ },
+ "530-minimum-absolute-difference-in-bst": {
+  "difficulty": "Easy",
+  "id": 530,
+  "slug": "minimum-absolute-difference-in-bst",
+  "title": "Minimum Absolute Difference in BST"
+ },
+ "532-k-diff-pairs-in-an-array": {
+  "difficulty": "Medium",
+  "id": 532,
+  "slug": "k-diff-pairs-in-an-array",
+  "title": "K-diff Pairs in an Array"
  },
  "54-spiral-matrix": {
   "difficulty": "Medium",
