@@ -1853,11 +1853,41 @@
   "slug": "heaters",
   "title": "Heaters"
  },
+ "476-number-complement": {
+  "difficulty": "Easy",
+  "id": 476,
+  "slug": "number-complement",
+  "title": "Number Complement"
+ },
+ "477-total-hamming-distance": {
+  "difficulty": "Medium",
+  "id": 477,
+  "slug": "total-hamming-distance",
+  "title": "Total Hamming Distance"
+ },
  "48-rotate-image": {
   "difficulty": "Medium",
   "id": 48,
   "slug": "rotate-image",
   "title": "Rotate Image"
+ },
+ "480-sliding-window-median": {
+  "difficulty": "Hard",
+  "id": 480,
+  "slug": "sliding-window-median",
+  "title": "Sliding Window Median"
+ },
+ "481-magical-string": {
+  "difficulty": "Medium",
+  "id": 481,
+  "slug": "magical-string",
+  "title": "Magical String"
+ },
+ "482-license-key-formatting": {
+  "difficulty": "Easy",
+  "id": 482,
+  "slug": "license-key-formatting",
+  "title": "License Key Formatting"
  },
  "485-max-consecutive-ones": {
   "difficulty": "Easy",
@@ -1865,11 +1895,29 @@
   "slug": "max-consecutive-ones",
   "title": "Max Consecutive Ones"
  },
+ "486-predict-the-winner": {
+  "difficulty": "Medium",
+  "id": 486,
+  "slug": "predict-the-winner",
+  "title": "Predict the Winner"
+ },
  "49-group-anagrams": {
   "difficulty": "Medium",
   "id": 49,
   "slug": "group-anagrams",
   "title": "Group Anagrams"
+ },
+ "491-non-decreasing-subsequences": {
+  "difficulty": "Medium",
+  "id": 491,
+  "slug": "non-decreasing-subsequences",
+  "title": "Non-decreasing Subsequences"
+ },
+ "493-reverse-pairs": {
+  "difficulty": "Hard",
+  "id": 493,
+  "slug": "reverse-pairs",
+  "title": "Reverse Pairs"
  },
  "494-target-sum": {
   "difficulty": "Medium",
