@@ -3857,6 +3857,12 @@
   "slug": "sort-an-array",
   "title": "Sort an Array"
  },
+ "913-cat-and-mouse": {
+  "difficulty": "Hard",
+  "id": 913,
+  "slug": "cat-and-mouse",
+  "title": "Cat and Mouse"
+ },
  "914-x-of-a-kind-in-a-deck-of-cards": {
   "difficulty": "Easy",
   "id": 914,
@@ -3923,11 +3929,53 @@
   "slug": "3sum-with-multiplicity",
   "title": "3Sum With Multiplicity"
  },
+ "924-minimize-malware-spread": {
+  "difficulty": "Hard",
+  "id": 924,
+  "slug": "minimize-malware-spread",
+  "title": "Minimize Malware Spread"
+ },
+ "925-long-pressed-name": {
+  "difficulty": "Easy",
+  "id": 925,
+  "slug": "long-pressed-name",
+  "title": "Long Pressed Name"
+ },
+ "926-flip-string-to-monotone-increasing": {
+  "difficulty": "Medium",
+  "id": 926,
+  "slug": "flip-string-to-monotone-increasing",
+  "title": "Flip String to Monotone Increasing"
+ },
+ "927-three-equal-parts": {
+  "difficulty": "Hard",
+  "id": 927,
+  "slug": "three-equal-parts",
+  "title": "Three Equal Parts"
+ },
+ "928-minimize-malware-spread-ii": {
+  "difficulty": "Hard",
+  "id": 928,
+  "slug": "minimize-malware-spread-ii",
+  "title": "Minimize Malware Spread II"
+ },
+ "929-unique-email-addresses": {
+  "difficulty": "Easy",
+  "id": 929,
+  "slug": "unique-email-addresses",
+  "title": "Unique Email Addresses"
+ },
  "93-restore-ip-addresses": {
   "difficulty": "Medium",
   "id": 93,
   "slug": "restore-ip-addresses",
   "title": "Restore IP Addresses"
+ },
+ "930-binary-subarrays-with-sum": {
+  "difficulty": "Medium",
+  "id": 930,
+  "slug": "binary-subarrays-with-sum",
+  "title": "Binary Subarrays With Sum"
  },
  "94-binary-tree-inorder-traversal": {
   "difficulty": "Easy",
