@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/k-inverse-pairs-array">K Inverse Pairs Array</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p>For an integer array <code>nums</code>, an inverse pair is a pair <code>[i, j]</code> with <code>0 &lt;= i &lt; j &lt; nums.length</code> and <code>nums[i] &gt; nums[j]</code>. Given <code>n</code> and <code>k</code>, return the number of different arrays consisting of the numbers <code>1</code> to <code>n</code> with exactly <code>k</code> inverse pairs, modulo <code>10<sup>9</sup> + 7</code>.</p>
+
+<p><strong>Example:</strong> <code>n = 3, k = 1</code> &rarr; <code>2</code></p>

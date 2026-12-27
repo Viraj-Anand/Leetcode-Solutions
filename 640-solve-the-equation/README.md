@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/solve-the-equation">Solve the Equation</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Solve a given equation in the variable <code>x</code> using only <code>'+'</code>, <code>'-'</code>, the variable <code>x</code> and its coefficients. Return <code>"x=#value"</code>, <code>"No solution"</code> if there is none, or <code>"Infinite solutions"</code> if there are infinitely many. If there is exactly one solution, it is an integer.</p>
+
+<p><strong>Example:</strong> <code>equation = "x+5-3+x=6+x-2"</code> &rarr; <code>"x=2"</code></p>

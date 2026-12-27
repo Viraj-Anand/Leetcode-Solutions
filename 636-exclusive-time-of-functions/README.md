@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/exclusive-time-of-functions">Exclusive Time of Functions</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>On a single-threaded CPU, <code>n</code> functions run, each with a unique id from <code>0</code> to <code>n-1</code>. Given logs of the form <code>"{id}:start|end:{timestamp}"</code>, return the exclusive time of each function: the time spent in that function excluding time spent in functions it calls. A start at time t and an end at time t both count the whole unit of time t.</p>
+
+<p><strong>Example:</strong> <code>n = 2, logs = ["0:start:0","1:start:2","1:end:5","0:end:6"]</code> &rarr; <code>[3,4]</code></p>

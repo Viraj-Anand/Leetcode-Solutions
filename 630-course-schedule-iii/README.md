@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/course-schedule-iii">Course Schedule III</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p>There are <code>n</code> online courses; <code>courses[i] = [duration<sub>i</sub>, lastDay<sub>i</sub>]</code> means course <code>i</code> takes <code>duration<sub>i</sub></code> days and must finish by <code>lastDay<sub>i</sub></code>. You start on day 1 and can take one course at a time. Return the maximum number of courses you can take.</p>
+
+<p><strong>Example:</strong> <code>courses = [[100,200],[200,1300],[1000,1250],[2000,3200]]</code> &rarr; <code>3</code></p>
