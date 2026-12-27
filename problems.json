@@ -2855,11 +2855,29 @@
   "slug": "delete-and-earn",
   "title": "Delete and Earn"
  },
+ "741-cherry-pickup": {
+  "difficulty": "Hard",
+  "id": 741,
+  "slug": "cherry-pickup",
+  "title": "Cherry Pickup"
+ },
  "743-network-delay-time": {
   "difficulty": "Medium",
   "id": 743,
   "slug": "network-delay-time",
   "title": "Network Delay Time"
+ },
+ "744-find-smallest-letter-greater-than-target": {
+  "difficulty": "Easy",
+  "id": 744,
+  "slug": "find-smallest-letter-greater-than-target",
+  "title": "Find Smallest Letter Greater Than Target"
+ },
+ "745-prefix-and-suffix-search": {
+  "difficulty": "Hard",
+  "id": 745,
+  "slug": "prefix-and-suffix-search",
+  "title": "Prefix and Suffix Search"
  },
  "746-min-cost-climbing-stairs": {
   "difficulty": "Easy",
@@ -2867,11 +2885,41 @@
   "slug": "min-cost-climbing-stairs",
   "title": "Min Cost Climbing Stairs"
  },
+ "747-largest-number-at-least-twice-of-others": {
+  "difficulty": "Easy",
+  "id": 747,
+  "slug": "largest-number-at-least-twice-of-others",
+  "title": "Largest Number At Least Twice of Others"
+ },
+ "748-shortest-completing-word": {
+  "difficulty": "Easy",
+  "id": 748,
+  "slug": "shortest-completing-word",
+  "title": "Shortest Completing Word"
+ },
  "75-sort-colors": {
   "difficulty": "Medium",
   "id": 75,
   "slug": "sort-colors",
   "title": "Sort Colors"
+ },
+ "752-open-the-lock": {
+  "difficulty": "Medium",
+  "id": 752,
+  "slug": "open-the-lock",
+  "title": "Open the Lock"
+ },
+ "753-cracking-the-safe": {
+  "difficulty": "Hard",
+  "id": 753,
+  "slug": "cracking-the-safe",
+  "title": "Cracking the Safe"
+ },
+ "754-reach-a-number": {
+  "difficulty": "Medium",
+  "id": 754,
+  "slug": "reach-a-number",
+  "title": "Reach a Number"
  },
  "76-minimum-window-substring": {
   "difficulty": "Hard",

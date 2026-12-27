@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/cracking-the-safe">Cracking the Safe</a></h2> <img src='https://img.shields.io/badge/Difficulty-Hard-red' alt='Difficulty: Hard' /><hr><p>There is a safe protected by a password of <code>n</code> digits, each in <code>[0, k - 1]</code>. The safe checks the most recent <code>n</code> digits entered each time a digit is typed.</p>
+<p>Return any string of minimum length that will unlock the safe at some point of entering it (it contains every possible password of length <code>n</code> as a substring).</p>
+<p><strong>Constraints:</strong> <code>1 &lt;= n &lt;= 4</code>, <code>1 &lt;= k &lt;= 10</code>, <code>1 &lt;= k<sup>n</sup> &lt;= 4096</code>.</p>
