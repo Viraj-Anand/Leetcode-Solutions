@@ -3431,6 +3431,48 @@
   "slug": "backspace-string-compare",
   "title": "Backspace String Compare"
  },
+ "845-longest-mountain-in-array": {
+  "difficulty": "Medium",
+  "id": 845,
+  "slug": "longest-mountain-in-array",
+  "title": "Longest Mountain in Array"
+ },
+ "846-hand-of-straights": {
+  "difficulty": "Medium",
+  "id": 846,
+  "slug": "hand-of-straights",
+  "title": "Hand of Straights"
+ },
+ "847-shortest-path-visiting-all-nodes": {
+  "difficulty": "Hard",
+  "id": 847,
+  "slug": "shortest-path-visiting-all-nodes",
+  "title": "Shortest Path Visiting All Nodes"
+ },
+ "848-shifting-letters": {
+  "difficulty": "Medium",
+  "id": 848,
+  "slug": "shifting-letters",
+  "title": "Shifting Letters"
+ },
+ "849-maximize-distance-to-closest-person": {
+  "difficulty": "Medium",
+  "id": 849,
+  "slug": "maximize-distance-to-closest-person",
+  "title": "Maximize Distance to Closest Person"
+ },
+ "850-rectangle-area-ii": {
+  "difficulty": "Hard",
+  "id": 850,
+  "slug": "rectangle-area-ii",
+  "title": "Rectangle Area II"
+ },
+ "851-loud-and-rich": {
+  "difficulty": "Medium",
+  "id": 851,
+  "slug": "loud-and-rich",
+  "title": "Loud and Rich"
+ },
  "853-car-fleet": {
   "difficulty": "Medium",
   "id": 853,
