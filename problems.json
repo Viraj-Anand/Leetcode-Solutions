@@ -1132,5 +1132,53 @@
   "id": 763,
   "slug": "partition-labels",
   "title": "Partition Labels"
+ },
+ "257-binary-tree-paths": {
+  "difficulty": "Easy",
+  "id": 257,
+  "slug": "binary-tree-paths",
+  "title": "Binary Tree Paths"
+ },
+ "454-4sum-ii": {
+  "difficulty": "Medium",
+  "id": 454,
+  "slug": "4sum-ii",
+  "title": "4Sum II"
+ },
+ "52-n-queens-ii": {
+  "difficulty": "Hard",
+  "id": 52,
+  "slug": "n-queens-ii",
+  "title": "N-Queens II"
+ },
+ "605-can-place-flowers": {
+  "difficulty": "Easy",
+  "id": 605,
+  "slug": "can-place-flowers",
+  "title": "Can Place Flowers"
+ },
+ "665-non-decreasing-array": {
+  "difficulty": "Medium",
+  "id": 665,
+  "slug": "non-decreasing-array",
+  "title": "Non-decreasing Array"
+ },
+ "724-find-pivot-index": {
+  "difficulty": "Easy",
+  "id": 724,
+  "slug": "find-pivot-index",
+  "title": "Find Pivot Index"
+ },
+ "746-min-cost-climbing-stairs": {
+  "difficulty": "Easy",
+  "id": 746,
+  "slug": "min-cost-climbing-stairs",
+  "title": "Min Cost Climbing Stairs"
+ },
+ "90-subsets-ii": {
+  "difficulty": "Medium",
+  "id": 90,
+  "slug": "subsets-ii",
+  "title": "Subsets II"
  }
 }

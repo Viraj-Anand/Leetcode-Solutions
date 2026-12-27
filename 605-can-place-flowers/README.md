@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/can-place-flowers">Can Place Flowers</a></h2> <img src='https://img.shields.io/badge/Difficulty-Easy-green' alt='Difficulty: Easy' /><hr><p>You have a long flowerbed in which some plots are planted and some are not. Flowers cannot be planted in adjacent plots. Given an integer array <code>flowerbed</code> of <code>0</code>s and <code>1</code>s and an integer <code>n</code>, return <code>true</code> if <code>n</code> new flowers can be planted without violating the rule, or <code>false</code> otherwise.</p>
+
+<p><strong>Constraints:</strong> <code>1 &lt;= flowerbed.length &lt;= 2 * 10<sup>4</sup></code>; <code>0 &lt;= n &lt;= flowerbed.length</code></p>
