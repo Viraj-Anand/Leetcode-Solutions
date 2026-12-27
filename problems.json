@@ -1727,6 +1727,12 @@
   "slug": "delete-node-in-a-bst",
   "title": "Delete Node in a BST"
  },
+ "451-sort-characters-by-frequency": {
+  "difficulty": "Medium",
+  "id": 451,
+  "slug": "sort-characters-by-frequency",
+  "title": "Sort Characters By Frequency"
+ },
  "452-minimum-number-of-arrows-to-burst-balloons": {
   "difficulty": "Medium",
   "id": 452,
@@ -1739,11 +1745,53 @@
   "slug": "4sum-ii",
   "title": "4Sum II"
  },
+ "455-assign-cookies": {
+  "difficulty": "Easy",
+  "id": 455,
+  "slug": "assign-cookies",
+  "title": "Assign Cookies"
+ },
+ "456-132-pattern": {
+  "difficulty": "Medium",
+  "id": 456,
+  "slug": "132-pattern",
+  "title": "132 Pattern"
+ },
+ "457-circular-array-loop": {
+  "difficulty": "Medium",
+  "id": 457,
+  "slug": "circular-array-loop",
+  "title": "Circular Array Loop"
+ },
+ "458-poor-pigs": {
+  "difficulty": "Hard",
+  "id": 458,
+  "slug": "poor-pigs",
+  "title": "Poor Pigs"
+ },
+ "459-repeated-substring-pattern": {
+  "difficulty": "Easy",
+  "id": 459,
+  "slug": "repeated-substring-pattern",
+  "title": "Repeated Substring Pattern"
+ },
  "46-permutations": {
   "difficulty": "Medium",
   "id": 46,
   "slug": "permutations",
   "title": "Permutations"
+ },
+ "460-lfu-cache": {
+  "difficulty": "Hard",
+  "id": 460,
+  "slug": "lfu-cache",
+  "title": "LFU Cache"
+ },
+ "461-hamming-distance": {
+  "difficulty": "Easy",
+  "id": 461,
+  "slug": "hamming-distance",
+  "title": "Hamming Distance"
  },
  "463-island-perimeter": {
   "difficulty": "Easy",

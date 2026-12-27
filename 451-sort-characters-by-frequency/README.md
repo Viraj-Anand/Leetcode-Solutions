@@ -1,0 +1,3 @@
+<h2><a href="https://leetcode.com/problems/sort-characters-by-frequency">Sort Characters By Frequency</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>Given a string <code>s</code>, sort it in <strong>decreasing order</strong> based on the <strong>frequency</strong> of the characters. Return <em>the sorted string</em>. If there are multiple answers, return any of them.</p>
+
+<p><strong>Constraints:</strong> <code>1 &lt;= s.length &lt;= 5 * 10<sup>5</sup></code>; <code>s</code> consists of uppercase and lowercase English letters and digits.</p>
