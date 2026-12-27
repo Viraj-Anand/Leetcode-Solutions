@@ -1097,6 +1097,12 @@
   "slug": "subtree-of-another-tree",
   "title": "Subtree of Another Tree"
  },
+ "58-length-of-last-word": {
+  "difficulty": "Easy",
+  "id": 58,
+  "slug": "length-of-last-word",
+  "title": "Length of Last Word"
+ },
  "581-shortest-unsorted-continuous-subarray": {
   "difficulty": "Medium",
   "id": 581,
@@ -1109,11 +1115,23 @@
   "slug": "delete-operation-for-two-strings",
   "title": "Delete Operation for Two Strings"
  },
+ "59-spiral-matrix-ii": {
+  "difficulty": "Medium",
+  "id": 59,
+  "slug": "spiral-matrix-ii",
+  "title": "Spiral Matrix II"
+ },
  "6-zigzag-conversion": {
   "difficulty": "Medium",
   "id": 6,
   "slug": "zigzag-conversion",
   "title": "Zigzag Conversion"
+ },
+ "60-permutation-sequence": {
+  "difficulty": "Hard",
+  "id": 60,
+  "slug": "permutation-sequence",
+  "title": "Permutation Sequence"
  },
  "605-can-place-flowers": {
   "difficulty": "Easy",
@@ -1253,6 +1271,12 @@
   "slug": "design-linked-list",
   "title": "Design Linked List"
  },
+ "71-simplify-path": {
+  "difficulty": "Medium",
+  "id": 71,
+  "slug": "simplify-path",
+  "title": "Simplify Path"
+ },
  "72-edit-distance": {
   "difficulty": "Medium",
   "id": 72,
@@ -1349,6 +1373,18 @@
   "slug": "string-to-integer-atoi",
   "title": "String to Integer (atoi)"
  },
+ "80-remove-duplicates-from-sorted-array-ii": {
+  "difficulty": "Medium",
+  "id": 80,
+  "slug": "remove-duplicates-from-sorted-array-ii",
+  "title": "Remove Duplicates from Sorted Array II"
+ },
+ "82-remove-duplicates-from-sorted-list-ii": {
+  "difficulty": "Medium",
+  "id": 82,
+  "slug": "remove-duplicates-from-sorted-list-ii",
+  "title": "Remove Duplicates from Sorted List II"
+ },
  "83-remove-duplicates-from-sorted-list": {
   "difficulty": "Easy",
   "id": 83,
@@ -1373,11 +1409,23 @@
   "slug": "car-fleet",
   "title": "Car Fleet"
  },
+ "86-partition-list": {
+  "difficulty": "Medium",
+  "id": 86,
+  "slug": "partition-list",
+  "title": "Partition List"
+ },
  "877-stone-game": {
   "difficulty": "Medium",
   "id": 877,
   "slug": "stone-game",
   "title": "Stone Game"
+ },
+ "88-merge-sorted-array": {
+  "difficulty": "Easy",
+  "id": 88,
+  "slug": "merge-sorted-array",
+  "title": "Merge Sorted Array"
  },
  "882-peak-index-in-a-mountain-array": {
   "difficulty": "Medium",
