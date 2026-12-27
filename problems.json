@@ -5,6 +5,12 @@
   "slug": "two-sum",
   "title": "Two Sum"
  },
+ "10-regular-expression-matching": {
+  "difficulty": "Hard",
+  "id": 10,
+  "slug": "regular-expression-matching",
+  "title": "Regular Expression Matching"
+ },
  "100-same-tree": {
   "difficulty": "Easy",
   "id": 100,
@@ -263,6 +269,12 @@
   "slug": "min-stack",
   "title": "Min Stack"
  },
+ "16-3sum-closest": {
+  "difficulty": "Medium",
+  "id": 16,
+  "slug": "3sum-closest",
+  "title": "3Sum Closest"
+ },
  "160-intersection-of-two-linked-lists": {
   "difficulty": "Easy",
   "id": 160,
@@ -304,6 +316,12 @@
   "id": 1768,
   "slug": "merge-strings-alternately",
   "title": "Merge Strings Alternately"
+ },
+ "18-4sum": {
+  "difficulty": "Medium",
+  "id": 18,
+  "slug": "4sum",
+  "title": "4Sum"
  },
  "189-rotate-array": {
   "difficulty": "Medium",
@@ -557,6 +575,12 @@
   "slug": "missing-number",
   "title": "Missing Number"
  },
+ "27-remove-element": {
+  "difficulty": "Easy",
+  "id": 27,
+  "slug": "remove-element",
+  "title": "Remove Element"
+ },
  "278-first-bad-version": {
   "difficulty": "Easy",
   "id": 278,
@@ -568,6 +592,12 @@
   "id": 279,
   "slug": "perfect-squares",
   "title": "Perfect Squares"
+ },
+ "28-find-the-index-of-the-first-occurrence-in-a-string": {
+  "difficulty": "Easy",
+  "id": 28,
+  "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+  "title": "Find the Index of the First Occurrence in a String"
  },
  "283-move-zeroes": {
   "difficulty": "Easy",
@@ -617,6 +647,12 @@
   "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
   "title": "Best Time to Buy and Sell Stock with Cooldown"
  },
+ "31-next-permutation": {
+  "difficulty": "Medium",
+  "id": 31,
+  "slug": "next-permutation",
+  "title": "Next Permutation"
+ },
  "322-coin-change": {
   "difficulty": "Medium",
   "id": 322,
@@ -658,6 +694,12 @@
   "id": 338,
   "slug": "counting-bits",
   "title": "Counting Bits"
+ },
+ "34-find-first-and-last-position-of-element-in-sorted-array": {
+  "difficulty": "Medium",
+  "id": 34,
+  "slug": "find-first-and-last-position-of-element-in-sorted-array",
+  "title": "Find First and Last Position of Element in Sorted Array"
  },
  "343-integer-break": {
   "difficulty": "Medium",
@@ -856,6 +898,12 @@
   "id": 448,
   "slug": "find-all-numbers-disappeared-in-an-array",
   "title": "Find All Numbers Disappeared in an Array"
+ },
+ "45-jump-game-ii": {
+  "difficulty": "Medium",
+  "id": 45,
+  "slug": "jump-game-ii",
+  "title": "Jump Game II"
  },
  "450-delete-node-in-a-bst": {
   "difficulty": "Medium",
