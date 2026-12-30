@@ -81,5 +81,11 @@ def main():
     return verified, failed
 
 
+def cli():
+    """Exit status for the command line: 1 if any lookup failed, so a partial run is not reported as success."""
+    _verified, failed = main()
+    return 1 if failed else 0
+
+
 if __name__ == "__main__":
-    main()
+    raise SystemExit(cli())

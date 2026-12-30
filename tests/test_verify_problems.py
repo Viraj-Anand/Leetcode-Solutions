@@ -284,6 +284,25 @@ def test_unwritable_cache_after_lookups_is_a_clean_error(vp, monkeypatch, tmp_pa
     assert "Verified:" not in captured.out
 
 
+def test_cli_exits_nonzero_when_any_lookup_failed(vp, monkeypatch, tmp_path, capsys):
+    # A partial run must not look like success to a shell script or CI step.
+    root = make_root(tmp_path, ["1-two-sum", "3-made-up-problem"])
+    monkeypatch.setattr(vp, "ROOT", root)
+    monkeypatch.setattr(vp, "fetch", stub_fetch(missing={"made-up-problem"}))
+
+    assert vp.cli() == 1
+    assert capsys.readouterr().out == "Verified: 1 Failed: 1\n"
+
+
+def test_cli_exits_zero_when_every_lookup_succeeded(vp, monkeypatch, tmp_path, capsys):
+    root = make_root(tmp_path, ["1-two-sum"])
+    monkeypatch.setattr(vp, "ROOT", root)
+    monkeypatch.setattr(vp, "fetch", stub_fetch())
+
+    assert vp.cli() == 0
+    assert capsys.readouterr().out == "Verified: 1 Failed: 0\n"
+
+
 def test_dropped_connection_for_one_slug_does_not_abort_the_run(vp, monkeypatch, tmp_path, capsys):
     root = make_root(tmp_path, ["1-two-sum", "2-add-two-numbers", "3-dropped-problem"])
     monkeypatch.setattr(vp, "ROOT", root)
